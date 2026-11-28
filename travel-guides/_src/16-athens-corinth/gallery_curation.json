@@ -1,0 +1,240 @@
+{
+ "_doc": "Curated on a contact sheet 2026-11-28. Dropped paintings, signs, maps, satellite and dark shots; Arvanitia has no Commons category -> no gallery.",
+ "acropolis": {
+  "order": [
+   6,
+   1,
+   4,
+   5
+  ]
+ },
+ "areopagus": {
+  "order": [
+   4,
+   5,
+   0,
+   1,
+   3
+  ]
+ },
+ "agora": {
+  "order": [
+   4,
+   3,
+   2,
+   0,
+   1,
+   6,
+   5
+  ]
+ },
+ "plaka": {
+  "order": [
+   5,
+   4,
+   3,
+   1,
+   6,
+   0
+  ]
+ },
+ "acromuseum": {
+  "order": [
+   6,
+   5,
+   1,
+   0,
+   3,
+   2
+  ]
+ },
+ "vouliagmeni": {
+  "order": [
+   5,
+   2,
+   6,
+   0,
+   3,
+   7
+  ]
+ },
+ "sounion": {
+  "order": [
+   7,
+   5,
+   1,
+   4,
+   2,
+   6
+  ]
+ },
+ "daphni": {
+  "order": [
+   4,
+   1,
+   7,
+   6,
+   3,
+   2
+  ]
+ },
+ "kenchreai": {
+  "order": [
+   0,
+   5,
+   6,
+   1,
+   3,
+   7
+  ]
+ },
+ "canal": {
+  "order": [
+   1,
+   2,
+   3,
+   0,
+   6
+  ]
+ },
+ "corinth": {
+  "order": [
+   1,
+   0,
+   2,
+   4,
+   3,
+   5
+  ]
+ },
+ "acrocorinth": {
+  "order": [
+   7,
+   4,
+   3,
+   5,
+   0,
+   1
+  ]
+ },
+ "mycenae": {
+  "order": [
+   2,
+   1,
+   3,
+   0,
+   4,
+   5
+  ]
+ },
+ "nafplio": {
+  "order": [
+   3,
+   2,
+   1,
+   6,
+   4,
+   5
+  ]
+ },
+ "palamidi": {
+  "order": [
+   4,
+   6,
+   0,
+   5,
+   3,
+   7,
+   1,
+   2
+  ]
+ },
+ "karathona": {
+  "order": [
+   5,
+   3,
+   6,
+   0,
+   4,
+   1,
+   2
+  ]
+ },
+ "epidaurus": {
+  "order": [
+   2,
+   3,
+   5,
+   1,
+   0,
+   4,
+   6,
+   7
+  ]
+ },
+ "tolo": {
+  "order": [
+   2,
+   3,
+   5,
+   0,
+   1,
+   4,
+   6
+  ]
+ },
+ "hydra": {
+  "order": [
+   0,
+   4,
+   6,
+   5,
+   3,
+   1,
+   7
+  ]
+ },
+ "delphi": {
+  "order": [
+   1,
+   3,
+   0,
+   5,
+   6,
+   7
+  ]
+ },
+ "hosiosloukas": {
+  "order": [
+   2,
+   3,
+   4,
+   5,
+   1,
+   6
+  ]
+ },
+ "galaxidi": {
+  "order": [
+   7,
+   3,
+   1,
+   0,
+   5,
+   4,
+   2
+  ]
+ },
+ "philopappos": {
+  "order": [
+   7,
+   0,
+   1,
+   5,
+   4,
+   6,
+   3,
+   2
+  ]
+ }
+}
