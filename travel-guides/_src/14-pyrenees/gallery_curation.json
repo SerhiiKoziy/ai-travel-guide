@@ -1,0 +1,238 @@
+{
+ "_doc": "Curated on a contact sheet 2026-11-28. Balnéa has no Commons photos of the spa itself (category is Loudenvielle village/aerials) -> no gallery.",
+ "saintbertrand": {
+  "order": [
+   0,
+   4,
+   1,
+   2,
+   6,
+   3
+  ]
+ },
+ "genos": {
+  "order": [
+   0,
+   1,
+   3,
+   4,
+   7,
+   5
+  ]
+ },
+ "balnea": {
+  "order": []
+ },
+ "arreau": {
+  "order": [
+   1,
+   0,
+   2,
+   3,
+   5,
+   4
+  ]
+ },
+ "saintlary": {
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ "oredon": {
+  "order": [
+   5,
+   6,
+   7,
+   1,
+   0,
+   2,
+   4
+  ]
+ },
+ "aumar": {
+  "order": [
+   0,
+   1,
+   2,
+   5,
+   6,
+   4,
+   7
+  ]
+ },
+ "aspin": {
+  "order": [
+   1,
+   7,
+   2,
+   0
+  ]
+ },
+ "payolle": {
+  "order": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "tourmalet": {
+  "order": [
+   0,
+   5,
+   4,
+   1,
+   6,
+   2
+  ]
+ },
+ "picdumidi": {
+  "order": [
+   0,
+   2,
+   7,
+   1,
+   4,
+   3,
+   6
+  ]
+ },
+ "pontespagne": {
+  "order": [
+   0,
+   4,
+   7,
+   2,
+   3,
+   1,
+   5
+  ]
+ },
+ "gaube": {
+  "order": [
+   4,
+   0,
+   1,
+   5,
+   2,
+   6,
+   7
+  ]
+ },
+ "cauterets": {
+  "order": [
+   2,
+   0,
+   4,
+   6,
+   1,
+   3
+  ]
+ },
+ "luz": {
+  "order": [
+   6,
+   4,
+   7,
+   1,
+   3
+  ]
+ },
+ "gavarnie": {
+  "order": [
+   0,
+   4,
+   1,
+   3,
+   7,
+   6,
+   5
+  ]
+ },
+ "parcanimalier": {
+  "order": [
+   3,
+   5,
+   1,
+   4,
+   6,
+   2,
+   0
+  ]
+ },
+ "donjon": {
+  "order": [
+   3,
+   2,
+   0,
+   1,
+   6
+  ]
+ },
+ "lourdes": {
+  "order": [
+   2,
+   1,
+   4,
+   3,
+   6
+  ]
+ },
+ "estaing": {
+  "order": [
+   6,
+   1,
+   5,
+   4,
+   7,
+   0
+  ]
+ },
+ "betharram": {
+  "order": [
+   2,
+   4,
+   3,
+   6,
+   1,
+   0,
+   5
+  ]
+ },
+ "hike-aumar": {
+  "order": [
+   0,
+   2,
+   6,
+   5,
+   4,
+   7
+  ]
+ },
+ "hike-gaube": {
+  "order": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   2
+  ]
+ },
+ "hike-gavarnie": {
+  "order": [
+   0,
+   7,
+   6,
+   1,
+   5,
+   4
+  ]
+ }
+}

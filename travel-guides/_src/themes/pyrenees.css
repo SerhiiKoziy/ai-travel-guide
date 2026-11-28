@@ -1,0 +1,105 @@
+  /* ===== Pyrenees theme (meta.json "theme": "pyrenees") =====
+     calm mountain-lake palette (lake turquoise, meadow green, granite, gentian blue),
+     a pine-forest fringe under the header, layered ridges + a gliding griffon vulture
+     and drifting clouds on the hero, lake-ripple section dividers;
+     floating dandelion seeds are assets/pyrenees.js (off with prefers-reduced-motion). */
+  body.theme-pyrenees{
+    --bg:#f6f9f4; --bg-soft:#e9f1e6; --card:#ffffff; --border:#d6e3d2;
+    --fg:#1c2a26; --fg-muted:#5c6b66;
+    --accent:#137a7f; --accent-soft:#dcf0ef;
+    --sun:#3f7d32; --sun-soft:#e2f0dc; --sand:#cfe5b8; --gold:#c08a1e;
+    --info:#2f5fa7; --info-bg:#e6eef9; --info-border:#c3d4ee;
+    --interview:#2f6b2a; --interview-bg:#e7f3e2; --interview-border:#bfdcb6;
+    --shadow:0 1px 2px rgba(20,50,40,.06), 0 8px 24px -12px rgba(20,50,40,.22);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='80'%3E%3Cpath d='M0 60l30-26 18 14 26-30 30 28 16-10 40 24' fill='none' stroke='%23137a7f' stroke-opacity='.06' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E");
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) body.theme-pyrenees{
+      --bg:#0d1715; --bg-soft:#13201d; --card:#172723; --border:#2a3f39;
+      --fg:#e8f2ee; --fg-muted:#9db3ab;
+      --accent:#4fd1c5; --accent-soft:#12302d;
+      --sun:#8fd17a; --sun-soft:#1d3318; --sand:#3d5a2c; --gold:#f2c35b;
+      --info:#8fb6ff; --info-bg:#15233a; --info-border:#2a4066;
+      --interview:#9fdc8a; --interview-bg:#1a2e16; --interview-border:#35572c;
+      --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+    }
+  }
+  :root[data-theme="dark"] body.theme-pyrenees{
+    --bg:#0d1715; --bg-soft:#13201d; --card:#172723; --border:#2a3f39;
+    --fg:#e8f2ee; --fg-muted:#9db3ab;
+    --accent:#4fd1c5; --accent-soft:#12302d;
+    --sun:#8fd17a; --sun-soft:#1d3318; --sand:#3d5a2c; --gold:#f2c35b;
+    --info:#8fb6ff; --info-bg:#15233a; --info-border:#2a4066;
+    --interview:#9fdc8a; --interview-bg:#1a2e16; --interview-border:#35572c;
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+  }
+
+  /* pine-forest fringe under the sticky header */
+  .theme-pyrenees header.top{position:sticky;}
+  .theme-pyrenees header.top::after{
+    content:""; position:absolute; left:0; right:0; bottom:-12px; height:12px; pointer-events:none;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='12'%3E%3Cpath d='M0 0h60v2H0z' fill='%23137a7f' fill-opacity='.5'/%3E%3Cpath d='M8 2l-5 7h3l-3 3h10l-3-3h3zM30 2l-4 6h3l-3 4h8l-3-4h3zM50 2l-5 7h3l-3 3h10l-3-3h3z' fill='%232f6b2a' fill-opacity='.55'/%3E%3C/svg%3E") 0 0/60px 12px repeat-x;
+  }
+
+  /* hero: evening-lake overlay, drifting clouds, gliding vulture, layered ridges */
+  .theme-pyrenees .hero-wrap::before{
+    background:linear-gradient(180deg, rgba(10,40,50,.20) 0%, rgba(15,50,45,.42) 55%, rgba(8,28,24,.86) 100%);
+  }
+  .theme-pyrenees .hero{position:relative; padding-bottom:84px; overflow:hidden;}
+  .theme-pyrenees .hero .kicker{color:#c9f2e6;}
+  .theme-pyrenees .hero .pill{background:rgba(220,255,240,.13); border-color:rgba(200,245,225,.42);}
+  .theme-pyrenees .hero::before{   /* two soft clouds drifting right */
+    content:""; position:absolute; top:22px; left:-30%; width:60%; height:70px; pointer-events:none; opacity:.55;
+    background:
+      radial-gradient(ellipse 60px 18px at 20% 60%, rgba(255,255,255,.9), transparent 70%),
+      radial-gradient(ellipse 40px 16px at 30% 40%, rgba(255,255,255,.85), transparent 70%),
+      radial-gradient(ellipse 70px 16px at 75% 55%, rgba(255,255,255,.7), transparent 70%),
+      radial-gradient(ellipse 36px 14px at 82% 38%, rgba(255,255,255,.7), transparent 70%);
+    animation:py-cloud 70s linear infinite;
+  }
+  @keyframes py-cloud{ from{transform:translateX(0);} to{transform:translateX(230%);} }
+  .theme-pyrenees .hero::after{    /* griffon vulture gliding in wide loops */
+    content:""; position:absolute; top:46px; right:14%; width:64px; height:22px; pointer-events:none; opacity:.85;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 22'%3E%3Cpath d='M32 12c-3-1-6-5-14-7S4 3 1 6c6 0 11 1 15 3l-5 1c6 0 11 1 14 3 2 1 4 4 7 4s5-3 7-4c3-2 8-3 14-3l-5-1c4-2 9-3 15-3-3-3-9-3-17-1s-11 6-14 7z' fill='%23f3f0e6'/%3E%3Ccircle cx='32' cy='13' r='2' fill='%23f3f0e6'/%3E%3C/svg%3E") center/contain no-repeat;
+    filter:drop-shadow(0 2px 3px rgba(0,0,0,.35));
+    animation:py-glide 26s ease-in-out infinite;
+  }
+  @keyframes py-glide{
+    0%{transform:translate(0,0) rotate(-4deg) scale(1);}
+    25%{transform:translate(-140px,18px) rotate(6deg) scale(.85);}
+    50%{transform:translate(-260px,-6px) rotate(-3deg) scale(.7);}
+    75%{transform:translate(-120px,-20px) rotate(5deg) scale(.85);}
+    100%{transform:translate(0,0) rotate(-4deg) scale(1);}
+  }
+  .theme-pyrenees .hero-wrap::after{   /* two layered ridges melting into the page */
+    content:""; position:absolute; left:0; right:0; bottom:-1px; height:64px; z-index:0; pointer-events:none;
+    background:
+      linear-gradient(var(--bg), var(--bg)) bottom/100% 100% no-repeat;
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='64'%3E%3Cpath d='M0 40l40-22 30 14 46-28 40 26 24-10 52 30 34-18 46 22 40-26 48 28v28H0z' fill-opacity='.45'/%3E%3Cpath d='M0 52l36-12 44 10 50-18 46 16 40-8 56 14 40-12 50 12 38-10v40H0z'/%3E%3C/svg%3E") 0 100%/400px 64px repeat-x;
+            mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='64'%3E%3Cpath d='M0 40l40-22 30 14 46-28 40 26 24-10 52 30 34-18 46 22 40-26 48 28v28H0z' fill-opacity='.45'/%3E%3Cpath d='M0 52l36-12 44 10 50-18 46 16 40-8 56 14 40-12 50 12 38-10v40H0z'/%3E%3C/svg%3E") 0 100%/400px 64px repeat-x;
+  }
+  @media (max-width:700px){
+    .theme-pyrenees .hero::after{width:44px; height:16px; top:30px;}
+  }
+
+  /* headings, dividers, cards */
+  .theme-pyrenees article h2 .num{background:var(--accent); box-shadow:0 4px 12px -4px var(--accent), inset 0 3px 0 rgba(255,255,255,.5);}
+  .theme-pyrenees article section + section::before{
+    content:""; display:block; height:14px; margin:-30px auto 34px; max-width:220px; border:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='14'%3E%3Cpath d='M0 7q13-6 26 0t26 0 26 0M142 7q13-6 26 0t26 0 26 0' fill='none' stroke='%23137a7f' stroke-opacity='.5' stroke-width='1.6'/%3E%3Cpath d='M96 12l9-10 5 5 4-3 10 8z' fill='%23137a7f' fill-opacity='.6'/%3E%3C/svg%3E") center/220px 14px no-repeat;
+  }
+  .theme-pyrenees .section-desc{color:var(--accent);}
+  .theme-pyrenees .card, .theme-pyrenees .day, .theme-pyrenees .hotel, .theme-pyrenees .stat, .theme-pyrenees .decision, .theme-pyrenees .blogger{
+    background-image:linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 70%, transparent), transparent 64px);
+  }
+  .theme-pyrenees footer.page::before{content:"🏞 🐴 ♨️ 🦅 🧀"; display:block; letter-spacing:.5em; margin-bottom:8px;}
+
+  /* floating seeds canvas + toggle (assets/pyrenees.js) */
+  .seed-canvas{position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:15;}
+  .seed-toggle{
+    position:fixed; right:14px; bottom:14px; z-index:30; width:42px; height:42px; border-radius:50%;
+    border:1px solid var(--border); background:var(--card); color:var(--accent); font-size:20px; cursor:pointer;
+    box-shadow:var(--shadow);
+  }
+  .seed-toggle[aria-pressed="false"]{opacity:.55;}
+  @media (prefers-reduced-motion: reduce){ .theme-pyrenees .hero::before, .theme-pyrenees .hero::after{animation:none;} }
