@@ -1,0 +1,110 @@
+  /* ===== Azores theme (meta.json "theme": "azores") =====
+     hydrangea blue + lilac, volcanic green, black basalt; a Portuguese calçada (black-and-white
+     wave pavement) band under the header, a rainbow fading in and out and a whale tail rising
+     and diving on the hero, a crater-rim edge, wave + hydrangea section dividers; drifting
+     hydrangea florets are assets/azores.js (off with prefers-reduced-motion). */
+  body.theme-azores{
+    --bg:#f7f9fb; --bg-soft:#edf2f7; --card:#ffffff; --border:#d9e2ec;
+    --fg:#17222e; --fg-muted:#5a6878;
+    --accent:#2d5fae; --accent-soft:#e2ebf8;
+    --sun:#7048b6; --sun-soft:#eee7f8; --sand:#dfe9d6; --gold:#c08f22;
+    --moss:#2f7d4f;
+    --info:#2d5fae; --info-bg:#e6eefa; --info-border:#bfd1ee;
+    --interview:#7048b6; --interview-bg:#f0eafa; --interview-border:#d4c5ee;
+    --shadow:0 1px 2px rgba(20,35,60,.06), 0 8px 24px -12px rgba(20,35,60,.24);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='70'%3E%3Cpath d='M0 46q17-12 35 0t35 0 35 0 35 0' fill='none' stroke='%232d5fae' stroke-opacity='.06' stroke-width='1.6'/%3E%3Cpath d='M0 20q17-10 35 0t35 0 35 0 35 0' fill='none' stroke='%237048b6' stroke-opacity='.045' stroke-width='1.2'/%3E%3C/svg%3E");
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) body.theme-azores{
+      --bg:#0e141c; --bg-soft:#131b26; --card:#18212e; --border:#283546;
+      --fg:#eaf0f7; --fg-muted:#9fadbf;
+      --accent:#7fa8ec; --accent-soft:#16294a;
+      --sun:#b293ec; --sun-soft:#2a2040; --sand:#2a3a26; --gold:#e6bd5c;
+      --moss:#6cc492;
+      --info:#7fa8ec; --info-bg:#132441; --info-border:#2a4a7a;
+      --interview:#b293ec; --interview-bg:#2a2040; --interview-border:#4f3f78;
+      --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+    }
+  }
+  :root[data-theme="dark"] body.theme-azores{
+    --bg:#0e141c; --bg-soft:#131b26; --card:#18212e; --border:#283546;
+    --fg:#eaf0f7; --fg-muted:#9fadbf;
+    --accent:#7fa8ec; --accent-soft:#16294a;
+    --sun:#b293ec; --sun-soft:#2a2040; --sand:#2a3a26; --gold:#e6bd5c;
+    --moss:#6cc492;
+    --info:#7fa8ec; --info-bg:#132441; --info-border:#2a4a7a;
+    --interview:#b293ec; --interview-bg:#2a2040; --interview-border:#4f3f78;
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+  }
+
+  /* Portuguese calçada band: black basalt waves on white limestone, as on the Ponta Delgada squares */
+  .theme-azores header.top{position:sticky;}
+  .theme-azores header.top::after{
+    content:""; position:absolute; left:0; right:0; bottom:-12px; height:12px; pointer-events:none;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='12'%3E%3Crect width='32' height='12' fill='%23f4f1ea'/%3E%3Cpath d='M0 7q8-7 16 0t16 0v5H0z' fill='%23232a33'/%3E%3Cg fill='%23ffffff' fill-opacity='.18'%3E%3Ccircle cx='4' cy='10' r='.9'/%3E%3Ccircle cx='12' cy='9' r='.9'/%3E%3Ccircle cx='20' cy='10.5' r='.9'/%3E%3Ccircle cx='28' cy='9' r='.9'/%3E%3C/g%3E%3Cg fill='%23232a33' fill-opacity='.14'%3E%3Ccircle cx='8' cy='2.5' r='.8'/%3E%3Ccircle cx='24' cy='3' r='.8'/%3E%3C/g%3E%3C/svg%3E") 0 0/32px 12px repeat-x;
+    filter:drop-shadow(0 2px 2px rgba(0,0,0,.08));
+  }
+
+  /* hero: misty Atlantic overlay, rainbow, whale tail, crater-rim edge */
+  .theme-azores .hero-wrap::before{
+    background:linear-gradient(180deg, rgba(10,40,60,.16) 0%, rgba(15,45,60,.40) 55%, rgba(8,22,32,.88) 100%);
+  }
+  .theme-azores .hero{position:relative; padding-bottom:86px; overflow:hidden;}
+  .theme-azores .hero .kicker{color:#cfe0ff;}
+  .theme-azores .hero .pill{background:rgba(225,235,255,.13); border-color:rgba(190,210,255,.5);}
+  .theme-azores .hero::before{   /* a rainbow that comes and goes, as it does here every hour */
+    content:""; position:absolute; top:18px; right:4%; width:170px; height:86px; pointer-events:none;
+    border-radius:170px 170px 0 0;
+    background:radial-gradient(circle at 50% 100%, transparent 54%, rgba(130,90,220,.55) 55%, rgba(60,110,230,.55) 59%, rgba(60,190,120,.5) 63%, rgba(250,220,80,.5) 67%, rgba(250,150,60,.5) 71%, rgba(235,70,70,.5) 75%, transparent 76%);
+    -webkit-mask:linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent);
+            mask:linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent);
+    animation:az-rainbow 14s ease-in-out infinite;
+  }
+  @keyframes az-rainbow{ 0%,12%{opacity:0;} 35%,70%{opacity:.9;} 90%,100%{opacity:0;} }
+  .theme-azores .hero::after{    /* whale tail: rises, waves, dives */
+    content:""; position:absolute; bottom:40px; left:8%; width:64px; height:48px; pointer-events:none; z-index:1;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 48'%3E%3Cpath d='M32 46c-2-10-1-18 0-24-6 2-16 0-26-10 8 1 16-1 22 2 2 1 3 3 4 5 1-2 2-4 4-5 6-3 14-1 22-2-10 10-20 12-26 10 1 6 2 14 0 24z' fill='%232a3644'/%3E%3Cpath d='M32 22c-6 2-16 0-26-10 8 1 16-1 22 2' fill='none' stroke='%23d8e4f2' stroke-opacity='.5' stroke-width='1'/%3E%3Cpath d='M10 46q6-5 12 0t12 0 12 0 12 0' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center bottom/contain no-repeat;
+    filter:drop-shadow(0 2px 3px rgba(0,0,0,.35));
+    animation:az-whale 12s ease-in-out infinite; transform-origin:50% 100%;
+    clip-path:inset(0 0 4px 0);
+  }
+  @keyframes az-whale{
+    0%,8%{transform:translate(0,46px) scale(.9); opacity:0;}
+    20%{transform:translate(0,4px) rotate(-4deg) scale(1); opacity:1;}
+    34%{transform:translate(0,0) rotate(4deg);}
+    46%{transform:translate(0,2px) rotate(-3deg); opacity:1;}
+    58%,100%{transform:translate(0,48px) rotate(0); opacity:0;}
+  }
+  .theme-azores .hero-wrap::after{   /* crater rim with a lake, melting into the page */
+    content:""; position:absolute; left:0; right:0; bottom:-1px; height:54px; z-index:0; pointer-events:none;
+    background:var(--bg);
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='54'%3E%3Cpath d='M0 30q40-14 80-6t70-14q30 16 60 14t40 10q20-10 60-12t70 10q40-18 80-10t60 8v24H0z' fill-opacity='.4'/%3E%3Cpath d='M0 40q60-12 120-4t80 0q20-14 60-14t60 14q40-8 90-2t110 0v20H0z'/%3E%3C/svg%3E") 0 100%/520px 54px repeat-x;
+            mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='54'%3E%3Cpath d='M0 30q40-14 80-6t70-14q30 16 60 14t40 10q20-10 60-12t70 10q40-18 80-10t60 8v24H0z' fill-opacity='.4'/%3E%3Cpath d='M0 40q60-12 120-4t80 0q20-14 60-14t60 14q40-8 90-2t110 0v20H0z'/%3E%3C/svg%3E") 0 100%/520px 54px repeat-x;
+  }
+  @media (max-width:700px){
+    .theme-azores .hero::before{width:110px; height:56px; top:12px;}
+    .theme-azores .hero::after{width:44px; height:34px; bottom:38px;}
+  }
+
+  /* headings, dividers, cards */
+  .theme-azores article h2 .num{background:var(--sun); box-shadow:0 4px 12px -4px var(--sun), inset 0 3px 0 rgba(255,255,255,.45);}
+  .theme-azores article section + section::before{   /* waves around a hydrangea ball */
+    content:""; display:block; height:22px; margin:-30px auto 34px; max-width:220px; border:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='22'%3E%3Cpath d='M0 11q13-6 26 0t26 0 26 0M142 11q13-6 26 0t26 0 26 0' fill='none' stroke='%232d5fae' stroke-opacity='.5' stroke-width='1.6'/%3E%3Cpath d='M96 17q-6 2-10 0M124 17q6 2 10 0' fill='none' stroke='%232f7d4f' stroke-width='1.4' stroke-linecap='round'/%3E%3Cg fill='%235b83d6'%3E%3Ccircle cx='104' cy='8' r='3.2'/%3E%3Ccircle cx='110' cy='5' r='3.2'/%3E%3Ccircle cx='116' cy='8' r='3.2'/%3E%3C/g%3E%3Cg fill='%238a6ad0'%3E%3Ccircle cx='101' cy='13' r='3.2'/%3E%3Ccircle cx='119' cy='13' r='3.2'/%3E%3Ccircle cx='110' cy='11' r='3.4'/%3E%3C/g%3E%3Cg fill='%236f9ae6'%3E%3Ccircle cx='106' cy='16' r='3'/%3E%3Ccircle cx='114' cy='16' r='3'/%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='.7'%3E%3Ccircle cx='104' cy='8' r='.8'/%3E%3Ccircle cx='110' cy='5' r='.8'/%3E%3Ccircle cx='116' cy='8' r='.8'/%3E%3Ccircle cx='110' cy='11' r='.8'/%3E%3Ccircle cx='101' cy='13' r='.8'/%3E%3Ccircle cx='119' cy='13' r='.8'/%3E%3C/g%3E%3C/svg%3E") center/220px 22px no-repeat;
+  }
+  .theme-azores .section-desc{color:var(--accent);}
+  .theme-azores .card, .theme-azores .day, .theme-azores .hotel, .theme-azores .stat, .theme-azores .decision, .theme-azores .blogger{
+    background-image:linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 70%, transparent), transparent 64px);
+  }
+  .theme-azores .decision{border-left-color:var(--moss);}
+  .theme-azores footer.page::before{content:"🌋 🐋 💠 🫖 🍍"; display:block; letter-spacing:.5em; margin-bottom:8px;}
+
+  /* drifting hydrangea florets canvas + toggle (assets/azores.js) */
+  .hyd-canvas{position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:15;}
+  .hyd-toggle{
+    position:fixed; right:14px; bottom:14px; z-index:30; width:42px; height:42px; border-radius:50%;
+    border:1px solid var(--border); background:var(--card); color:var(--accent); font-size:20px; cursor:pointer;
+    box-shadow:var(--shadow);
+  }
+  .hyd-toggle[aria-pressed="false"]{opacity:.55;}
+  @media (prefers-reduced-motion: reduce){ .theme-azores .hero::before, .theme-azores .hero::after{animation:none;} .theme-azores .hero::after{opacity:0;} }

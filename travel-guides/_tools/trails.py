@@ -6,6 +6,8 @@ Reads  hikes.json  [{key, osm: <relation id>, start: [lat,lng] (approx), ...}]
   optional "bbox": [s, w, n, e]  keeps only the relation's ways inside it (a section of a long path)
   no "osm" but "via": [[lat,lng],...]  the line is routed on foot paths (routing.openstreetmap.de),
   for summits that have no route relation in OSM
+  "ways": [way ids]  draw exactly these OSM ways (a short path with no relation where foot routing detours);
+  "bbox" clips them too
 Writes trails.json {key: {"lines": [[[lat,lng],...],...], "head": [lat,lng], "km": 6.1}}
 "head" = the trail endpoint nearest to the approximate start, so the pin sits on the path.
 Lines are thinned to ~20 m spacing to keep the page light.
@@ -52,7 +54,9 @@ def main():
     d = Path(sys.argv[1])
     hikes = json.loads((d / "hikes.json").read_text())
     ids = ",".join(str(h["osm"]) for h in hikes if h.get("osm"))
-    q = f"[out:json][timeout:120];relation(id:{ids});out geom;"
+    wids = ",".join(str(w) for h in hikes for w in h.get("ways", []))
+    q = "[out:json][timeout:120];(" + (f"relation(id:{ids});" if ids else "") + (f"way(id:{wids});" if wids else "") + ");out geom;"
+    ids = ids or wids
     body = urllib.parse.urlencode({"data": q}).encode()
     servers = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
                "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
@@ -67,10 +71,19 @@ def main():
             if i == len(servers) - 1:
                 raise
             time.sleep(20)
-    rels = {e["id"]: e for e in res["elements"]}
+    rels = {e["id"]: e for e in res["elements"] if e["type"] == "relation"}
+    ways = {e["id"]: e for e in res["elements"] if e["type"] == "way"}
     out = {}
     for h in hikes:
-        if not h.get("osm"):
+        if h.get("ways"):
+            lines = []
+            for w in h["ways"]:
+                pts = [[round(p["lat"], 5), round(p["lon"], 5)] for p in ways.get(w, {}).get("geometry", [])]
+                if "bbox" in h:
+                    pts = [p for p in pts if inside(p, h["bbox"])]
+                if len(pts) >= 2:
+                    lines.append(thin(pts))
+        elif not h.get("osm"):
             lines = [foot_route(h["via"])]
         else:
             rel = rels.get(h["osm"])

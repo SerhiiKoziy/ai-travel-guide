@@ -29,8 +29,8 @@ FILES = ["ne_50m_admin_0_countries", "ne_10m_admin_1_states_provinces"]
 
 LON0, LAT0 = math.radians(10), math.radians(52)
 WIDTH = 1000.0
-# Points the view must contain: Iceland, Madeira, Cyprus, Moscow, North Cape, Canaries edge.
-VIEW_PTS = [(-25.5, 66.5), (-21.5, 30.8), (-16, 29.3), (35.5, 34.5), (40, 56), (28, 71.2), (-10, 36)]
+# Points the view must contain: Iceland, the Azores (Flores), Madeira, Cyprus, Moscow, North Cape, Canaries edge.
+VIEW_PTS = [(-25.5, 66.5), (-31.6, 39.6), (-21.5, 30.8), (-16, 29.3), (35.5, 34.5), (40, 56), (28, 71.2), (-10, 36)]
 
 
 def laea(lon, lat):

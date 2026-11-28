@@ -51,6 +51,7 @@ GUIDES = [
     {"slug": "14-pyrenees", "file": "14-pyrenees.html", "group": "europe", "nav": "14. 🏞 Французькі Піренеї: відпочинок 7 днів"},
     {"slug": "15-crete", "file": "15-crete.html", "group": "europe", "nav": "15. 🏝 Крит: море без поспіху 7 днів"},
     {"slug": "16-athens-corinth", "file": "16-athens-corinth.html", "group": "europe", "nav": "16. 🏛 Афіни й Коринф: шляхами Павла та яхта"},
+    {"slug": "17-azores", "file": "17-azores.html", "group": "europe", "nav": "17. 🌋 Азори: Сан-Мігел з дітьми — кити й гарячі джерела"},
 ]
 
 
