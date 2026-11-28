@@ -1,0 +1,18 @@
+{
+ "eiffel": ["Eiffel Tower from the northwest", "Pelouses centrales du Champ-de-Mars"],
+ "birhakeim": ["Pont de Bir-Hakeim", "Pont de Bir-Hakeim at night"],
+ "trocadero": ["Parvis des droits de l'homme", "Fontaine du Trocadéro"],
+ "notredame": ["Exterior of Cathédrale Notre-Dame de Paris|202[4-6]", "Interior of Cathédrale Notre-Dame de Paris|202[4-6]", "Exterior of Cathédrale Notre-Dame de Paris"],
+ "saintechapelle": ["Sainte-Chapelle (Upper chapel)"],
+ "seine": ["Vedettes du Pont Neuf", "Square du Vert-Galant", "Port du Pont Neuf"],
+ "luxembourg": ["Grand bassin du jardin du Luxembourg", "Jardin du Luxembourg"],
+ "louvre": ["Louvre Pyramid", "Fontaine de la Pyramide du Louvre"],
+ "palaisroyal": ["Colonnes de Buren"],
+ "tuileries": ["Octagonal basin of Jardin des Tuileries", "Fête des Tuileries", "Jardin des Tuileries"],
+ "arc": ["Views from the Arc de Triomphe de l'Étoile", "Roof of the Arc de Triomphe de l'Étoile"],
+ "montmartre": ["Place du Tertre (Paris)", "Cabins of the Funiculaire de Montmartre", "Funiculaire de Montmartre"],
+ "citesciences": ["Exterior of the Cité des sciences et de l'industrie", "Interior of the Cité des sciences et de l'industrie"],
+ "jardinplantes": ["Grande galerie de l'Évolution", "Ménagerie du Jardin des Plantes"],
+ "versailles": ["Hall of Mirrors (Palace of Versailles)", "Jardins de Versailles au XXe siècle"],
+ "disneyland": ["Disneyland Park (Paris)", "Fantasyland at Disneyland Paris", "Le Château de la Belle au Bois Dormant"]
+}

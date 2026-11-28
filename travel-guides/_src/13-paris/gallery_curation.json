@@ -1,0 +1,161 @@
+{
+ "_doc": "Curated on a contact sheet 2026-11-28. Commons has few post-2024 Notre-Dame photos; seine gallery is weak (Vert-Galant views).",
+ "eiffel": {
+  "order": [
+   7,
+   5,
+   2,
+   4,
+   3,
+   0,
+   6
+  ]
+ },
+ "birhakeim": {
+  "order": [
+   4,
+   1,
+   7,
+   3,
+   0,
+   6
+  ]
+ },
+ "trocadero": {
+  "order": [
+   4,
+   6,
+   1,
+   2,
+   0,
+   5
+  ]
+ },
+ "notredame": {
+  "order": [
+   3,
+   7,
+   6,
+   1,
+   5,
+   0
+  ]
+ },
+ "saintechapelle": {
+  "order": [
+   7,
+   0,
+   4,
+   1,
+   2,
+   6
+  ]
+ },
+ "seine": {
+  "order": [
+   7,
+   2,
+   5,
+   1,
+   3
+  ]
+ },
+ "luxembourg": {
+  "order": [
+   3,
+   4,
+   2,
+   5,
+   1,
+   0
+  ]
+ },
+ "louvre": {
+  "order": [
+   7,
+   5,
+   4,
+   2,
+   6,
+   3
+  ]
+ },
+ "palaisroyal": {
+  "order": [
+   2,
+   1,
+   3,
+   4,
+   6,
+   0
+  ]
+ },
+ "tuileries": {
+  "order": [
+   6,
+   0,
+   7,
+   2,
+   4,
+   3
+  ]
+ },
+ "arc": {
+  "order": [
+   1,
+   4,
+   3,
+   6,
+   7,
+   0
+  ]
+ },
+ "montmartre": {
+  "order": [
+   0,
+   4,
+   7,
+   5,
+   1,
+   6
+  ]
+ },
+ "citesciences": {
+  "order": [
+   6,
+   3,
+   1,
+   7,
+   5,
+   2
+  ]
+ },
+ "jardinplantes": {
+  "order": [
+   1,
+   2,
+   7,
+   6,
+   5,
+   0
+  ]
+ },
+ "versailles": {
+  "order": [
+   5,
+   6,
+   1,
+   7,
+   3
+  ]
+ },
+ "disneyland": {
+  "order": [
+   7,
+   6,
+   4,
+   3,
+   1
+  ]
+ }
+}

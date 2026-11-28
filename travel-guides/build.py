@@ -47,6 +47,7 @@ GUIDES = [
     {"slug": "10-lofoten-winter", "file": "10-lofoten-winter.html", "group": "europe", "nav": "10. 🌌 Лофотени взимку: потяг + авто, 7 днів"},
     {"slug": "11-montenegro", "file": "11-montenegro.html", "group": "europe", "nav": "11. ☀️ Чорногорія: море й гори, 7 днів"},
     {"slug": "12-south-france-alps", "file": "12-south-france-alps.html", "group": "europe", "nav": "12. 🏔 Південь Франції: гори влітку й узимку"},
+    {"slug": "13-paris", "file": "13-paris.html", "group": "europe", "nav": "13. 🗼 Париж з дітьми: 7 днів без авто"},
 ]
 
 
