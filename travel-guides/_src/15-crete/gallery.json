@@ -1,0 +1,980 @@
+{
+ "kissamos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2339_kissamos-kastelli.jpg/1280px-2339_kissamos-kastelli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2339_kissamos-kastelli.jpg",
+   "author": "Martin Belam from Chania, Crete",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Imeri_Gramvousa_06.JPG/1280px-Imeri_Gramvousa_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Imeri_Gramvousa_06.JPG",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Phalasarna_2016.jpg/1280px-Phalasarna_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Phalasarna_2016.jpg",
+   "author": "Georgia-Kara",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Kissamos_-_panoramio_%281%29.jpg/1280px-Kissamos_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kissamos_-_panoramio_(1).jpg",
+   "author": "KrauS",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%CE%92%CE%B9%CE%B2%CE%BB%CE%AF%CE%B1_%CE%93%CF%81%CE%B1%CE%BC%CE%B2%CE%BF%CF%85%CF%83%CE%B1%CF%82_%CE%9A%CE%B9%CF%83%CF%83%CE%B1%CE%BC%CE%BF%CF%85_%CE%A7%CE%B1%CE%BD%CE%B9%CF%89%CE%BD_03.jpg/1280px-%CE%92%CE%B9%CE%B2%CE%BB%CE%AF%CE%B1_%CE%93%CF%81%CE%B1%CE%BC%CE%B2%CE%BF%CF%85%CF%83%CE%B1%CF%82_%CE%9A%CE%B9%CF%83%CF%83%CE%B1%CE%BC%CE%BF%CF%85_%CE%A7%CE%B1%CE%BD%CE%B9%CF%89%CE%BD_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%92%CE%B9%CE%B2%CE%BB%CE%AF%CE%B1_%CE%93%CF%81%CE%B1%CE%BC%CE%B2%CE%BF%CF%85%CF%83%CE%B1%CF%82_%CE%9A%CE%B9%CF%83%CF%83%CE%B1%CE%BC%CE%BF%CF%85_%CE%A7%CE%B1%CE%BD%CE%B9%CF%89%CE%BD_03.jpg",
+   "author": "Τσουρουπακης",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Kissamos_R08.jpg/1280px-Kissamos_R08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kissamos_R08.jpg",
+   "author": "Marc Ryckaert (MJJR)",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Gulf_of_Kissamos_in_Crete%2C_Greece_002.JPG/1280px-Gulf_of_Kissamos_in_Crete%2C_Greece_002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gulf_of_Kissamos_in_Crete,_Greece_002.JPG",
+   "author": "Moonik",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Kissamos_-_panoramio_%2814%29.jpg/1280px-Kissamos_-_panoramio_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kissamos_-_panoramio_(14).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "balos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Balos_1.jpg/1280px-Balos_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Balos_1.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Balos_10.jpg/1280px-Balos_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Balos_10.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Balos_19.jpg/1280px-Balos_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Balos_19.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Balos_-_Kr%C3%A9ta_-_panoramio_%283%29.jpg/1280px-Balos_-_Kr%C3%A9ta_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Balos_-_Kr%C3%A9ta_-_panoramio_(3).jpg",
+   "author": "Pavel Špindler",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Balos_Beach_%281%29.jpg/1280px-Balos_Beach_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Balos_Beach_(1).jpg",
+   "author": "Przemek Pietrak",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Balos_Crete_-_panoramio_%2813%29.jpg/1280px-Balos_Crete_-_panoramio_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Balos_Crete_-_panoramio_(13).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Balos_Crete_-_panoramio_%2823%29.jpg/1280px-Balos_Crete_-_panoramio_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Balos_Crete_-_panoramio_(23).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Balos_Crete_-_panoramio_%2832%29.jpg/1280px-Balos_Crete_-_panoramio_%2832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Balos_Crete_-_panoramio_(32).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "gramvousa": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Imeri_Gramvousa_02.JPG/1280px-Imeri_Gramvousa_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Imeri_Gramvousa_02.JPG",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Imeri_Gramvousa_13.JPG/1280px-Imeri_Gramvousa_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Imeri_Gramvousa_13.JPG",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Gramvousa_Island%2C_Greece_%28Northwestern_Crete%29.jpg/1280px-Gramvousa_Island%2C_Greece_%28Northwestern_Crete%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gramvousa_Island,_Greece_(Northwestern_Crete).jpg",
+   "author": "Jimzoun",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gramvousa_-_panoramio_%285%29.jpg/1280px-Gramvousa_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gramvousa_-_panoramio_(5).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Agave_americana_in_Gramvousa_%28Crete%29.jpg/1280px-Agave_americana_in_Gramvousa_%28Crete%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Agave_americana_in_Gramvousa_(Crete).jpg",
+   "author": "Przemek Pietrak",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kastro_Gramvousas_05.JPG/1280px-Kastro_Gramvousas_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kastro_Gramvousas_05.JPG",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gramvousa_-_panoramio_%282%29.jpg/1280px-Gramvousa_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gramvousa_-_panoramio_(2).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gramvousa_-_panoramio_%2821%29.jpg/1280px-Gramvousa_-_panoramio_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gramvousa_-_panoramio_(21).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "elafonisi": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Elafonisi_S%C3%BCdostk%C3%BCste.jpg/1280px-Elafonisi_S%C3%BCdostk%C3%BCste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Elafonisi_S%C3%BCdostk%C3%BCste.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Elafonisi_Beach%2C_Chania_Prefecture%2C_Greece_%283%29.jpg/1280px-Elafonisi_Beach%2C_Chania_Prefecture%2C_Greece_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Elafonisi_Beach,_Chania_Prefecture,_Greece_(3).jpg",
+   "author": "Jimzoun",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/ELA_-_Clear_shallow_water_at_Elafonisi_Beach%2C_Crete%2C_Greece%2C_2015.jpg/1280px-ELA_-_Clear_shallow_water_at_Elafonisi_Beach%2C_Crete%2C_Greece%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ELA_-_Clear_shallow_water_at_Elafonisi_Beach,_Crete,_Greece,_2015.jpg",
+   "author": "Josep M. Gracia",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Elaphonisi_-_panoramio.jpg/1280px-Elaphonisi_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Elaphonisi_-_panoramio.jpg",
+   "author": "Liutauras Dirse",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Falassarna.jpg/1280px-Falassarna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Falassarna.jpg",
+   "author": "Foto dell'arte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Holidays_Greece_-_panoramio_%28713%29.jpg/1280px-Holidays_Greece_-_panoramio_%28713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Holidays_Greece_-_panoramio_(713).jpg",
+   "author": "Roton Piotr",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/%CE%95%CE%BB%CE%B1%CF%86%CE%BF%CE%BD%CE%AE%CF%83%CE%B9_1287.jpg/1280px-%CE%95%CE%BB%CE%B1%CF%86%CE%BF%CE%BD%CE%AE%CF%83%CE%B9_1287.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%95%CE%BB%CE%B1%CF%86%CE%BF%CE%BD%CE%AE%CF%83%CE%B9_1287.jpg",
+   "author": "C messier",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Elafonisi12%28js%29.jpg/1280px-Elafonisi12%28js%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Elafonisi12(js).jpg",
+   "author": "Jerzy Strzelecki",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "chrysoskalitissa": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Gatm_2006-05-14_17_Greece_Crete_monastery_Hrisoskalitissas.jpg/1280px-Gatm_2006-05-14_17_Greece_Crete_monastery_Hrisoskalitissas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gatm_2006-05-14_17_Greece_Crete_monastery_Hrisoskalitissas.jpg",
+   "author": "Gerd A.T. Müller",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Chrysoskalitissa_Monastery_Crete_Greece.jpg/1280px-Chrysoskalitissa_Monastery_Crete_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chrysoskalitissa_Monastery_Crete_Greece.jpg",
+   "author": "Pufacz",
+   "license": "Public domain"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Chryssoskalitissa.JPG/1280px-Chryssoskalitissa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chryssoskalitissa.JPG",
+   "author": "Aeleftherios",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Chrysoskalitissa_R02.jpg/1280px-Chrysoskalitissa_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chrysoskalitissa_R02.jpg",
+   "author": "Marc Ryckaert",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Chrysoskalitissa_R04.jpg/1280px-Chrysoskalitissa_R04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chrysoskalitissa_R04.jpg",
+   "author": "Marc Ryckaert",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Chrysoskalitissa1%28js%29.jpg/1280px-Chrysoskalitissa1%28js%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chrysoskalitissa1(js).jpg",
+   "author": "Jerzy Strzelecki",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Chrysoskalitissa2%28js%29.jpg/1280px-Chrysoskalitissa2%28js%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chrysoskalitissa2(js).jpg",
+   "author": "Jerzy Strzelecki",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Moni_Chrysoskalitissas%2C_Crete_-_panoramio.jpg/1280px-Moni_Chrysoskalitissas%2C_Crete_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Moni_Chrysoskalitissas,_Crete_-_panoramio.jpg",
+   "author": "Sorin Craciun",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "falasarna": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Falasarna_-_Crete%2C_Greece_-_1.jpg/1280px-Falasarna_-_Crete%2C_Greece_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Falasarna_-_Crete,_Greece_-_1.jpg",
+   "author": "Jimzoun",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Minimarket_in_Falasarna_-_panoramio.jpg/1280px-Minimarket_in_Falasarna_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Minimarket_in_Falasarna_-_panoramio.jpg",
+   "author": "We_have_been_there_i…",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Minimarket_Falasarna_in_Falasarna_-_panoramio_%281%29.jpg/1280px-Minimarket_Falasarna_in_Falasarna_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Minimarket_Falasarna_in_Falasarna_-_panoramio_(1).jpg",
+   "author": "We_have_been_there_i…",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Greece_Crete_Chania_FalasarnaBeach_Aerial_Summer_ISymeonidis-1-S.jpg/1280px-Greece_Crete_Chania_FalasarnaBeach_Aerial_Summer_ISymeonidis-1-S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Greece_Crete_Chania_FalasarnaBeach_Aerial_Summer_ISymeonidis-1-S.jpg",
+   "author": "Isymeoni",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%CE%A6%CE%B1%CE%BB%CE%AC%CF%83%CE%B1%CF%81%CE%BD%CE%B1_%CE%B1%CF%80%CE%BF_%CF%88%CE%B7%CE%BB%CE%AC.jpg/1280px-%CE%A6%CE%B1%CE%BB%CE%AC%CF%83%CE%B1%CF%81%CE%BD%CE%B1_%CE%B1%CF%80%CE%BF_%CF%88%CE%B7%CE%BB%CE%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%A6%CE%B1%CE%BB%CE%AC%CF%83%CE%B1%CF%81%CE%BD%CE%B1_%CE%B1%CF%80%CE%BF_%CF%88%CE%B7%CE%BB%CE%AC.jpg",
+   "author": "Nvlastak",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Falasarna_Beach_-_Kr%C3%A9ta_-_panoramio.jpg/1280px-Falasarna_Beach_-_Kr%C3%A9ta_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Falasarna_Beach_-_Kr%C3%A9ta_-_panoramio.jpg",
+   "author": "Pavel Špindler",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Phalasarna_7.jpg/1280px-Phalasarna_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Phalasarna_7.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Phalassarna_Ausgrabungsst%C3%A4tte_008.jpg/1280px-Phalassarna_Ausgrabungsst%C3%A4tte_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Phalassarna_Ausgrabungsst%C3%A4tte_008.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "polyrrinia": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Polyrrhenia_01.jpg/1280px-Polyrrhenia_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Polyrrhenia_01.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Polyrrhenia_05.jpg/1280px-Polyrrhenia_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Polyrrhenia_05.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Polyrrhenia_09.jpg/1280px-Polyrrhenia_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Polyrrhenia_09.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Polyrrinia_1.jpg/1280px-Polyrrinia_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Polyrrinia_1.jpg",
+   "author": "Γιώργος Καμπουράκης",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/KrPolyrrhenia04.jpg/1280px-KrPolyrrhenia04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KrPolyrrhenia04.jpg",
+   "author": "Ziegler175",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/KrPolyrrheniaLO2.jpg/1280px-KrPolyrrheniaLO2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KrPolyrrheniaLO2.jpg",
+   "author": "Ziegler175",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Crete_Polyrrhenia_R03.jpg/1280px-Crete_Polyrrhenia_R03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Crete_Polyrrhenia_R03.jpg",
+   "author": "Marc Ryckaert (MJJR)",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Crete_Polyrrhenia_R02.jpg/1280px-Crete_Polyrrhenia_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Crete_Polyrrhenia_R02.jpg",
+   "author": "Marc Ryckaert (MJJR)",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "chania": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Chania_01.JPG/1280px-Chania_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chania_01.JPG",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Battle_of_Crete_%288445825%29.jpg/1280px-Battle_of_Crete_%288445825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Crete_(8445825).jpg",
+   "author": "U.S. Navy photo by Nicholas Tenorio",
+   "license": "Public domain"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Chania_Old_Harbour_01.jpg/1280px-Chania_Old_Harbour_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chania_Old_Harbour_01.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Chania_old_Harbour_%281%29.jpg/1280px-Chania_old_Harbour_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chania_old_Harbour_(1).jpg",
+   "author": "Przemek Pietrak",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/DSC02955_%CE%A6%CE%AC%CF%81%CE%BF%CF%82_%CE%A7%CE%B1%CE%BD%CE%AF%CF%89%CE%BD.jpg/1280px-DSC02955_%CE%A6%CE%AC%CF%81%CE%BF%CF%82_%CE%A7%CE%B1%CE%BD%CE%AF%CF%89%CE%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:DSC02955_%CE%A6%CE%AC%CF%81%CE%BF%CF%82_%CE%A7%CE%B1%CE%BD%CE%AF%CF%89%CE%BD.jpg",
+   "author": "NIKOLAOS KATSAROS",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Holidays_Greece_-_panoramio_%28151%29.jpg/1280px-Holidays_Greece_-_panoramio_%28151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Holidays_Greece_-_panoramio_(151).jpg",
+   "author": "Roton Piotr",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Old_Port_Chania_Crete.JPG/1280px-Old_Port_Chania_Crete.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Port_Chania_Crete.JPG",
+   "author": "Giorgos N. Vagionis",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Restaurants_on_both_sides_of_the_Mosque_K%C3%BC%C3%A7%C3%BCk_Hasan_in_Chania%2C_Greece.jpg/1280px-Restaurants_on_both_sides_of_the_Mosque_K%C3%BC%C3%A7%C3%BCk_Hasan_in_Chania%2C_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Restaurants_on_both_sides_of_the_Mosque_K%C3%BC%C3%A7%C3%BCk_Hasan_in_Chania,_Greece.jpg",
+   "author": "dronepicr",
+   "license": "CC BY 2.0"
+  }
+ ],
+ "kournas": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lac_de_Kournas.JPG/1280px-Lac_de_Kournas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lac_de_Kournas.JPG",
+   "author": "Aeleftherios",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kournas_Lake%2C_Chania_Regional_Unit%2C_Greece_%281%29.jpg/1280px-Kournas_Lake%2C_Chania_Regional_Unit%2C_Greece_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kournas_Lake,_Chania_Regional_Unit,_Greece_(1).jpg",
+   "author": "Jimzoun",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kreta_-_Kournas-See.jpg/1280px-Kreta_-_Kournas-See.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kreta_-_Kournas-See.jpg",
+   "author": "Taxiarchos228",
+   "license": "FAL"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/It%27s_getting_boooring._-_panoramio.jpg/1280px-It%27s_getting_boooring._-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:It%27s_getting_boooring._-_panoramio.jpg",
+   "author": "oli09x",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/KrKournasSee04.jpg/1280px-KrKournasSee04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KrKournasSee04.jpg",
+   "author": "Ziegler175",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Lake_Kournas_-_panoramio_%284%29.jpg/1280px-Lake_Kournas_-_panoramio_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Kournas_-_panoramio_(4).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Lake_Kournas_-_panoramio_%288%29.jpg/1280px-Lake_Kournas_-_panoramio_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Kournas_-_panoramio_(8).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Lake_Kournas_-_panoramio_%2813%29.jpg/1280px-Lake_Kournas_-_panoramio_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Kournas_-_panoramio_(13).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "georgioupoli": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Agios_Nikolaos_Georgioupolis.jpg/1280px-Agios_Nikolaos_Georgioupolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Agios_Nikolaos_Georgioupolis.jpg",
+   "author": "echiner1",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Georgioupoli_-_panoramio_%2871%29.jpg/1280px-Georgioupoli_-_panoramio_%2871%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgioupoli_-_panoramio_(71).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/La_chapelle_Saint-Nicolas_de_Georgio%C3%BApoli_%28acc%C3%A8s%29_en_juillet_2021.jpg/1280px-La_chapelle_Saint-Nicolas_de_Georgio%C3%BApoli_%28acc%C3%A8s%29_en_juillet_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:La_chapelle_Saint-Nicolas_de_Georgio%C3%BApoli_(acc%C3%A8s)_en_juillet_2021.jpg",
+   "author": "Benoît Prieur",
+   "license": "CC0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Georgioupoli_-_panoramio_%2832%29.jpg/1280px-Georgioupoli_-_panoramio_%2832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgioupoli_-_panoramio_(32).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Georgioupoli_-_panoramio_%2855%29.jpg/1280px-Georgioupoli_-_panoramio_%2855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgioupoli_-_panoramio_(55).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Georgioupuli%2C_Chania%2C_Crete_-_panoramio_%281%29.jpg/1280px-Georgioupuli%2C_Chania%2C_Crete_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgioupuli,_Chania,_Crete_-_panoramio_(1).jpg",
+   "author": "Sorin Craciun",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Holidays_Greece_-_panoramio_%28751%29.jpg/1280px-Holidays_Greece_-_panoramio_%28751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Holidays_Greece_-_panoramio_(751).jpg",
+   "author": "Roton Piotr",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ruin_-_panoramio_%282%29.jpg/1280px-Ruin_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruin_-_panoramio_(2).jpg",
+   "author": "trolvag",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "rethymno": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fortezza_Retimo_1700.JPG/1280px-Fortezza_Retimo_1700.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Fortezza_Retimo_1700.JPG",
+   "author": "Joseph Pitton de Tournefort",
+   "license": "Public domain"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Fortezza_%28Rethymno%29_%2824779349411%29.jpg/1280px-Fortezza_%28Rethymno%29_%2824779349411%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Fortezza_(Rethymno)_(24779349411).jpg",
+   "author": "R9 Studios FL (Thanks to all the fans!!!)",
+   "license": "CC BY 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rethymno_Festung_-_Kanone.jpg/1280px-Rethymno_Festung_-_Kanone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Rethymno_Festung_-_Kanone.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Kreta_%28GR%29%2C_Rethymno%2C_Fortezza%2C_Festungsmauer%2C_Steint%C3%BCrmchen_--_2023_--_8295.jpg/1280px-Kreta_%28GR%29%2C_Rethymno%2C_Fortezza%2C_Festungsmauer%2C_Steint%C3%BCrmchen_--_2023_--_8295.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kreta_(GR),_Rethymno,_Fortezza,_Festungsmauer,_Steint%C3%BCrmchen_--_2023_--_8295.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Rethymno_Fortezza_24.JPG/1280px-Rethymno_Fortezza_24.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Rethymno_Fortezza_24.JPG",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Rethymno_Fortress_June_1_2015_5.JPG/1280px-Rethymno_Fortress_June_1_2015_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Rethymno_Fortress_June_1_2015_5.JPG",
+   "author": "Arno-nl",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Retimno_-_panoramio_%283%29.jpg/1280px-Retimno_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Retimno_-_panoramio_(3).jpg",
+   "author": "Tanya Dedyukhina",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/%CE%95%CF%83%CF%89%CF%84%CE%B5%CF%81%CE%B9%CE%BA%CE%AC_%CF%84%CE%BF%CF%85_%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF%CF%85_%CE%A6%CE%BF%CF%81%CF%84%CE%AD%CF%84%CE%B6%CE%B1%2C_%CE%92%CF%8C%CF%81%CE%B5%CE%B9%CE%BF_%CE%A4%CE%B5%CE%AF%CF%87%CE%BF%CF%82.jpg/1280px-%CE%95%CF%83%CF%89%CF%84%CE%B5%CF%81%CE%B9%CE%BA%CE%AC_%CF%84%CE%BF%CF%85_%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF%CF%85_%CE%A6%CE%BF%CF%81%CF%84%CE%AD%CF%84%CE%B6%CE%B1%2C_%CE%92%CF%8C%CF%81%CE%B5%CE%B9%CE%BF_%CE%A4%CE%B5%CE%AF%CF%87%CE%BF%CF%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%95%CF%83%CF%89%CF%84%CE%B5%CF%81%CE%B9%CE%BA%CE%AC_%CF%84%CE%BF%CF%85_%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF%CF%85_%CE%A6%CE%BF%CF%81%CF%84%CE%AD%CF%84%CE%B6%CE%B1,_%CE%92%CF%8C%CF%81%CE%B5%CE%B9%CE%BF_%CE%A4%CE%B5%CE%AF%CF%87%CE%BF%CF%82.jpg",
+   "author": "George Navro",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "arkadi": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Arkadi_Monastery_Enclosure.jpg/1280px-Arkadi_Monastery_Enclosure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Arkadi_Monastery_Enclosure.jpg",
+   "author": "Prekario",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Arkadi.JPG/1280px-Arkadi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Arkadi.JPG",
+   "author": "Aeleftherios",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kreta-Kloster_Arkadi01.jpg/1280px-Kreta-Kloster_Arkadi01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kreta-Kloster_Arkadi01.jpg",
+   "author": "User:Nikater",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kreta_%28GR%29%2C_Amnatos%2C_Kloster_Arkadi_--_2023_--_8559.jpg/1280px-Kreta_%28GR%29%2C_Amnatos%2C_Kloster_Arkadi_--_2023_--_8559.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kreta_(GR),_Amnatos,_Kloster_Arkadi_--_2023_--_8559.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kreta_%28GR%29%2C_Amnatos%2C_Kloster_Arkadi_--_2023_--_8645.jpg/1280px-Kreta_%28GR%29%2C_Amnatos%2C_Kloster_Arkadi_--_2023_--_8645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kreta_(GR),_Amnatos,_Kloster_Arkadi_--_2023_--_8645.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/202610_Arkadi_Monastery_04.jpg/1280px-202610_Arkadi_Monastery_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:202610_Arkadi_Monastery_04.jpg",
+   "author": "Jonashtand",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/202610_Arkadi_Monastery_09.jpg/1280px-202610_Arkadi_Monastery_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:202610_Arkadi_Monastery_09.jpg",
+   "author": "Jonashtand",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/202610_Arkadi_Monastery_21.jpg/1280px-202610_Arkadi_Monastery_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:202610_Arkadi_Monastery_21.jpg",
+   "author": "Jonashtand",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "margarites": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/KrMargarites04.jpg/1280px-KrMargarites04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KrMargarites04.jpg",
+   "author": "Ziegler175",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/MargaritesMylopotamoy.JPG/1280px-MargaritesMylopotamoy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MargaritesMylopotamoy.JPG",
+   "author": "Koraliap",
+   "license": "CC BY 3.0 gr"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%CE%9D%CE%B1%CF%8C%CF%82_%CE%A0%CE%B1%CE%BD%CE%B1%CE%B3%CE%AF%CE%B1%CF%82%2C_%CE%9C%CE%B1%CF%81%CE%B3%CE%B1%CF%81%CE%AF%CF%84%CE%B5%CF%82_5478.jpg/1280px-%CE%9D%CE%B1%CF%8C%CF%82_%CE%A0%CE%B1%CE%BD%CE%B1%CE%B3%CE%AF%CE%B1%CF%82%2C_%CE%9C%CE%B1%CF%81%CE%B3%CE%B1%CF%81%CE%AF%CF%84%CE%B5%CF%82_5478.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%A0%CE%B1%CE%BD%CE%B1%CE%B3%CE%AF%CE%B1%CF%82,_%CE%9C%CE%B1%CF%81%CE%B3%CE%B1%CF%81%CE%AF%CF%84%CE%B5%CF%82_5478.jpg",
+   "author": "C messier",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%9D%CE%B9%CE%BA%CE%BF%CE%BB%CE%AC%CE%BF%CF%85%2C_%CE%9C%CE%B1%CF%81%CE%B3%CE%B1%CF%81%CE%AF%CF%84%CE%B5%CF%82_5482.jpg/1280px-%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%9D%CE%B9%CE%BA%CE%BF%CE%BB%CE%AC%CE%BF%CF%85%2C_%CE%9C%CE%B1%CF%81%CE%B3%CE%B1%CF%81%CE%AF%CF%84%CE%B5%CF%82_5482.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%9D%CE%B9%CE%BA%CE%BF%CE%BB%CE%AC%CE%BF%CF%85,_%CE%9C%CE%B1%CF%81%CE%B3%CE%B1%CF%81%CE%AF%CF%84%CE%B5%CF%82_5482.jpg",
+   "author": "C messier",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B7_%CE%98%CE%B5%CE%BF%CE%BB%CF%8C%CE%B3%CE%BF%CF%85%2C_%CE%9C%CE%B1%CF%81%CE%B3%CE%B1%CF%81%CE%AF%CF%84%CE%B5%CF%82_5522.jpg/1280px-%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B7_%CE%98%CE%B5%CE%BF%CE%BB%CF%8C%CE%B3%CE%BF%CF%85%2C_%CE%9C%CE%B1%CF%81%CE%B3%CE%B1%CF%81%CE%AF%CF%84%CE%B5%CF%82_5522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B7_%CE%98%CE%B5%CE%BF%CE%BB%CF%8C%CE%B3%CE%BF%CF%85,_%CE%9C%CE%B1%CF%81%CE%B3%CE%B1%CF%81%CE%AF%CF%84%CE%B5%CF%82_5522.jpg",
+   "author": "C messier",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/%CE%9A%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B7%CE%BC%CE%B1_%CE%B1%CE%B3%CE%B3%CE%B5%CE%B9%CE%BF%CF%80%CE%BB%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%AE%CF%82.jpg/1280px-%CE%9A%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B7%CE%BC%CE%B1_%CE%B1%CE%B3%CE%B3%CE%B5%CE%B9%CE%BF%CF%80%CE%BB%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%AE%CF%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B7%CE%BC%CE%B1_%CE%B1%CE%B3%CE%B3%CE%B5%CE%B9%CE%BF%CF%80%CE%BB%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%AE%CF%82.jpg",
+   "author": "Efizerv",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kreta_%28GR%29%2C_Margarites%2C_Wohnhaus%2C_Weinranken_--_2023_--_8667.jpg/1280px-Kreta_%28GR%29%2C_Margarites%2C_Wohnhaus%2C_Weinranken_--_2023_--_8667.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kreta_(GR),_Margarites,_Wohnhaus,_Weinranken_--_2023_--_8667.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Kreta_%28GR%29%2C_Margarites%2C_Wohnhaus%2C_Weinranken_--_2023_--_8670.jpg/1280px-Kreta_%28GR%29%2C_Margarites%2C_Wohnhaus%2C_Weinranken_--_2023_--_8670.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kreta_(GR),_Margarites,_Wohnhaus,_Weinranken_--_2023_--_8670.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "kourtaliotiko": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Kourtaliotiko_Schlucht.jpg/1280px-Kourtaliotiko_Schlucht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kourtaliotiko_Schlucht.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Kourtaliotiko3%28js%29.jpg/1280px-Kourtaliotiko3%28js%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kourtaliotiko3(js).jpg",
+   "author": "Jerzy Strzelecki",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Kourtaliotiko_bent.JPG/1280px-Kourtaliotiko_bent.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kourtaliotiko_bent.JPG",
+   "author": "C messier",
+   "license": "CC0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kourtaliotiko_P2220011.JPG/1280px-Kourtaliotiko_P2220011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kourtaliotiko_P2220011.JPG",
+   "author": "C messier",
+   "license": "CC0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kourtaliotiko_Gorge_03.JPG/1280px-Kourtaliotiko_Gorge_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kourtaliotiko_Gorge_03.JPG",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Foinikas_740_60%2C_Greece_-_panoramio.jpg/1280px-Foinikas_740_60%2C_Greece_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Foinikas_740_60,_Greece_-_panoramio.jpg",
+   "author": "logopop",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Crystal_clear_waters_of_Kourtaliotiko_River_on_the_island_of_Crete%2C_Greece.jpg/1280px-Crystal_clear_waters_of_Kourtaliotiko_River_on_the_island_of_Crete%2C_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Crystal_clear_waters_of_Kourtaliotiko_River_on_the_island_of_Crete,_Greece.jpg",
+   "author": "dronepicr",
+   "license": "CC BY 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/K01_284_Kurtali%C3%B3tikoschlucht%2C_talw%C3%A4rts.jpg/1280px-K01_284_Kurtali%C3%B3tikoschlucht%2C_talw%C3%A4rts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:K01_284_Kurtali%C3%B3tikoschlucht,_talw%C3%A4rts.jpg",
+   "author": "Falk2",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "preveli": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Palmenstrand_von_Preveli_01.jpg/1280px-Palmenstrand_von_Preveli_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Palmenstrand_von_Preveli_01.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Palmenstrand_von_Preveli_12.jpg/1280px-Palmenstrand_von_Preveli_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Palmenstrand_von_Preveli_12.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Crete_%28158%29_%CF%80%CF%81%CE%B5%CE%B2%CE%B5%CE%BB%CE%B7.jpg/1280px-Crete_%28158%29_%CF%80%CF%81%CE%B5%CE%B2%CE%B5%CE%BB%CE%B7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Crete_(158)_%CF%80%CF%81%CE%B5%CE%B2%CE%B5%CE%BB%CE%B7.jpg",
+   "author": "Ellibah",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Palmenstrand_von_Preveli_25.jpg/1280px-Palmenstrand_von_Preveli_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Palmenstrand_von_Preveli_25.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Aerial_view_of_the_palms_surrounding_Preveli_beach%2C_Greece.jpg/1280px-Aerial_view_of_the_palms_surrounding_Preveli_beach%2C_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_palms_surrounding_Preveli_beach,_Greece.jpg",
+   "author": "dronepicr",
+   "license": "CC BY 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Plage_de_Preveli_en_juillet_2013.JPG/1280px-Plage_de_Preveli_en_juillet_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Plage_de_Preveli_en_juillet_2013.JPG",
+   "author": "Benoît Prieur",
+   "license": "CC0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Preveli_Palm_Beach_Panorama_01.JPG/1280px-Preveli_Palm_Beach_Panorama_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Preveli_Palm_Beach_Panorama_01.JPG",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Preveli_Gorge%2C_Rethymno_Prefecture%2C_Greece_-_seen_with_palm_forest_%281%29.jpg/1280px-Preveli_Gorge%2C_Rethymno_Prefecture%2C_Greece_-_seen_with_palm_forest_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Preveli_Gorge,_Rethymno_Prefecture,_Greece_-_seen_with_palm_forest_(1).jpg",
+   "author": "Jimzoun",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "plakias": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Plakias_Ruinenberg.jpg/1280px-Plakias_Ruinenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Plakias_Ruinenberg.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Sonnenuntergang_bei_Plakias.JPG/1280px-Sonnenuntergang_bei_Plakias.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sonnenuntergang_bei_Plakias.JPG",
+   "author": "Leckherchen at German Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Cute_donkey_-_panoramio.jpg/1280px-Cute_donkey_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Cute_donkey_-_panoramio.jpg",
+   "author": "Ondřej Baťa",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Plakias_Kotsifos_05.jpg/1280px-Plakias_Kotsifos_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Plakias_Kotsifos_05.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Plakias_26.jpg/1280px-Plakias_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Plakias_26.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sellia%2C_Myrthios_and_Plakias.jpg/1280px-Sellia%2C_Myrthios_and_Plakias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sellia,_Myrthios_and_Plakias.jpg",
+   "author": "Holger Adams",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Cretan_coast_%281018948453%29.jpg/1280px-Cretan_coast_%281018948453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Cretan_coast_(1018948453).jpg",
+   "author": "Wolfgang Staudt from Saarbruecken, Germany",
+   "license": "CC BY 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Plakias_Beach_Panorama_02.JPG/1280px-Plakias_Beach_Panorama_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Plakias_Beach_Panorama_02.JPG",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "aptera": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/The_monastery_of_Agios_Ioannis_Theologos%2C_it_was_built_during_the_12th_century_and_was_in_function_until_1964%2C_Aptera%2C_Crete.jpg/1280px-The_monastery_of_Agios_Ioannis_Theologos%2C_it_was_built_during_the_12th_century_and_was_in_function_until_1964%2C_Aptera%2C_Crete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_monastery_of_Agios_Ioannis_Theologos,_it_was_built_during_the_12th_century_and_was_in_function_until_1964,_Aptera,_Crete.jpg",
+   "author": "Carole Raddato",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Aptera%2C_Crete_-_30096505804.jpg/1280px-Aptera%2C_Crete_-_30096505804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aptera,_Crete_-_30096505804.jpg",
+   "author": "Carole Raddato",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/The_interior_of_the_three-parted_Roman_vaulted_cistern%2C_Aptera%2C_Crete_-_30640694521.jpg/1280px-The_interior_of_the_three-parted_Roman_vaulted_cistern%2C_Aptera%2C_Crete_-_30640694521.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_interior_of_the_three-parted_Roman_vaulted_cistern,_Aptera,_Crete_-_30640694521.jpg",
+   "author": "Carole Raddato",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Remains_of_one_of_the_two_Roman_baths_constructed_in_the_Roman_period%2C_1st_century_BC_-_4th_century_AD%2C_Aptera%2C_Crete_-_30096489434.jpg/1280px-Remains_of_one_of_the_two_Roman_baths_constructed_in_the_Roman_period%2C_1st_century_BC_-_4th_century_AD%2C_Aptera%2C_Crete_-_30096489434.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Remains_of_one_of_the_two_Roman_baths_constructed_in_the_Roman_period,_1st_century_BC_-_4th_century_AD,_Aptera,_Crete_-_30096489434.jpg",
+   "author": "Carole Raddato",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/The_remains_of_a_small_5th_century_BC_Doric_temple_dedicated_to_Artemis_and_his_brother_Apollo%2C_Aptera%2C_Crete.jpg/1280px-The_remains_of_a_small_5th_century_BC_Doric_temple_dedicated_to_Artemis_and_his_brother_Apollo%2C_Aptera%2C_Crete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_remains_of_a_small_5th_century_BC_Doric_temple_dedicated_to_Artemis_and_his_brother_Apollo,_Aptera,_Crete.jpg",
+   "author": "Carole Raddato",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Aptera%2C_Crete_-_30096470014.jpg/1280px-Aptera%2C_Crete_-_30096470014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aptera,_Crete_-_30096470014.jpg",
+   "author": "Carole Raddato",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/The_55m_long_paved_road_dated_to_the_Hellenistic_period_and_leading_to_the_ancient_theatre%2C_Aptera%2C_Crete.jpg/1280px-The_55m_long_paved_road_dated_to_the_Hellenistic_period_and_leading_to_the_ancient_theatre%2C_Aptera%2C_Crete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_55m_long_paved_road_dated_to_the_Hellenistic_period_and_leading_to_the_ancient_theatre,_Aptera,_Crete.jpg",
+   "author": "Carole Raddato",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/The_orchestra_%28the_smallest_ever_recorded_with_a_diametre_of_18m%29_and_the_preserved_lower_section_of_the_cavea_of_the_ancient_theatre%2C_Aptera%2C_Crete.jpg/1280px-The_orchestra_%28the_smallest_ever_recorded_with_a_diametre_of_18m%29_and_the_preserved_lower_section_of_the_cavea_of_the_ancient_theatre%2C_Aptera%2C_Crete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_orchestra_(the_smallest_ever_recorded_with_a_diametre_of_18m)_and_the_preserved_lower_section_of_the_cavea_of_the_ancient_theatre,_Aptera,_Crete.jpg",
+   "author": "Carole Raddato",
+   "license": "CC BY-SA 2.0"
+  }
+ ],
+ "almyrida": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Almyrida_-_panoramio.jpg/1280px-Almyrida_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Almyrida_-_panoramio.jpg",
+   "author": "Effenberger",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Almyrida_-_panoramio_-_Effenberger.jpg/1280px-Almyrida_-_panoramio_-_Effenberger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Almyrida_-_panoramio_-_Effenberger.jpg",
+   "author": "Effenberger",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Vue_d%27Almyrida_%28La_Can%C3%A9e%2C_Cr%C3%A8te%29.jpg/1280px-Vue_d%27Almyrida_%28La_Can%C3%A9e%2C_Cr%C3%A8te%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vue_d%27Almyrida_(La_Can%C3%A9e,_Cr%C3%A8te).jpg",
+   "author": "Benoît Prieur",
+   "license": "CC0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Vue_de_la_mer_depuis_la_c%C3%B4te_-_Almyrida_%28Cr%C3%A8te%29_-_juillet_2021_%281%29.jpg/1280px-Vue_de_la_mer_depuis_la_c%C3%B4te_-_Almyrida_%28Cr%C3%A8te%29_-_juillet_2021_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vue_de_la_mer_depuis_la_c%C3%B4te_-_Almyrida_(Cr%C3%A8te)_-_juillet_2021_(1).jpg",
+   "author": "Benoît Prieur",
+   "license": "CC0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Vue_de_la_mer_depuis_la_c%C3%B4te_-_Almyrida_%28Cr%C3%A8te%29_-_juillet_2021_%282%29.jpg/1280px-Vue_de_la_mer_depuis_la_c%C3%B4te_-_Almyrida_%28Cr%C3%A8te%29_-_juillet_2021_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vue_de_la_mer_depuis_la_c%C3%B4te_-_Almyrida_(Cr%C3%A8te)_-_juillet_2021_(2).jpg",
+   "author": "Benoît Prieur",
+   "license": "CC0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Waterfront_of_Almyrida_on_the_Island_of_Crete%2C_Greece_2009-04-12.jpg/1280px-Waterfront_of_Almyrida_on_the_Island_of_Crete%2C_Greece_2009-04-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Waterfront_of_Almyrida_on_the_Island_of_Crete,_Greece_2009-04-12.jpg",
+   "author": "Jlundqvi",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Almyrida_-_Kr%C3%A9ta_-_panoramio.jpg/1280px-Almyrida_-_Kr%C3%A9ta_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Almyrida_-_Kr%C3%A9ta_-_panoramio.jpg",
+   "author": "Effenberger",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "stavros": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Holliday_-_Crete_-_panoramio_%285%29.jpg/1280px-Holliday_-_Crete_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Holliday_-_Crete_-_panoramio_(5).jpg",
+   "author": "Roton Piotr",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Holliday_-_Crete_-_panoramio_%286%29.jpg/1280px-Holliday_-_Crete_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Holliday_-_Crete_-_panoramio_(6).jpg",
+   "author": "Roton Piotr",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Spiaggia_di_Stavros_-_panoramio.jpg/1280px-Spiaggia_di_Stavros_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spiaggia_di_Stavros_-_panoramio.jpg",
+   "author": "Maurizio Ceol",
+   "license": "CC BY 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Holidays_Greece_-_panoramio_%28608%29.jpg/1280px-Holidays_Greece_-_panoramio_%28608%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Holidays_Greece_-_panoramio_(608).jpg",
+   "author": "Roton Piotr",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%CE%A3%CF%84%CE%B1%CF%85%CF%81%CF%8C%CF%82_%CE%A7%CE%B1%CE%BD%CE%AF%CF%89%CE%BD_20261012_4547.jpg/1280px-%CE%A3%CF%84%CE%B1%CF%85%CF%81%CF%8C%CF%82_%CE%A7%CE%B1%CE%BD%CE%AF%CF%89%CE%BD_20261012_4547.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%A3%CF%84%CE%B1%CF%85%CF%81%CF%8C%CF%82_%CE%A7%CE%B1%CE%BD%CE%AF%CF%89%CE%BD_20261012_4547.jpg",
+   "author": "C messier",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "seitan": [],
+ "agiatriada": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Agia_Triada_-_Klosterportal_3.jpg/1280px-Agia_Triada_-_Klosterportal_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Agia_Triada_-_Klosterportal_3.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Agia_Triada_-_Klosterhof_-_M%C3%B6nchsquartiere_2.jpg/1280px-Agia_Triada_-_Klosterhof_-_M%C3%B6nchsquartiere_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Agia_Triada_-_Klosterhof_-_M%C3%B6nchsquartiere_2.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Agia_Triada_-_Klosterhof_-_Glockenholz.jpg/1280px-Agia_Triada_-_Klosterhof_-_Glockenholz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Agia_Triada_-_Klosterhof_-_Glockenholz.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Agia_Triada_Monastery%2C_Crete_09.jpg/1280px-Agia_Triada_Monastery%2C_Crete_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Agia_Triada_Monastery,_Crete_09.jpg",
+   "author": "aconcagua (talk)",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Moni_Agias_Triadas_22.jpg/1280px-Moni_Agias_Triadas_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Moni_Agias_Triadas_22.jpg",
+   "author": "Davric",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Moni_Agias_Triadas_ton_Tsangarolon_%2805%29.jpg/1280px-Moni_Agias_Triadas_ton_Tsangarolon_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Moni_Agias_Triadas_ton_Tsangarolon_(05).jpg",
+   "author": "Derbrauni",
+   "license": "CC BY 4.0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Monast%C3%A8re_d%27Agia_Triada_%285%29.jpg/1280px-Monast%C3%A8re_d%27Agia_Triada_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Monast%C3%A8re_d%27Agia_Triada_(5).jpg",
+   "author": "Guerinf",
+   "license": "CC0"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Monast%C3%A8re_d%27Agia_Triada_%2815%29.jpg/1280px-Monast%C3%A8re_d%27Agia_Triada_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Monast%C3%A8re_d%27Agia_Triada_(15).jpg",
+   "author": "Guerinf",
+   "license": "CC0"
+  }
+ ],
+ "limnoupolis": []
+}

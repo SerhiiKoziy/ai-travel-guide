@@ -49,6 +49,7 @@ GUIDES = [
     {"slug": "12-south-france-alps", "file": "12-south-france-alps.html", "group": "europe", "nav": "12. 🏔 Південь Франції: гори влітку й узимку"},
     {"slug": "13-paris", "file": "13-paris.html", "group": "europe", "nav": "13. 🗼 Париж з дітьми: 7 днів без авто"},
     {"slug": "14-pyrenees", "file": "14-pyrenees.html", "group": "europe", "nav": "14. 🏞 Французькі Піренеї: відпочинок 7 днів"},
+    {"slug": "15-crete", "file": "15-crete.html", "group": "europe", "nav": "15. 🏝 Крит: море без поспіху 7 днів"},
 ]
 
 
