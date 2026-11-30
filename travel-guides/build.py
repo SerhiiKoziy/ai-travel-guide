@@ -54,6 +54,7 @@ GUIDES = [
     {"slug": "17-azores", "file": "17-azores.html", "group": "europe", "nav": "17. 🌋 Азори: Сан-Мігел з дітьми — кити й гарячі джерела"},
     {"slug": "18-north-germany", "file": "18-north-germany.html", "group": "europe", "nav": "18. ⚓ Північ Німеччини: Гамбург і Балтика з дітьми"},
     {"slug": "19-albania", "file": "19-albania.html", "group": "europe", "nav": "19. 🦅 Албанія: Рив'єра, Ксаміль і замки з дітьми"},
+    {"slug": "20-prague", "file": "20-prague.html", "group": "europe", "nav": "20. 🏰 Прага й околиці: замки, зоопарк і скельні міста з дітьми"},
 ]
 
 

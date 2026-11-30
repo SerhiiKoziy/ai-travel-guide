@@ -1,0 +1,101 @@
+  /* ===== Prague theme (meta.json "theme": "prague") — Prague + Bohemian surroundings =====
+     Terracotta roofs + Vltava blue + Bohemian gold on cream; a red-and-cream tram-livery band under the header,
+     a slowly turning astronomical-clock dial and golden sparkles in the hero, a spires-and-domes skyline edge,
+     small clock-face section dividers; giant soap bubbles from Charles Bridge buskers are assets/prague.js
+     (off with prefers-reduced-motion). */
+  body.theme-prague{
+    --bg:#faf6ef; --bg-soft:#f2ebdf; --card:#ffffff; --border:#e6dccb;
+    --fg:#211a16; --fg-muted:#665b52;
+    --accent:#1f4e79; --accent-soft:#e3ecf5;
+    --sun:#b8432f; --sun-soft:#f7e2dc; --sand:#efdcb4; --gold:#b8861e;
+    --info:#1f4e79; --info-bg:#e7eef6; --info-border:#c3d4e7;
+    --interview:#a83a28; --interview-bg:#f8e5df; --interview-border:#eac3b8;
+    --shadow:0 1px 2px rgba(40,25,15,.06), 0 8px 24px -12px rgba(40,25,15,.26);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32'%3E%3Cpath d='M0 32q16-14 32 0M32 32q16-14 32 0M-16 16q16-14 32 0M16 16q16-14 32 0M48 16q16-14 32 0' fill='none' stroke='%23b8432f' stroke-opacity='.055' stroke-width='1.2'/%3E%3C/svg%3E");
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) body.theme-prague{
+      --bg:#14110f; --bg-soft:#1b1714; --card:#221d19; --border:#3a312a;
+      --fg:#f3ede6; --fg-muted:#b3a79b;
+      --accent:#86b4e0; --accent-soft:#17283a;
+      --sun:#f08a70; --sun-soft:#3b201a; --sand:#4b3f28; --gold:#e9c46a;
+      --info:#86b4e0; --info-bg:#15263a; --info-border:#2c4b6d;
+      --interview:#f2957c; --interview-bg:#3b201a; --interview-border:#6e3a2c;
+      --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+    }
+  }
+  :root[data-theme="dark"] body.theme-prague{
+    --bg:#14110f; --bg-soft:#1b1714; --card:#221d19; --border:#3a312a;
+    --fg:#f3ede6; --fg-muted:#b3a79b;
+    --accent:#86b4e0; --accent-soft:#17283a;
+    --sun:#f08a70; --sun-soft:#3b201a; --sand:#4b3f28; --gold:#e9c46a;
+    --info:#86b4e0; --info-bg:#15263a; --info-border:#2c4b6d;
+    --interview:#f2957c; --interview-bg:#3b201a; --interview-border:#6e3a2c;
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+  }
+
+  /* Prague tram livery under the sticky header: cream band, red body, thin gold line */
+  .theme-prague header.top{position:sticky;}
+  .theme-prague header.top::after{
+    content:""; position:absolute; left:0; right:0; bottom:-11px; height:11px; pointer-events:none;
+    background:linear-gradient(180deg, #f3e9d2 0 4px, #c0392b 4px 9px, #c8962e 9px 11px);
+    filter:drop-shadow(0 2px 2px rgba(0,0,0,.08));
+  }
+
+  /* hero: dusk overlay, a turning astronomical-clock dial, twinkling gold, spires skyline edge */
+  .theme-prague .hero-wrap::before{
+    background:linear-gradient(180deg, rgba(30,30,60,.15) 0%, rgba(40,30,45,.42) 55%, rgba(20,14,12,.88) 100%);
+  }
+  .theme-prague .hero{position:relative; padding-bottom:84px; overflow:hidden;}
+  .theme-prague .hero .kicker{color:#f6d58b;}
+  .theme-prague .hero .pill{background:rgba(255,245,225,.12); border-color:rgba(246,213,139,.5);}
+  .theme-prague .hero::before{   /* astronomical clock: zodiac ring + sun hand, slowly turning */
+    content:""; position:absolute; top:22px; right:4%; width:132px; height:132px; pointer-events:none; opacity:.85;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='47' fill='%231f4e79' fill-opacity='.55' stroke='%23e9c46a' stroke-width='2.4'/%3E%3Ccircle cx='50' cy='50' r='36' fill='none' stroke='%23e9c46a' stroke-width='1.2' stroke-dasharray='2 3.2'/%3E%3Ccircle cx='50' cy='50' r='24' fill='%23b8432f' fill-opacity='.45' stroke='%23e9c46a' stroke-width='1.2'/%3E%3Cg stroke='%23e9c46a' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M50 5v7M50 88v7M5 50h7M88 50h7M18 18l5 5M77 77l5 5M82 18l-5 5M23 77l-5 5'/%3E%3C/g%3E%3Cpath d='M50 50L50 14' stroke='%23f6d58b' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='20' r='4.5' fill='%23f6d58b'/%3E%3Cpath d='M50 50L72 62' stroke='%23f6d58b' stroke-width='1.8' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='50' r='3' fill='%23f6d58b'/%3E%3C/svg%3E") center/contain no-repeat;
+    filter:drop-shadow(0 4px 10px rgba(0,0,0,.45));
+    animation:pr-dial 60s linear infinite;
+  }
+  @keyframes pr-dial{ to{transform:rotate(360deg);} }
+  .theme-prague .hero::after{    /* golden city sparkles twinkling over the roofs */
+    content:""; position:absolute; inset:0; pointer-events:none; z-index:1;
+    background:
+      radial-gradient(2px 2px at 12% 30%, #f6d58b, transparent 60%),
+      radial-gradient(2px 2px at 28% 18%, #f6d58b, transparent 60%),
+      radial-gradient(1.6px 1.6px at 46% 26%, #fff3cf, transparent 60%),
+      radial-gradient(2px 2px at 63% 14%, #f6d58b, transparent 60%),
+      radial-gradient(1.6px 1.6px at 78% 40%, #fff3cf, transparent 60%),
+      radial-gradient(2px 2px at 90% 58%, #f6d58b, transparent 60%);
+    animation:pr-twinkle 4s ease-in-out infinite alternate;
+  }
+  @keyframes pr-twinkle{ from{opacity:.25;} to{opacity:1;} }
+  .theme-prague .hero-wrap::after{   /* Prague skyline: Týn-like twin spires, domes, castle and cathedral, melting into the page */
+    content:""; position:absolute; left:0; right:0; bottom:-1px; height:52px; z-index:0; pointer-events:none;
+    background:var(--bg);
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='52'%3E%3Cpath d='M0 52V36h10v-6h8v6h6V22l4-14 4 14v-6l4-12 4 12v20h10v-8a8 8 0 0 1 16 0v8h8V28h6l3-10 3 10h6v8h12v-6h6v-4h6v4h6v6h10V18l5-16 5 16v4l4-10 4 10v14h10v-6q8-12 16 0v6h10V30h5l4-12 4 12h5v6h12v-8h6v-6h6v6h6v8h12V24l4-10 4 10v12h10v16z' fill-opacity='.35'/%3E%3Cpath d='M0 52V44q40-6 80 0t80 0 80 0 80 0v8z'/%3E%3C/svg%3E") 0 100%/320px 52px repeat-x;
+            mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='52'%3E%3Cpath d='M0 52V36h10v-6h8v6h6V22l4-14 4 14v-6l4-12 4 12v20h10v-8a8 8 0 0 1 16 0v8h8V28h6l3-10 3 10h6v8h12v-6h6v-4h6v4h6v6h10V18l5-16 5 16v4l4-10 4 10v14h10v-6q8-12 16 0v6h10V30h5l4-12 4 12h5v6h12v-8h6v-6h6v6h6v8h12V24l4-10 4 10v12h10v16z' fill-opacity='.35'/%3E%3Cpath d='M0 52V44q40-6 80 0t80 0 80 0 80 0v8z'/%3E%3C/svg%3E") 0 100%/320px 52px repeat-x;
+  }
+  @media (max-width:700px){
+    .theme-prague .hero::before{width:78px; height:78px; top:12px; right:3%;}
+  }
+
+  /* headings, dividers, cards */
+  .theme-prague article h2 .num{background:var(--sun); box-shadow:0 4px 12px -4px var(--sun), inset 0 3px 0 rgba(255,255,255,.4);}
+  .theme-prague article section + section::before{   /* little clock face between gold lines */
+    content:""; display:block; height:22px; margin:-30px auto 34px; max-width:220px; border:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='22'%3E%3Cpath d='M8 11h84M128 11h84' stroke='%23b8861e' stroke-opacity='.6' stroke-width='1.4'/%3E%3Ccircle cx='96' cy='11' r='2' fill='%23b8861e' fill-opacity='.6'/%3E%3Ccircle cx='124' cy='11' r='2' fill='%23b8861e' fill-opacity='.6'/%3E%3Ccircle cx='110' cy='11' r='9' fill='%231f4e79' fill-opacity='.12' stroke='%23b8432f' stroke-width='1.6'/%3E%3Cpath d='M110 11V5.5M110 11l4 2.5' stroke='%23b8432f' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/220px 22px no-repeat;
+  }
+  .theme-prague .section-desc{color:var(--accent);}
+  .theme-prague .card, .theme-prague .day, .theme-prague .hotel, .theme-prague .stat, .theme-prague .decision, .theme-prague .blogger{
+    background-image:linear-gradient(180deg, color-mix(in srgb, var(--sun-soft) 60%, transparent), transparent 64px);
+  }
+  .theme-prague footer.page::before{content:"🏰 🕰 🚋 🌉 🪨"; display:block; letter-spacing:.5em; margin-bottom:8px;}
+
+  /* soap-bubble canvas + toggle (assets/prague.js) */
+  .soap-canvas{position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:15;}
+  .soap-toggle{
+    position:fixed; right:14px; bottom:14px; z-index:30; width:42px; height:42px; border-radius:50%;
+    border:1px solid var(--border); background:var(--card); color:var(--accent); font-size:20px; cursor:pointer;
+    box-shadow:var(--shadow);
+  }
+  .soap-toggle[aria-pressed="false"]{opacity:.55;}
+  @media (prefers-reduced-motion: reduce){ .theme-prague .hero::before, .theme-prague .hero::after{animation:none;} }

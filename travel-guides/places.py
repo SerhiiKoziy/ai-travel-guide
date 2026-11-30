@@ -91,7 +91,7 @@ def fmt_drive(km: int, mins: int) -> str:
     return f"≈ {km} км · ≈ {t} за кермом"
 
 
-TRANSIT = {"train": "🚆 Потяг", "metro": "🚇 Метро / RER", "bus": "🚌 Автобус", "taxi": "🚕 Таксі", "walk": "🚶 Пішки", "flight": "✈️ Переліт", "ferry": "⛴ Пором", "cable": "🚡 Канатна дорога"}
+TRANSIT = {"train": "🚆 Потяг", "metro": "🚇 Метро / RER", "bus": "🚌 Автобус", "taxi": "🚕 Таксі", "walk": "🚶 Пішки", "flight": "✈️ Переліт", "ferry": "⛴ Пором", "cable": "🚡 Канатна дорога", "tram": "🚋 Трамвай / метро"}
 
 
 def is_transit_day(stops: list) -> bool:

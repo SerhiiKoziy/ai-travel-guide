@@ -1,0 +1,204 @@
+{
+ "_doc": "Curated on a contact sheet 2026-11-30. Zoo, castle and Pravčická refetched from narrower categories; Pravčická arch photos picked by hand (the category filter dropped them). Dropped signs, postcards, flood and winter shots, a model, street scenes and a memorial.",
+ "zoo": {
+  "order": [
+   5,
+   1,
+   3,
+   6,
+   0,
+   7,
+   2
+  ]
+ },
+ "castle": {
+  "order": [
+   2,
+   3,
+   1,
+   4,
+   5,
+   6,
+   0,
+   7
+  ]
+ },
+ "charles": {
+  "order": [
+   4,
+   5,
+   6,
+   3,
+   0,
+   1
+  ]
+ },
+ "petrin": {
+  "order": [
+   0,
+   6,
+   7,
+   5,
+   2,
+   3
+  ]
+ },
+ "oldtown": {
+  "order": [
+   0,
+   3,
+   1,
+   2,
+   5,
+   7,
+   6
+  ]
+ },
+ "vltava": {
+  "order": [
+   1,
+   2,
+   5,
+   3,
+   6,
+   0,
+   7
+  ]
+ },
+ "vysehrad": {
+  "order": [
+   5,
+   1,
+   0,
+   4,
+   7
+  ]
+ },
+ "karlstejn": {
+  "order": [
+   0,
+   6,
+   1,
+   2,
+   4,
+   7,
+   3
+  ]
+ },
+ "amerika": {
+  "order": [
+   0,
+   3,
+   7,
+   5,
+   6,
+   2,
+   4
+  ]
+ },
+ "kutnahora": {
+  "order": [
+   0,
+   2,
+   3,
+   4,
+   6,
+   5
+  ]
+ },
+ "pravcicka": {
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "divoka": {
+  "order": [
+   0,
+   1,
+   4,
+   7,
+   3,
+   5
+  ]
+ },
+ "bastei": {
+  "order": [
+   0,
+   1,
+   7,
+   2,
+   4,
+   6
+  ]
+ },
+ "decin": {
+  "order": [
+   6,
+   1,
+   7,
+   5,
+   0,
+   4
+  ]
+ },
+ "tiske": {
+  "order": [
+   0,
+   6,
+   1,
+   3,
+   4,
+   7,
+   2
+  ]
+ },
+ "kokorin": {
+  "order": [
+   6,
+   3,
+   4,
+   5,
+   0,
+   7,
+   2
+  ]
+ },
+ "melnik": {
+  "order": [
+   0,
+   7,
+   1,
+   3,
+   4,
+   6
+  ]
+ },
+ "prachov": {
+  "order": [
+   6,
+   5,
+   1,
+   2,
+   7,
+   3
+  ]
+ },
+ "trosky": {
+  "order": [
+   1,
+   7,
+   4,
+   3,
+   5,
+   2,
+   6
+  ]
+ }
+}
