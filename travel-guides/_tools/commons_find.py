@@ -11,7 +11,10 @@ def api(**p):
     for attempt in range(5):
         try:
             time.sleep(1.5)
-            return json.load(urllib.request.urlopen(req, timeout=30))
+            r = json.load(urllib.request.urlopen(req, timeout=30))
+            if "error" in r:          # API-level rate limit comes back as JSON, not HTTP 429
+                time.sleep(10 * (attempt + 1)); continue
+            return r
         except urllib.error.HTTPError as e:
             if e.code != 429:
                 raise

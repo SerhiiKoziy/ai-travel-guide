@@ -56,6 +56,7 @@ GUIDES = [
     {"slug": "19-albania", "file": "19-albania.html", "group": "europe", "nav": "19. 🦅 Албанія: Рив'єра, Ксаміль і замки з дітьми"},
     {"slug": "20-prague", "file": "20-prague.html", "group": "europe", "nav": "20. 🏰 Прага й околиці: замки, зоопарк і скельні міста з дітьми"},
     {"slug": "21-mallorca", "file": "21-mallorca.html", "group": "europe", "nav": "21. 🏝 Майорка з дітьми: мілке море, Форментор і бірюзові бухти"},
+    {"slug": "22-andalusia", "file": "22-andalusia.html", "group": "europe", "nav": "22. 🍊 Південь Іспанії: Севілья, Альгамбра й Ронда з дітьми"},
 ]
 
 

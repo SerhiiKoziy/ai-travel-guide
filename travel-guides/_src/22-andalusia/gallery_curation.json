@@ -1,0 +1,202 @@
+{
+ "_doc": "Curated on contact sheets 2026-11-30. Mezquita sources switched to the hypostyle hall (the main category only had cathedral choir shots). Dropped plaques, a vineyard, campers, a mantis, an engraving and antenna shots.",
+ "plazaespana": {
+  "order": [
+   0,
+   7,
+   3,
+   6,
+   1,
+   2
+  ]
+ },
+ "alcazarsev": {
+  "order": [
+   4,
+   2,
+   1,
+   6,
+   0,
+   3
+  ]
+ },
+ "catedralsev": {
+  "order": [
+   0,
+   1,
+   4,
+   3,
+   7
+  ]
+ },
+ "santacruz": {
+  "order": [
+   7,
+   5,
+   6,
+   1,
+   4
+  ]
+ },
+ "setas": {
+  "order": [
+   6,
+   1,
+   7,
+   5,
+   0,
+   4
+  ]
+ },
+ "ronda": {
+  "order": [
+   7,
+   3,
+   4,
+   6,
+   0,
+   1,
+   2,
+   5
+  ]
+ },
+ "setenil": {
+  "order": [
+   7,
+   3,
+   6,
+   1,
+   4,
+   5,
+   2
+  ]
+ },
+ "mezquita": {
+  "order": [
+   5,
+   4,
+   6,
+   0,
+   2,
+   1
+  ]
+ },
+ "alcazarcor": {
+  "order": [
+   5,
+   7,
+   6,
+   0,
+   2
+  ]
+ },
+ "puenteromano": {
+  "order": [
+   6,
+   0,
+   7,
+   1,
+   4,
+   2
+  ]
+ },
+ "torcal": {
+  "order": [
+   0,
+   2,
+   1,
+   6,
+   5,
+   7
+  ]
+ },
+ "dolmenes": {
+  "order": [
+   0,
+   6,
+   2,
+   5,
+   4
+  ]
+ },
+ "alhambra": {
+  "order": [
+   7,
+   1,
+   2,
+   3,
+   4,
+   6
+  ]
+ },
+ "sannicolas": {
+  "order": [
+   1,
+   0,
+   4,
+   3,
+   2,
+   5
+  ]
+ },
+ "nerjacave": {
+  "order": [
+   2,
+   3,
+   4,
+   1,
+   0,
+   6
+  ]
+ },
+ "balcon": {
+  "order": [
+   4,
+   2,
+   0,
+   5,
+   6,
+   1
+  ]
+ },
+ "frigiliana": {
+  "order": [
+   0,
+   3,
+   7,
+   1,
+   2,
+   4
+  ]
+ },
+ "cadiz": {
+  "order": [
+   0,
+   5,
+   3,
+   1,
+   2,
+   6
+  ]
+ },
+ "pampaneira": {
+  "order": [
+   2,
+   4,
+   6,
+   3,
+   7,
+   0
+  ]
+ },
+ "malaga": {
+  "order": [
+   6,
+   3,
+   4,
+   0,
+   2,
+   7
+  ]
+ }
+}
