@@ -55,6 +55,7 @@ GUIDES = [
     {"slug": "18-north-germany", "file": "18-north-germany.html", "group": "europe", "nav": "18. ⚓ Північ Німеччини: Гамбург і Балтика з дітьми"},
     {"slug": "19-albania", "file": "19-albania.html", "group": "europe", "nav": "19. 🦅 Албанія: Рив'єра, Ксаміль і замки з дітьми"},
     {"slug": "20-prague", "file": "20-prague.html", "group": "europe", "nav": "20. 🏰 Прага й околиці: замки, зоопарк і скельні міста з дітьми"},
+    {"slug": "21-mallorca", "file": "21-mallorca.html", "group": "europe", "nav": "21. 🏝 Майорка з дітьми: мілке море, Форментор і бірюзові бухти"},
 ]
 
 

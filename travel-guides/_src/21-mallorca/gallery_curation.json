@@ -1,0 +1,224 @@
+{
+ "_doc": "Curated on a contact sheet 2026-11-30. Es Colomer has no Commons category: photos added to gallery.json by hand from a file search (Mirador Colomers panoramio, Mirador de Formentor, CapFormentor-pjt2). Dropped signs, maps, plans, a beetle and a wedding shot.",
+ "alcudia": {
+  "order": [
+   6,
+   1,
+   7,
+   5,
+   4,
+   2
+  ]
+ },
+ "alcudiabeach": {
+  "order": [
+   4,
+   3,
+   5,
+   0,
+   7,
+   6
+  ]
+ },
+ "albufera": {
+  "order": [
+   6,
+   4,
+   1,
+   5,
+   7,
+   0
+  ]
+ },
+ "pollenca": {
+  "order": [
+   4,
+   2,
+   0,
+   6,
+   5,
+   3,
+   1
+  ]
+ },
+ "formentor": {
+  "order": [
+   0,
+   5,
+   4,
+   7,
+   6
+  ]
+ },
+ "colomer": {
+  "order": [
+   4,
+   5,
+   6,
+   12,
+   1,
+   10,
+   9,
+   0
+  ]
+ },
+ "formentorbeach": {
+  "order": [
+   4,
+   0,
+   3,
+   1,
+   2,
+   5,
+   7
+  ]
+ },
+ "lluc": {
+  "order": [
+   0,
+   3,
+   4,
+   1,
+   7,
+   2
+  ]
+ },
+ "soller": {
+  "order": [
+   2,
+   3,
+   0,
+   1,
+   4,
+   6
+  ]
+ },
+ "portsoller": {
+  "order": [
+   4,
+   6,
+   7,
+   3,
+   5,
+   2,
+   0,
+   1
+  ]
+ },
+ "sacalobra": {
+  "order": [
+   6,
+   7,
+   0,
+   3,
+   2,
+   1
+  ]
+ },
+ "drach": {
+  "order": [
+   3,
+   0,
+   2,
+   1,
+   5,
+   6,
+   7,
+   4
+  ]
+ },
+ "portocolom": {
+  "order": [
+   7,
+   5,
+   4,
+   6,
+   0,
+   3
+  ]
+ },
+ "santsalvador": {
+  "order": [
+   0,
+   4,
+   5,
+   6,
+   7,
+   2
+  ]
+ },
+ "mondrago": {
+  "order": [
+   2,
+   4,
+   6,
+   0,
+   3,
+   1,
+   7,
+   5
+  ]
+ },
+ "calodesmoro": {
+  "order": [
+   7,
+   0,
+   4,
+   5,
+   6,
+   3,
+   1
+  ]
+ },
+ "estrenc": {
+  "order": [
+   1,
+   3,
+   0,
+   7,
+   5,
+   2,
+   4
+  ]
+ },
+ "palma": {
+  "order": [
+   7,
+   5,
+   1,
+   2,
+   3,
+   4,
+   0,
+   6
+  ]
+ },
+ "bellver": {
+  "order": [
+   4,
+   2,
+   3
+  ]
+ },
+ "valldemossa": {
+  "order": [
+   5,
+   3,
+   4,
+   2,
+   6,
+   0
+  ]
+ },
+ "aquarium": {
+  "order": [
+   7,
+   0,
+   6,
+   5,
+   3,
+   4,
+   2
+  ]
+ }
+}

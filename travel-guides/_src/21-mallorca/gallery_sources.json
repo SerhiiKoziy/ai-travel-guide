@@ -1,0 +1,23 @@
+{
+ "alcudia": ["City walls of Alcúdia", "Porta del Moll (Alcúdia)", "Ancient Roman theatre of Pollentia", "Pollentia"],
+ "alcudiabeach": ["Platja d'Alcúdia", "Platja de Muro"],
+ "albufera": ["S'Albufera de Mallorca", "Animals of S'Albufera de Mallorca"],
+ "pollenca": ["El Calvari (Pollença)", "Views from El Calvari (Pollença)", "Mount Calvary chapel in Pollença"],
+ "formentor": ["Far de Formentor", "Views from Far de Formentor"],
+ "colomer": ["Cap de Formentor|Colomer|Mirador|Albercuix", "Formentor|Colomer|Mirador|Albercuix"],
+ "formentorbeach": ["Platja de Formentor", "Formentor from Platja del Port de Pollença"],
+ "lluc": ["Santuari de Lluc", "Basilica of Santuari de Lluc"],
+ "soller": ["Trams on road Ma-11 (Sóller-Port)", "Ferrocarril de Sóller", "Sóller"],
+ "portsoller": ["Port de Sóller", "Sa Creu lighthouses"],
+ "sacalobra": ["Sa Calobra", "Torrent de Pareis beach", "Carretera de la Calobra", "La Calobra beach"],
+ "drach": ["Llac Martel", "Coves del Drac-Inside", "Bodies of Water in Coves del Drac"],
+ "portocolom": ["Port of Portocolom", "Portocolom", "Far de Portocolom"],
+ "santsalvador": ["Puig de Sant Salvador", "Photographs by Asurnipal-Sant Salvador"],
+ "mondrago": ["Cala Mondragó", "S’Amarador", "Mondragó Natural Park"],
+ "calodesmoro": ["Cala del Moro"],
+ "estrenc": ["Es Trenc", "Es Trenc-Salobrar de Campos Natural Park"],
+ "palma": ["Exterior of Cathedral of Palma de Mallorca", "Illuminated rose window of the Cathedral of Mallorca", "Cathedral of Palma de Mallorca"],
+ "bellver": ["Bellver Castle"],
+ "valldemossa": ["Valldemossa", "Valldemossa Charterhouse"],
+ "aquarium": ["Interior of Palma Aquarium", "Palma Aquarium"]
+}
