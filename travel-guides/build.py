@@ -58,6 +58,7 @@ GUIDES = [
     {"slug": "21-mallorca", "file": "21-mallorca.html", "group": "europe", "nav": "21. 🏝 Майорка з дітьми: мілке море, Форментор і бірюзові бухти"},
     {"slug": "22-andalusia", "file": "22-andalusia.html", "group": "europe", "nav": "22. 🍊 Південь Іспанії: Севілья, Альгамбра й Ронда з дітьми"},
     {"slug": "23-capri", "file": "23-capri.html", "group": "europe", "nav": "23. 🍋 Капрі й Сорренто з дітьми: Блакитний грот і дайвінг"},
+    {"slug": "24-barcelona", "file": "24-barcelona.html", "group": "europe", "nav": "24. 🦎 Барселона й околиці з дітьми: Гауді, Монтсеррат і Коста-Брава"},
 ]
 
 

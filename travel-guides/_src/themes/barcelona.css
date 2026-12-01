@@ -1,0 +1,96 @@
+  /* ===== Barcelona theme (meta.json "theme": "barcelona") — Gaudí trencadís, panot tiles, skyline =====
+     Catalan red + Mediterranean blue + mosaic ochre/green on warm stone; a trencadís (broken-tile mosaic)
+     band under the header, a slowly turning "panot flor" pavement tile as a sun and a warm glow in the hero,
+     a skyline edge with the Sagrada Família spires, Torre Glòries and Montjuïc, panot-flower section dividers;
+     colourful mosaic shards drifting down now and then are assets/barcelona.js (off with prefers-reduced-motion). */
+  body.theme-barcelona{
+    --bg:#fcf8f2; --bg-soft:#f4ede2; --card:#ffffff; --border:#e8ddcc;
+    --fg:#1f1d22; --fg-muted:#625d66;
+    --accent:#c92a2a; --accent-soft:#fbe4e1;
+    --sun:#e8890c; --sun-soft:#fdebd2; --sand:#f3e2c2; --gold:#d19a1d;
+    --info:#1864ab; --info-bg:#e5eff9; --info-border:#b9d1ec;
+    --interview:#b4532a; --interview-bg:#fae6db; --interview-border:#eec4ad;
+    --shadow:0 1px 2px rgba(40,25,20,.06), 0 8px 24px -12px rgba(40,25,20,.26);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cg fill='none' stroke='%23c92a2a' stroke-opacity='.05' stroke-width='1.2'%3E%3Cpath d='M24 14q4 6 0 10-4-4 0-10zM34 24q-6 4-10 0 4-4 10 0zM24 34q-4-6 0-10 4 4 0 10zM14 24q6-4 10 0-4 4-10 0z'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) body.theme-barcelona{
+      --bg:#141114; --bg-soft:#1b171b; --card:#221d22; --border:#3a3238;
+      --fg:#f2eeef; --fg-muted:#b0a8ad;
+      --accent:#ff7b72; --accent-soft:#3a1d1d;
+      --sun:#f5a742; --sun-soft:#3a2a12; --sand:#463824; --gold:#f0c060;
+      --info:#74b3f0; --info-bg:#142538; --info-border:#284a70;
+      --interview:#f19a72; --interview-bg:#3a2219; --interview-border:#6c3a26;
+      --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+    }
+  }
+  :root[data-theme="dark"] body.theme-barcelona{
+    --bg:#141114; --bg-soft:#1b171b; --card:#221d22; --border:#3a3238;
+    --fg:#f2eeef; --fg-muted:#b0a8ad;
+    --accent:#ff7b72; --accent-soft:#3a1d1d;
+    --sun:#f5a742; --sun-soft:#3a2a12; --sand:#463824; --gold:#f0c060;
+    --info:#74b3f0; --info-bg:#142538; --info-border:#284a70;
+    --interview:#f19a72; --interview-bg:#3a2219; --interview-border:#6c3a26;
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+  }
+
+  /* trencadís band under the sticky header: irregular broken-tile shards with white grout */
+  .theme-barcelona header.top{position:sticky;}
+  .theme-barcelona header.top::after{
+    content:""; position:absolute; left:0; right:0; bottom:-12px; height:12px; pointer-events:none;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='12'%3E%3Crect width='60' height='12' fill='%23fdfaf4'/%3E%3Cg stroke='%23fdfaf4' stroke-width='1'%3E%3Cpath d='M0 0h9l-2 7H0z' fill='%231864ab'/%3E%3Cpath d='M9 0h8l2 6-10 1z' fill='%23e8890c'/%3E%3Cpath d='M0 7h7l1 5H0z' fill='%232b8a3e'/%3E%3Cpath d='M7 7l12-1 1 6H8z' fill='%23c92a2a'/%3E%3Cpath d='M17 0h11l-3 5-6 1z' fill='%232b8a3e'/%3E%3Cpath d='M19 6l6-1 5 7H20z' fill='%23d19a1d'/%3E%3Cpath d='M28 0h9l-1 7-11-2z' fill='%23c92a2a'/%3E%3Cpath d='M25 5l11 2 2 5h-8z' fill='%231864ab'/%3E%3Cpath d='M37 0h10l-3 6-8 1z' fill='%23d19a1d'/%3E%3Cpath d='M36 7l8-1 3 6h-9z' fill='%232b8a3e'/%3E%3Cpath d='M47 0h13v5l-16 1z' fill='%231864ab'/%3E%3Cpath d='M44 6l16-1v7H47z' fill='%23e8890c'/%3E%3C/g%3E%3C/svg%3E") 0 0/60px 12px repeat-x;
+    filter:drop-shadow(0 2px 2px rgba(0,0,0,.08));
+  }
+
+  /* hero: warm Mediterranean overlay, a turning panot-flower tile as the sun, skyline edge */
+  .theme-barcelona .hero-wrap::before{
+    background:linear-gradient(180deg, rgba(60,20,20,.10) 0%, rgba(50,20,30,.36) 55%, rgba(25,12,18,.86) 100%);
+  }
+  .theme-barcelona .hero{position:relative; padding-bottom:88px; overflow:hidden;}
+  .theme-barcelona .hero .kicker{color:#ffd28a;}
+  .theme-barcelona .hero .pill{background:rgba(255,245,235,.12); border-color:rgba(255,210,138,.5);}
+  .theme-barcelona .hero::before{   /* "panot flor": the four-petal flower of Barcelona's pavement tile */
+    content:""; position:absolute; top:20px; right:4%; width:120px; height:120px; pointer-events:none; opacity:.92;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Crect x='-46' y='-46' width='92' height='92' rx='6' fill='%23fff3e0' fill-opacity='.9' stroke='%23d19a1d' stroke-width='2'/%3E%3Cg fill='%23c92a2a' fill-opacity='.85'%3E%3Cpath id='p' d='M0 -6q-14 -14 0 -34 14 20 0 34z'/%3E%3Cuse href='%23p' transform='rotate(90)'/%3E%3Cuse href='%23p' transform='rotate(180)'/%3E%3Cuse href='%23p' transform='rotate(270)'/%3E%3C/g%3E%3Cg fill='%231864ab' fill-opacity='.8'%3E%3Ccircle cx='-34' cy='-34' r='7'/%3E%3Ccircle cx='34' cy='-34' r='7'/%3E%3Ccircle cx='34' cy='34' r='7'/%3E%3Ccircle cx='-34' cy='34' r='7'/%3E%3C/g%3E%3Ccircle r='6' fill='%23e8890c'/%3E%3C/svg%3E") center/contain no-repeat;
+    filter:drop-shadow(0 4px 10px rgba(0,0,0,.45));
+    animation:bc-turn 40s linear infinite;
+  }
+  @keyframes bc-turn{ to{transform:rotate(360deg);} }
+  .theme-barcelona .hero::after{    /* warm sun glow */
+    content:""; position:absolute; top:-60px; left:-60px; width:260px; height:260px; pointer-events:none; z-index:0;
+    background:radial-gradient(circle, rgba(255,190,110,.45) 0%, rgba(255,140,80,.18) 40%, transparent 70%);
+    animation:bc-glow 6s ease-in-out infinite alternate;
+  }
+  @keyframes bc-glow{ from{opacity:.55; transform:scale(.92);} to{opacity:1; transform:scale(1.06);} }
+  .theme-barcelona .hero > *{position:relative; z-index:1;}
+  .theme-barcelona .hero-wrap::after{   /* skyline: Montjuïc hill, blocks, Sagrada Família spires, Torre Glòries bullet */
+    content:""; position:absolute; left:0; right:0; bottom:-1px; height:60px; z-index:0; pointer-events:none;
+    background:var(--bg);
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='60'%3E%3Cpath d='M0 60V40q30-14 60-10t40 8h10v-8h12v-6h10v10h14l6-24 3-8 3 8 4-16 3-8 3 8 4 16 3-8 3 8 4-12 3-10 3 10 4 14 3-6 3 6 6 18h20v-6h10v-8h14v12h18q4-30 14-30t14 30h16v-8h12v-6h12v14h40q30-12 60-6t50 8v24z' fill-opacity='.38'/%3E%3Cpath d='M0 60V52q60-8 120 0t120 0 120 0 120 0v8z'/%3E%3C/svg%3E") 0 100%/480px 60px repeat-x;
+            mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='60'%3E%3Cpath d='M0 60V40q30-14 60-10t40 8h10v-8h12v-6h10v10h14l6-24 3-8 3 8 4-16 3-8 3 8 4 16 3-8 3 8 4-12 3-10 3 10 4 14 3-6 3 6 6 18h20v-6h10v-8h14v12h18q4-30 14-30t14 30h16v-8h12v-6h12v14h40q30-12 60-6t50 8v24z' fill-opacity='.38'/%3E%3Cpath d='M0 60V52q60-8 120 0t120 0 120 0 120 0v8z'/%3E%3C/svg%3E") 0 100%/480px 60px repeat-x;
+  }
+  @media (max-width:700px){
+    .theme-barcelona .hero::before{width:72px; height:72px; top:12px; right:3%;}
+  }
+
+  /* headings, dividers, cards */
+  .theme-barcelona article h2 .num{background:var(--accent); box-shadow:0 4px 12px -4px var(--accent), inset 0 3px 0 rgba(255,255,255,.4);}
+  .theme-barcelona article section + section::before{   /* a small panot flower between two mosaic dashes */
+    content:""; display:block; height:22px; margin:-30px auto 34px; max-width:220px; border:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='22'%3E%3Cg stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M14 11h14' stroke='%231864ab'/%3E%3Cpath d='M34 11h14' stroke='%23e8890c'/%3E%3Cpath d='M54 11h14' stroke='%232b8a3e'/%3E%3Cpath d='M74 11h14' stroke='%23d19a1d'/%3E%3Cpath d='M132 11h14' stroke='%23d19a1d'/%3E%3Cpath d='M152 11h14' stroke='%232b8a3e'/%3E%3Cpath d='M172 11h14' stroke='%23e8890c'/%3E%3Cpath d='M192 11h14' stroke='%231864ab'/%3E%3C/g%3E%3Cg transform='translate(110 11)' fill='%23c92a2a'%3E%3Cpath id='q' d='M0 -2q-5 -4 0 -9 5 5 0 9z'/%3E%3Cuse href='%23q' transform='rotate(90)'/%3E%3Cuse href='%23q' transform='rotate(180)'/%3E%3Cuse href='%23q' transform='rotate(270)'/%3E%3C/g%3E%3C/svg%3E") center/220px 22px no-repeat;
+  }
+  .theme-barcelona .section-desc{color:var(--accent);}
+  .theme-barcelona .card, .theme-barcelona .day, .theme-barcelona .hotel, .theme-barcelona .stat, .theme-barcelona .decision, .theme-barcelona .blogger{
+    background-image:linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 60%, transparent), transparent 64px);
+  }
+  .theme-barcelona footer.page::before{content:"🦎 ⛪ 🏖 🍅 🎨"; display:block; letter-spacing:.5em; margin-bottom:8px;}
+
+  /* mosaic-shard canvas + toggle (assets/barcelona.js) */
+  .shard-canvas{position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:15;}
+  .shard-toggle{
+    position:fixed; right:14px; bottom:14px; z-index:30; width:42px; height:42px; border-radius:50%;
+    border:1px solid var(--border); background:var(--card); color:var(--accent); font-size:20px; cursor:pointer;
+    box-shadow:var(--shadow);
+  }
+  .shard-toggle[aria-pressed="false"]{opacity:.55;}
+  @media (prefers-reduced-motion: reduce){ .theme-barcelona .hero::before, .theme-barcelona .hero::after{animation:none;} }

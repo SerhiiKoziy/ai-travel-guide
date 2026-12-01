@@ -1,0 +1,96 @@
+{
+ "sagrada": [
+  "Interiors of the Sagrada Família",
+  "Exterior of the Sagrada Família",
+  "Christ Tower of the Sagrada Família"
+ ],
+ "parkguell": [
+  "El Drac (Parc Güell)",
+  "Main square (Parc Güell)",
+  "Larger entrance building (Parc Güell)"
+ ],
+ "batllo": [
+  "Main facade of Casa Batlló",
+  "Entrance to Casa Batlló"
+ ],
+ "boqueria": [
+  "Mercat de la Boqueria",
+  "Interior of Mercat de la Boqueria"
+ ],
+ "gotic": [
+  "Carrer del Bisbe bridge",
+  "Cathedral of Barcelona",
+  "Santa Maria del Mar (Barcelona)"
+ ],
+ "barceloneta": [
+  "Platja de la Barceloneta"
+ ],
+ "ciutadella": [
+  "Cascada del Parc de la Ciutadella",
+  "Parc de la Ciutadella"
+ ],
+ "montjuic": [
+  "Magic Fountain of Montjuïc",
+  "Palau Nacional (Barcelona)",
+  "Montjuïc Cable Car"
+ ],
+ "cosmocaixa": [
+  "Interior of CosmoCaixa Barcelona",
+  "Exterior of the CosmoCaixa Barcelona"
+ ],
+ "bunkers": [
+  "Bunkers del Carmel",
+  "Turó de la Rovira"
+ ],
+ "montserrat": [
+  "Muntanya de Montserrat",
+  "Monestir de Montserrat"
+ ],
+ "girona": [
+  "Cases de l'Onyar",
+  "Girona Cathedral",
+  "Pont de les Peixateries Velles"
+ ],
+ "empuries": [
+  "Empúries",
+  "Neapolis (Empúries)"
+ ],
+ "santmarti": [
+  "Sant Martí d'Empúries"
+ ],
+ "aiguamolls": [
+  "Aiguamolls de l'Empordà"
+ ],
+ "capdecreus": [
+  "Cap de Creus Lighthouse",
+  "Cap de Creus"
+ ],
+ "cadaques": [
+  "Beaches of Cadaqués",
+  "Platja Gran (Cadaqués)",
+  "Cadaqués"
+ ],
+ "figueres": [
+  "Teatre-Museu Dalí (Figueres)",
+  "Dome of Teatre-Museu Dalí",
+  "Interior of Teatre-Museu Dalí (Figueres)"
+ ],
+ "besalu": [
+  "Bridge of Besalú",
+  "Besalú"
+ ],
+ "calella": [
+  "Port Bo (Calella de Palafrugell)",
+  "Platja de Portbò",
+  "Conjunt les Voltes (Palafrugell)"
+ ],
+ "tossa": [
+  "Vila Vella (Tossa de Mar)",
+  "Tossa de Mar"
+ ],
+ "sitges": [
+  "Church of Sant Bartomeu i Santa Tecla (Sitges)",
+  "Beaches of Sitges",
+  "Sitges"
+ ]
+}
