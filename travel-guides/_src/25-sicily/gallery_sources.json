@@ -1,0 +1,23 @@
+{
+ "acitrezza": ["Isole dei Ciclopi", "Aci Trezza", "Harbour of Aci Trezza"],
+ "catania": ["Fontana dell'Elefante (Catania)", "Piazza del Duomo (Catania)", "Piscaria (Catania)"],
+ "etna": ["Rifugio Sapienza", "Etna gondola lift", "Volcanic craters of Etna"],
+ "alcantara": ["Gole dell'Alcantara", "Columnar igneous rocks of Alcantara canyon"],
+ "taormina": ["Ancient Greek-Roman theatre (Taormina)", "Corso Umberto (Taormina)"],
+ "isolabella": ["Isola Bella (Taormina)"],
+ "castelmola": ["Castelmola", "Castle of Castelmola"],
+ "savoca": ["Savoca"],
+ "neapolis": ["Ancient Greek theatre (Syracuse)", "Orecchio di Dionisio (Syracuse)"],
+ "ortigia": ["Piazza Duomo (Syracuse)", "Fonte Aretusa (Syracuse)", "Ortigia"],
+ "plemmirio": ["Plemmirio", "Capo Murro di Porco lighthouse"],
+ "noto": ["Cathedral (Noto) - Exterior", "Palazzo Nicolaci di Villadorata (Noto)"],
+ "vendicari": ["Riserva naturale orientata Oasi faunistica di Vendicari", "Spiaggia di Calamosche", "Torre di Vendicari (Noto)"],
+ "marzamemi": ["Marzamemi", "Buildings in Marzamemi"],
+ "fontanebianche": ["Fontane Bianche (Syracuse)"],
+ "modica": ["Duomo (Modica)", "Modica"],
+ "ragusa": ["San Giorgio (Ragusa)", "Ragusa Ibla", "Giardino Ibleo (Ragusa)"],
+ "villaromana": ["Villa Romana del Casale - Big Game Hunt mosaic", "Villa Romana del Casale - Bikini Girls mosaic", "Villa del Casale (Piazza Armerina)"],
+ "valletempli": ["Temple of Concordia (Agrigento)", "Temple of Hera (Agrigento)", "Valle dei Templi"],
+ "scaladeiturchi": ["Scala dei Turchi"],
+ "caltagirone": ["Stairway of Santa Maria del Monte (Caltagirone)", "Caltagirone ceramics"]
+}

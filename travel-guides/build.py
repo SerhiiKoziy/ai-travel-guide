@@ -59,6 +59,7 @@ GUIDES = [
     {"slug": "22-andalusia", "file": "22-andalusia.html", "group": "europe", "nav": "22. 🍊 Південь Іспанії: Севілья, Альгамбра й Ронда з дітьми"},
     {"slug": "23-capri", "file": "23-capri.html", "group": "europe", "nav": "23. 🍋 Капрі й Сорренто з дітьми: Блакитний грот і дайвінг"},
     {"slug": "24-barcelona", "file": "24-barcelona.html", "group": "europe", "nav": "24. 🦎 Барселона й околиці з дітьми: Гауді, Монтсеррат і Коста-Брава"},
+    {"slug": "25-sicily", "file": "25-sicily.html", "group": "europe", "nav": "25. 🌋 Сицилія з дітьми: Етна, Таорміна, Сиракузи й бароко"},
 ]
 
 
