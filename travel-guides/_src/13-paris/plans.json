@@ -22,7 +22,7 @@
     {
      "title": "Субота: приліт → Ейфелева вежа → мерехтіння з Трокадеро",
      "stops": ["@airportCDG", "~metro", "@baseParis", "~walk", "eiffel", "~walk", "birhakeim", "~walk", "trocadero", "~metro", "@baseParis"],
-     "move": "✈️ WAW → CDG · 🚇 RER B + метро ≈ 1 год",
+     "move": "✈️ BIO → CDG · 🚇 RER B + метро ≈ 1 год",
      "note": "RER B до Denfert-Rochereau чи Saint-Michel, далі метро до La Motte-Picquet (квиток «Paris Région ⇄ Aéroports» €14, дитина 4–9 — €7). Після заселення — пішки до вежі (15 хв), ліфт на 2-й поверх за онлайн-квитком, пікнік на Марсовому полі. Через міст Бір-Акейм — на Трокадеро, дочекатися першого мерехтіння після заходу сонця.",
      "food": "Пікнік з багетом, сирами й полуницею з Monoprix на вулиці Комерс; ввечері — креп у крепрі біля Трокадеро.",
      "rainy": "Вежу перенести на неділю; натомість — Musée de l'Homme чи акваріум Cinéaqua під Трокадеро."
@@ -70,7 +70,7 @@
     {
      "title": "П'ятниця: Діснейленд з відкриття → TGV у CDG → додому",
      "stops": ["@baseDisney", "~walk", "disneyland", "~walk", "@stationChessy", "~train", "@airportCDG"],
-     "move": "🚆 TGV або шатл ≈ 15–45 хв · ✈️ CDG → WAW",
+     "move": "🚆 TGV або шатл ≈ 15–45 хв · ✈️ CDG → BIO",
      "note": "Валізи — в камеру схову на вході до парків. З відкриття — Fantasyland без черг: «Dumbo», «It's a small world», «Peter Pan's Flight», замок і дракон у підземеллі. До 16:00 — за валізами й на TGV з Marne-la-Vallée до аеропорту CDG 2 (≈ 10 хв, ≈ €20–30, квитки на SNCF Connect) або шатл Magical Shuttle. Найкраще — рейс після 19:00.",
      "food": "Обід у парку — Pizzeria Bella Notte чи Cowboy Cookout; закуски в дорогу — у Val d'Europe.",
      "rainy": "Більшість атракціонів Fantasyland — під дахом; парад можуть скасувати."
@@ -86,7 +86,7 @@
     {
      "title": "Приліт → Ейфелева вежа → мерехтіння з Трокадеро",
      "stops": ["@airportCDG", "~metro", "@baseParis", "~walk", "eiffel", "~walk", "trocadero", "~metro", "@baseParis"],
-     "move": "✈️ WAW → CDG · 🚇 RER B + метро ≈ 1 год",
+     "move": "✈️ BIO → CDG · 🚇 RER B + метро ≈ 1 год",
      "note": "Як у 7-денному плані: вежа за онлайн-квитком, пікнік на Марсовому полі, мерехтіння з Трокадеро.",
      "food": "Пікнік на Марсовому полі; креп увечері.",
      "rainy": "Акваріум Cinéaqua під Трокадеро."
@@ -118,7 +118,7 @@
     {
      "title": "Ранок у Діснейленді → TGV у CDG",
      "stops": ["@baseDisney", "~walk", "disneyland", "~walk", "@stationChessy", "~train", "@airportCDG"],
-     "move": "🚆 TGV ≈ 10 хв · ✈️ CDG → WAW",
+     "move": "🚆 TGV ≈ 10 хв · ✈️ CDG → BIO",
      "note": "Повторити улюблені атракціони з відкриття (потрібен квиток на 2 дні), валізи — у камері схову. TGV до CDG 2.",
      "food": "Обід у Val d'Europe.",
      "rainy": "Disney Village і магазини."

@@ -1,5 +1,5 @@
 {
- "_doc": "Winter (March 2027) trip: fly WAW -> OSL, SJ day train Oslo Airport -> Trondheim (Dovre line), SJ night train 475 Trondheim -> Bodø (resumes 1 Feb 2027), rental car from Bodø airport, Torghatten ferry Bodø -> Moskenes, Lofoten by car, one-way drop at Evenes (EVE). '~train'/'~ferry'/'~walk' hops drawn through @via shape points; car days routed by OSRM.",
+ "_doc": "Winter (March 2027) trip: fly BIO -> (AMS/FRA/MUC) -> OSL, return EVE -> OSL -> (AMS/FRA) -> BIO, SJ day train Oslo Airport -> Trondheim (Dovre line), SJ night train 475 Trondheim -> Bodø (resumes 1 Feb 2027), rental car from Bodø airport, Torghatten ferry Bodø -> Moskenes, Lofoten by car, one-way drop at Evenes (EVE). '~train'/'~ferry'/'~walk' hops drawn through @via shape points; car days routed by OSRM.",
  "default": "7",
  "colors": [
   "#1971c2",
@@ -282,7 +282,7 @@
       "~walk",
       "@hotelTRD"
      ],
-     "move": "✈️ WAW → OSL · 🚆 SJ, ≈ 6 год 30 хв просто з аеропорту",
+     "move": "✈️ BIO → OSL (1 пересадка) · 🚆 SJ, ≈ 6 год 30 хв просто з аеропорту",
      "note": "Потяги SJ на Тронгейм зупиняються на станції під терміналом Гардермуена — в Осло можна навіть не заїжджати (<i>зупинку конкретного рейсу потрібно перевірити</i>). Беріть місця у вагоні <b>«Familie»</b> з ігровою кімнатою. Найгарніша ділянка — засніжене плато Доврефьєлль між Домбосом і Оппдалом. Увечері — заселення біля вокзалу.",
      "food": "Перекус на борту (кафе SJ) або свої бутерброди; вечеря — біля готелю, продукти в REMA 1000 / Coop.",
      "rainy": "Погода не важлива — увесь день у потязі."
@@ -393,7 +393,7 @@
       "@baseSVO",
       "@airportEVE"
      ],
-     "move": "🚗 ≈ 170 км, ≈ 2,5–3 год · ✈️ EVE → OSL → WAW",
+     "move": "🚗 ≈ 170 км, ≈ 2,5–3 год · ✈️ EVE → OSL → AMS/FRA → BIO",
      "note": "Виїжджайте із запасом 1 год: E10 через Лофаст — гірські ділянки й тунелі, взимку можливі колони за снігоочисником. Заправте авто перед здачею (заправка в Евенесі біля аеропорту — <i>перевірити</i>).",
      "food": "Сніданок у рорбу; перекус в аеропорту.",
      "rainy": "Сильна хуртовина → стан дороги на vegvesen.no/trafikk і телефон 175."
@@ -431,7 +431,7 @@
       "~walk",
       "@hotelTRD"
      ],
-     "move": "✈️ WAW → OSL · 🚆 SJ, ≈ 6 год 30 хв просто з аеропорту",
+     "move": "✈️ BIO → OSL (1 пересадка) · 🚆 SJ, ≈ 6 год 30 хв просто з аеропорту",
      "note": "Потяги SJ на Тронгейм зупиняються на станції під терміналом Гардермуена — в Осло можна навіть не заїжджати (<i>зупинку конкретного рейсу потрібно перевірити</i>). Беріть місця у вагоні <b>«Familie»</b> з ігровою кімнатою. Найгарніша ділянка — засніжене плато Доврефьєлль між Домбосом і Оппдалом. Увечері — заселення біля вокзалу.",
      "food": "Перекус на борту (кафе SJ) або свої бутерброди; вечеря — біля готелю, продукти в REMA 1000 / Coop.",
      "rainy": "Погода не важлива — увесь день у потязі."
@@ -566,7 +566,7 @@
       "@baseSVO",
       "@airportEVE"
      ],
-     "move": "🚗 ≈ 170 км, ≈ 2,5–3 год · ✈️ EVE → OSL → WAW",
+     "move": "🚗 ≈ 170 км, ≈ 2,5–3 год · ✈️ EVE → OSL → AMS/FRA → BIO",
      "note": "Виїжджайте із запасом 1 год: E10 через Лофаст — гірські ділянки й тунелі, взимку можливі колони за снігоочисником. Заправте авто перед здачею (заправка в Евенесі біля аеропорту — <i>перевірити</i>).",
      "food": "Сніданок у рорбу; перекус в аеропорту.",
      "rainy": "Сильна хуртовина → стан дороги на vegvesen.no/trafikk і телефон 175."
