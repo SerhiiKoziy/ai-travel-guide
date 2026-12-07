@@ -1,0 +1,196 @@
+{
+ "_doc": "Curated on a contact sheet 2026-12-07. Dropped Wartburg car photos, engravings/postcards, a menu, plaques, dinner photos at Käthe Wohlfahrt, a floor plan and black-and-white shots.",
+ "rothenburg": {
+  "order": [
+   0,
+   1,
+   7,
+   4,
+   5,
+   6
+  ]
+ },
+ "rothwall": {
+  "order": [
+   6,
+   7,
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "kathe": {
+  "order": [
+   0,
+   1,
+   5,
+   6,
+   7
+  ]
+ },
+ "dinkelsbuehl": {
+  "order": [
+   5,
+   2,
+   3,
+   4,
+   6,
+   7
+  ]
+ },
+ "nuremberg": {
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   7
+  ]
+ },
+ "kaiserburg": {
+  "order": [
+   7,
+   6,
+   4,
+   0,
+   2,
+   3
+  ]
+ },
+ "wartburg": {
+  "order": [
+   0,
+   4,
+   1,
+   2,
+   3
+  ]
+ },
+ "wernigerode": {
+  "order": [
+   5,
+   1,
+   2,
+   3,
+   4,
+   6
+  ]
+ },
+ "schlosswern": {
+  "order": [
+   5,
+   0,
+   2,
+   1,
+   6,
+   3
+  ]
+ },
+ "brocken": {
+  "order": [
+   0,
+   6,
+   5,
+   4,
+   3,
+   7
+  ]
+ },
+ "quedlinburg": {
+  "order": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6
+  ]
+ },
+ "quedschloss": {
+  "order": [
+   1,
+   6,
+   2,
+   3,
+   7
+  ]
+ },
+ "stolberg": {
+  "order": [
+   7,
+   4,
+   0,
+   3,
+   5
+  ]
+ },
+ "josephskreuz": {
+  "order": [
+   2,
+   3,
+   0,
+   4,
+   1
+  ]
+ },
+ "goslar": {
+  "order": [
+   0,
+   7,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "kaiserpfalz": {
+  "order": [
+   0,
+   4,
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ "ruebeland": {
+  "order": [
+   1,
+   0,
+   5,
+   6
+  ]
+ },
+ "falkenstein": {
+  "order": [
+   0,
+   3,
+   1,
+   2,
+   5,
+   6
+  ]
+ },
+ "erfurt": {
+  "order": [
+   4,
+   1,
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ "michelstadt": {
+  "order": [
+   3,
+   0,
+   2,
+   4,
+   1,
+   5
+  ]
+ }
+}
