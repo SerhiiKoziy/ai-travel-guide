@@ -1,0 +1,109 @@
+{
+ "_doc": "Videos from our YouTube channel @ThreeDaysAway (found 2026-12-07 via channel search): places = shot at a guide location, region = elsewhere in the region (list under the map).",
+ "places": {
+  "gaztelugatxe": [
+   {
+    "id": "rNGfIRN1yo0",
+    "title": "San Juan de Gaztelugatxe: схід сонця, 241 сходинка й узбережжя"
+   },
+   {
+    "id": "OzROI3VAVaA",
+    "title": "Гастелугаче з дрона (4K): світанок і каплиця"
+   }
+  ],
+  "sansebastian": [
+   {
+    "id": "3RNtT8IJiPI",
+    "title": "Прогулянка Сан-Себастьяном (4K): пляж Ла-Конча в сонячний день"
+   }
+  ],
+  "puente": [
+   {
+    "id": "z0FSytYk38Q",
+    "title": "Гечо: міст Біская (Bizkaiko Zubia)"
+   }
+  ],
+  "bilbao": [
+   {
+    "id": "dYT2JKxu5mA",
+    "title": "Музей Гуггенгайма"
+   },
+   {
+    "id": "NdieoQUHTNY",
+    "title": "Більбао: ринок Ла-Рібера"
+   }
+  ],
+  "castro": [
+   {
+    "id": "70mqmF_Snu8",
+    "title": "Кастро-Урдіалес"
+   },
+   {
+    "id": "pcoaGDhn65g",
+    "title": "Кастро-Урдіалес: набережна"
+   }
+  ],
+  "cabarceno": [
+   {
+    "id": "D9AAKs07GBs",
+    "title": "Сафарі на авто парком Кабарсено"
+   }
+  ]
+ },
+ "region": {
+  "title": "Країна Басків і Кантабрія на нашому YouTube-каналі",
+  "note": "Ми живемо в Більбао, тож цей регіон знімаємо найчастіше: прогулянки узбережжям, гори Горбея й Уркіола, залізничний музей.",
+  "videos": [
+   {
+    "id": "hOR4ojqUj-c",
+    "title": "Від Баррики до Пленсії: зелені скелі й захід сонця",
+    "place": "Баррика — Пленсія"
+   },
+   {
+    "id": "DicfWafyuzk",
+    "title": "Політ над Сопеланою",
+    "place": "Сопелана"
+   },
+   {
+    "id": "cYqP06WT0rc",
+    "title": "Дорога з Гечо до Сан-Себастьяна з даху авто",
+    "place": "Гечо → Сан-Себастьян"
+   },
+   {
+    "id": "FN17mm6fwCc",
+    "title": "Похід парком Горбея: туман і зелені гори",
+    "place": "Горбея"
+   },
+   {
+    "id": "8PAi-FHMnWs",
+    "title": "Природний парк Уркіола",
+    "place": "Уркіола"
+   },
+   {
+    "id": "Ckoz_b4MFqQ",
+    "title": "Баскський залізничний музей: поїздка ретропотягом тунелями",
+    "place": "Аспейтія"
+   },
+   {
+    "id": "pqTMJ5w8-kk",
+    "title": "Осінній дощовий день у Країні Басків",
+    "place": "Біская"
+   },
+   {
+    "id": "r5sijfsGuAE",
+    "title": "Осінній похід біля Більбао",
+    "place": "Біская"
+   },
+   {
+    "id": "lrTBuInEUcU",
+    "title": "Сан-Роке-де-Ріом'єра",
+    "place": "Кантабрія"
+   },
+   {
+    "id": "5QEJiZ2lw00",
+    "title": "Біарриц (4K): Великий пляж і скеля Діви Марії",
+    "place": "Біарриц, Франція — 1,5 год від Більбао"
+   }
+  ]
+ }
+}

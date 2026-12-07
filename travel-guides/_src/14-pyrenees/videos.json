@@ -1,0 +1,29 @@
+{
+ "_doc": "Videos from our YouTube channel @ThreeDaysAway (found 2026-12-07 via channel search): places = shot at a guide location, region = elsewhere in the region (list under the map).",
+ "region": {
+  "title": "Піренеї на нашому YouTube-каналі",
+  "note": "Французьких Піренеїв у нас ще немає, але є зимова Андорра в тих самих горах і Біарриц, повз який ви проїжджаєте дорогою з Більбао.",
+  "videos": [
+   {
+    "id": "5QEJiZ2lw00",
+    "title": "Біарриц (4K): Великий пляж і скеля Діви Марії",
+    "place": "Біарриц — дорогою з Більбао"
+   },
+   {
+    "id": "GP53hjEM3yQ",
+    "title": "Зимова Андорра-ла-Велья з авто",
+    "place": "Андорра"
+   },
+   {
+    "id": "bM4RjNGpwxE",
+    "title": "Андорра, день 2: засніжені гори",
+    "place": "Андорра"
+   },
+   {
+    "id": "89f7DCaEKc8",
+    "title": "Собачі упряжки з хаскі в Андоррі",
+    "place": "Андорра"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "_doc": "Videos from our YouTube channel @ThreeDaysAway (found 2026-12-07 via channel search): places = shot at a guide location, region = elsewhere in the region (list under the map).",
+ "region": {
+  "title": "Прованс на нашому YouTube-каналі",
+  "note": "Узбережжя Провансу біля Марселя — ≈ 2 год від Мустьє й озера Сент-Круа.",
+  "videos": [
+   {
+    "id": "ExTiJELtFFY",
+    "title": "Кассіс (4K)",
+    "place": "Кассіс"
+   },
+   {
+    "id": "mXDEQPUCqmo",
+    "title": "Оглядовий майданчик Пор-Мью (4K)",
+    "place": "Каланки, Кассіс"
+   }
+  ]
+ }
+}

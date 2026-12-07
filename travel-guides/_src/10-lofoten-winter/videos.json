@@ -1,0 +1,34 @@
+{
+ "_doc": "Videos from our YouTube channel @ThreeDaysAway (found 2026-12-07 via channel search): places = shot at a guide location, region = elsewhere in the region (list under the map).",
+ "region": {
+  "title": "Норвегія на нашому YouTube-каналі",
+  "note": "Лофотенів у нас на каналі ще немає, зате є осіння поїздка фіордами — для наступної подорожі Норвегією.",
+  "videos": [
+   {
+    "id": "iewOdP2JzHg",
+    "title": "Дорога Норвегією: Тролльстіген — Гейрангер — Флом",
+    "place": "Фіорди"
+   },
+   {
+    "id": "-wR2Gh5Dp1o",
+    "title": "Похід на Амлагольтен: фіорди згори",
+    "place": "Мере-ог-Ромсдал"
+   },
+   {
+    "id": "rHunyNs0rao",
+    "title": "Морський парк Олесунна: пінгвіни й риби",
+    "place": "Олесунн"
+   },
+   {
+    "id": "HP1NQc5eHDY",
+    "title": "Осінні фіорди біля Олесунна",
+    "place": "Олесунн"
+   },
+   {
+    "id": "GtbfWgh5d-M",
+    "title": "Норвегія з висоти",
+    "place": "Норвегія"
+   }
+  ]
+ }
+}

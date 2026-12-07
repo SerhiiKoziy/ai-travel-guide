@@ -1,0 +1,29 @@
+{
+ "_doc": "Videos from our YouTube channel @ThreeDaysAway (found 2026-12-07 via channel search): places = shot at a guide location, region = elsewhere in the region (list under the map).",
+ "region": {
+  "title": "Зимові Піренеї на нашому YouTube-каналі",
+  "note": "Пантікоси в нас ще немає, але є зимова Андорра — ті самі Піренеї, засніжені дороги й собачі упряжки.",
+  "videos": [
+   {
+    "id": "89f7DCaEKc8",
+    "title": "Собачі упряжки з хаскі в Андоррі",
+    "place": "Андорра"
+   },
+   {
+    "id": "abFKlKzPa00",
+    "title": "Андорра, день 3: засніжені гори",
+    "place": "Андорра"
+   },
+   {
+    "id": "mT-WIdgMI6g",
+    "title": "Андорра, день 4: глибоко в горах",
+    "place": "Андорра"
+   },
+   {
+    "id": "GP53hjEM3yQ",
+    "title": "Зимова Андорра-ла-Велья з авто",
+    "place": "Андорра"
+   }
+  ]
+ }
+}

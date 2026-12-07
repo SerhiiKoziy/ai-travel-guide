@@ -1,0 +1,39 @@
+{
+ "_doc": "Videos from our YouTube channel @ThreeDaysAway (found 2026-12-07 via channel search): places = shot at a guide location, region = elsewhere in the region (list under the map).",
+ "region": {
+  "title": "Північна Німеччина на нашому YouTube-каналі",
+  "note": "Містечка Нижньої Саксонії біля Ільцена й річка Ауе, дорога до Люнебурга й заходи сонця півночі — ≈ 1–1,5 год на південь від Гамбурга.",
+  "videos": [
+   {
+    "id": "tc40LQgGX1Q",
+    "title": "Заходи сонця північної Німеччини (4K)",
+    "place": "Північна Німеччина"
+   },
+   {
+    "id": "pbseEOv2kE4",
+    "title": "Дорога до Люнебурга (4K)",
+    "place": "Люнебург"
+   },
+   {
+    "id": "SE5iNG3aOTA",
+    "title": "Середньовічне свято Burgfest: лицарі й замок",
+    "place": "Бад-Бодентайх"
+   },
+   {
+    "id": "Vi8DAfG_nAg",
+    "title": "Прогулянка Бад-Бодентайхом",
+    "place": "Бад-Бодентайх"
+   },
+   {
+    "id": "Cq_E8O3G5qg",
+    "title": "Таємниці річки Ауе",
+    "place": "Річка Ауе"
+   },
+   {
+    "id": "RJJAEoG3RJA",
+    "title": "Гамбург: ботанічний сад",
+    "place": "Гамбург"
+   }
+  ]
+ }
+}

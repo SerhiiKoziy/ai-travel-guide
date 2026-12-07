@@ -430,3 +430,32 @@
     else if (h.indexOf('place-') === 0) openCard(h);
   });
 })();
+
+/* Lite YouTube players (places.py yt_player): the thumbnail turns into a youtube-nocookie iframe on click,
+   so nothing from YouTube loads until the reader presses play. The "🎬 Відео з каналу" chip on a place card
+   opens the card's details and scrolls to its videos. */
+(function(){
+  document.addEventListener('click', function(e){
+    var play = e.target.closest && e.target.closest('.yt-play');
+    if(play){
+      var fig = play.closest('.yt'), id = fig.getAttribute('data-yt');
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&playsinline=1';
+      f.title = fig.querySelector('.yt-t') ? fig.querySelector('.yt-t').textContent : 'YouTube';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.allowFullscreen = true; f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      f.className = 'yt-frame';
+      play.replaceWith(f);
+      return;
+    }
+    var chip = e.target.closest && e.target.closest('[data-open-video]');
+    if(chip){
+      var card = chip.closest('.place'), det = card && card.querySelector('details.place-more');
+      if(det){
+        det.open = true;
+        var box = det.querySelector('.yt-box');
+        if(box) setTimeout(function(){ box.scrollIntoView({behavior: 'smooth', block: 'center'}); }, 60);
+      }
+    }
+  });
+})();

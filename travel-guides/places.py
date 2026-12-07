@@ -364,8 +364,41 @@ def shot_block(loc: dict) -> str:
     return f'<div class="shot-box"><h4>📸 Інста-кадр</h4>{"".join(rows)}<p>{shot_link(loc)}</p></div>'
 
 
+YT_CHANNEL = "https://www.youtube.com/@ThreeDaysAway"
+
+
+def yt_player(v: dict) -> str:
+    """Lite YouTube player: a thumbnail with a play button; assets/places.js swaps in the iframe on click,
+    so no YouTube scripts or cookies load until the reader actually presses play."""
+    vid, title = html.escape(v["id"]), html.escape(v.get("title", ""))
+    place = f'<span class="yt-place">{html.escape(v["place"])}</span>' if v.get("place") else ""
+    return (f'<figure class="yt" data-yt="{vid}">'
+            f'<button type="button" class="yt-play" aria-label="Відтворити: {title}">'
+            f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
+            f'<span class="yt-btn" aria-hidden="true"></span></button>'
+            f'<figcaption>{place}<span class="yt-t">{title}</span>'
+            f'<a href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">YouTube ↗</a></figcaption></figure>')
+
+
+def video_block(videos: list) -> str:
+    if not videos:
+        return ""
+    return (f'<div class="yt-box"><h4>🎬 Відео з нашого каналу</h4>'
+            f'<div class="yt-grid">{"".join(yt_player(v) for v in videos)}</div></div>')
+
+
+def region_videos_block(region: dict) -> str:
+    """Videos from the channel shot in the guide's region but not at one of its locations: a list under the map."""
+    if not region or not region.get("videos"):
+        return ""
+    note = f'<p class="section-desc">{region["note"]}</p>' if region.get("note") else ""
+    return (f'<section class="yt-region tour-only"><h3 class="places-h">🎬 {html.escape(region.get("title", "Цей регіон на нашому YouTube-каналі"))}</h3>{note}'
+            f'<div class="yt-grid yt-grid-wide">{"".join(yt_player(v) for v in region["videos"])}</div>'
+            f'<p class="yt-channel"><a href="{YT_CHANNEL}" target="_blank" rel="noopener">▶ Канал Three Days Away на YouTube ↗</a></p></section>')
+
+
 def render_places(locs_list: list, gallery: dict, plans: dict, routes: dict,
-                  hikes: list = None, trails: dict = None) -> str:
+                  hikes: list = None, trails: dict = None, region: dict = None) -> str:
     locs = {l["key"]: l for l in locs_list}
     model = plan_model(plans, routes, locs)
     hk = hike_model(hikes or [], trails or {})
@@ -400,17 +433,18 @@ def render_places(locs_list: list, gallery: dict, plans: dict, routes: dict,
       <div class="place-meta">
         <span class="day-chip" style="--dc:{color}">{f'День {day}' if day else ''}</span>
         <span class="kid {kid_cls}">{kid_txt}</span>
-        <a class="gm" href="{html.escape(gm_link(loc['q']))}" target="_blank" rel="noopener">📍 Google Maps</a>{shot_link(loc)}
+        <a class="gm" href="{html.escape(gm_link(loc['q']))}" target="_blank" rel="noopener">📍 Google Maps</a>{shot_link(loc)}{f'<button type="button" class="gm yt-chip" data-open-video>🎬 Відео з каналу</button>' if loc.get('videos') else ''}
       </div>
     </div>
   </div>
   <details class="place-more">
-    <summary><span>Детальніше: опис, історія{', ' + str(len(photos)) + ' фото' if photos else ''}</span></summary>
+    <summary><span>Детальніше: опис, історія{', ' + str(len(photos)) + ' фото' if photos else ''}{', відео' if loc.get('videos') else ''}</span></summary>
     <div class="place-full">
       {slider(key, photos)}
       <div class="place-text">
         <h4>🧭 Що робити</h4>{loc['full']}
         {shot_block(loc)}
+        {video_block(loc.get('videos'))}
         <h4>📜 Історія</h4>{loc['history']}
       </div>
     </div>
@@ -489,6 +523,7 @@ def render_places(locs_list: list, gallery: dict, plans: dict, routes: dict,
   <p class="muted it-foot">Час за кермом — оцінка роутера OSRM; з малюком додавайте ~30%. Натисніть на день, щоб виділити його на карті.</p>
 </div>
 {render_hikes(hk, gallery, locs) if hk else ''}
+{region_videos_block(region)}
 <h3 class="places-h tour-only">📍 Локації маршруту</h3>
 <div class="places tour-list tour-only">{''.join(cards)}
 </div>

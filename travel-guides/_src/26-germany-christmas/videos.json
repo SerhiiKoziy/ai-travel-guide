@@ -1,0 +1,54 @@
+{
+ "_doc": "Videos from our YouTube channel @ThreeDaysAway (found 2026-12-07 via channel search): places = shot at a guide location, region = elsewhere in the region (list under the map).",
+ "places": {
+  "stolberg": [
+   {
+    "id": "gdUzrks5GTk",
+    "title": "Штольберг (Гарц) пішки (4K): тихий ранок в історичному селі"
+   },
+   {
+    "id": "f0ROiyGhQQg",
+    "title": "Штольберг в Адвент"
+   },
+   {
+    "id": "ETRrUiL_EY8",
+    "title": "Штольберг: зимовий ранок"
+   },
+   {
+    "id": "4SvExNy0Jqw",
+    "title": "Штольберг уночі"
+   }
+  ]
+ },
+ "region": {
+  "title": "Німеччина й різдвяні ярмарки на нашому YouTube-каналі",
+  "note": "Ще кілька місць з наших поїздок: село в Гарці, замок Гогенцоллерн на півдні, Дрезден і різдвяні ярмарки Ельзасу за кордоном з Німеччиною.",
+  "videos": [
+   {
+    "id": "1N74fEEiwSk",
+    "title": "Гарц: село в горах",
+    "place": "Гарц"
+   },
+   {
+    "id": "onyilNYZxq0",
+    "title": "Замок Гогенцоллерн (4K)",
+    "place": "Баден-Вюртемберг, південь"
+   },
+   {
+    "id": "7mH49i8WDT8",
+    "title": "Дрезден пішки (4K): Фрауенкірхе й Цвінгер",
+    "place": "Дрезден, Саксонія"
+   },
+   {
+    "id": "ec9yphuDEfQ",
+    "title": "Різдвяний Кольмар (4K): вогні старого міста Ельзасу",
+    "place": "Кольмар, Франція"
+   },
+   {
+    "id": "0IOPmw_0-b4",
+    "title": "Різдвяний Страсбург (4K): собор і прикраси",
+    "place": "Страсбург, Франція"
+   }
+  ]
+ }
+}

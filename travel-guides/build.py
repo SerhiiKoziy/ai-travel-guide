@@ -76,6 +76,11 @@ def load_locations(d: Path) -> list:
             loc["shot"] = shot
             if "photo" not in loc["cats"]:
                 loc["cats"] = loc["cats"] + ["photo"]
+    vp = d / "videos.json"   # {"places": {key: [{id, title}]}, "region": {...}}: videos from our YouTube channel
+    vids = json.loads(vp.read_text()).get("places", {}) if vp.exists() else {}
+    for loc in locs:
+        if vids.get(loc["key"]):
+            loc["videos"] = vids[loc["key"]]
     return locs
 
 
@@ -310,7 +315,8 @@ def build_page(guide: dict, template: str) -> str:
             load_locations(d), gallery,
             json.loads((d / "plans.json").read_text()), routes,
             json.loads((d / "hikes.json").read_text()) if (d / "hikes.json").exists() else None,
-            json.loads((d / "trails.json").read_text()) if (d / "trails.json").exists() else None))
+            json.loads((d / "trails.json").read_text()) if (d / "trails.json").exists() else None,
+            json.loads((d / "videos.json").read_text()).get("region") if (d / "videos.json").exists() else None))
     content = content.replace("{{CATS_LEGEND}}", places.cats_legend())
     # number sections in order of appearance, so new sections never need renumbering
     counter = iter(range(1, 100))

@@ -1,0 +1,19 @@
+{
+ "_doc": "Videos from our YouTube channel @ThreeDaysAway (found 2026-12-07 via channel search): places = shot at a guide location, region = elsewhere in the region (list under the map).",
+ "region": {
+  "title": "Північна Італія на нашому YouTube-каналі",
+  "note": "Венеція не ввійшла в план, але від Верони до неї ≈ 1,5 год — ось як вона виглядає рано-вранці, поки немає натовпу.",
+  "videos": [
+   {
+    "id": "cdICsqv04is",
+    "title": "Венеція пішки (4K): ранкові канали, площа Сан-Марко й дрон",
+    "place": "Венеція"
+   },
+   {
+    "id": "9XpW4aXynq8",
+    "title": "Ранкова Венеція (4K)",
+    "place": "Венеція"
+   }
+  ]
+ }
+}

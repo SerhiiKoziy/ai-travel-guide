@@ -1035,6 +1035,38 @@
     .ladder-scale{padding:0 4px;}
   }
 
+  /* ===== YouTube videos from our channel (places.py yt_player / video_block / region_videos_block) ===== */
+  .yt-box{margin:14px 0 6px;}
+  .yt-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:12px; margin-top:8px;}
+  .yt-grid-wide{grid-template-columns:repeat(auto-fill, minmax(240px, 1fr));}
+  .yt{margin:0; background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; box-shadow:var(--shadow);}
+  .yt-play, .yt-frame{display:block; width:100%; aspect-ratio:16/9; border:0; padding:0; margin:0; background:#000;}
+  .yt-play{position:relative; cursor:pointer; overflow:hidden;}
+  .yt-play img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .3s ease, opacity .3s;}
+  .yt-play:hover img{transform:scale(1.04); opacity:.9;}
+  .yt-btn{position:absolute; left:50%; top:50%; width:58px; height:40px; margin:-20px 0 0 -29px; border-radius:11px;
+    background:#e5252a; box-shadow:0 4px 14px rgba(0,0,0,.45); transition:transform .2s;}
+  .yt-btn::after{content:""; position:absolute; left:23px; top:11px; border-style:solid; border-width:9px 0 9px 15px;
+    border-color:transparent transparent transparent #fff;}
+  .yt-play:hover .yt-btn{transform:scale(1.1);}
+  .yt-play:focus-visible{outline:3px solid var(--accent); outline-offset:-3px;}
+  .yt figcaption{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 8px; padding:8px 10px 10px; font-size:13px; line-height:1.35;}
+  .yt-place{display:block; width:100%; font-size:11px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:var(--accent);}
+  .yt-t{flex:1 1 140px; color:var(--fg);}
+  .yt figcaption a{font-size:12px; color:var(--fg-muted); white-space:nowrap;}
+  .yt-chip{cursor:pointer; font:inherit;}
+  .yt-region{margin:22px 0 8px;}
+  .yt-channel{margin:12px 0 0; font-size:14px;}
+  .yt-channel a{font-weight:700;}
+  button.yt-chip{
+    display:inline-flex; align-items:center; gap:4px; font-size:13px; font-weight:600; line-height:inherit;
+    padding:3px 10px; border-radius:999px; margin:0; white-space:nowrap;
+    background:#fdecec; color:#c41e24; border:1px solid #f5c2c4;
+  }
+  button.yt-chip:hover{border-color:#c41e24;}
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) button.yt-chip{background:#3a1416; color:#ff8a8e; border-color:#6b2a2e;} }
+  :root[data-theme="dark"] button.yt-chip{background:#3a1416; color:#ff8a8e; border-color:#6b2a2e;}
+
   /* --- theme switch --- */
   :root{color-scheme:light;}
   .top-row{display:flex; align-items:center; justify-content:space-between; gap:12px;}
