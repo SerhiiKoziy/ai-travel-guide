@@ -32,11 +32,6 @@
   "Tower of the Mosque-Cathedral of Córdoba from Patio de los Naranjos",
   "Mihrab of the Mosque-Cathedral of Córdoba (exterior view)"
  ],
- "alcazarcor": [
-  "Alcázar de los Reyes Cristianos",
-  "Higher pools, Alcázar de los Reyes Cristianos",
-  "Middle Garden, Alcázar de los Reyes Cristianos"
- ],
  "puenteromano": [
   "Views of Roman bridge, Córdoba",
   "Views of the Calahorra Tower and Roman bridge of Córdoba"
@@ -79,5 +74,19 @@
  "malaga": [
   "Alcazaba of Málaga",
   "Plaza de Armas, Alcazaba of Málaga"
+ ],
+ "juderia": [
+  "Calleja de las Flores",
+  "Synagogue of Córdoba",
+  "Judería de Córdoba"
+ ],
+ "gibralfaro": [
+  "Castillo de Gibralfaro",
+  "Views from Castillo de Gibralfaro"
+ ],
+ "malagueta": [
+  "Muelle Uno (Málaga)",
+  "Playa de La Malagueta",
+  "Palmeral de las Sorpresas"
  ]
 }
