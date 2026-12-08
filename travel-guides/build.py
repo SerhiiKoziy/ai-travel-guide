@@ -61,6 +61,7 @@ GUIDES = [
     {"slug": "24-barcelona", "file": "24-barcelona.html", "group": "europe", "nav": "24. 🦎 Барселона й околиці з дітьми: Гауді, Монтсеррат і Коста-Брава"},
     {"slug": "25-sicily", "file": "25-sicily.html", "group": "europe", "nav": "25. 🌋 Сицилія з дітьми: Етна, Таорміна, Сиракузи й бароко"},
     {"slug": "26-germany-christmas", "file": "26-germany-christmas.html", "group": "europe", "nav": "26. 🎄 Різдвяна Німеччина: замки, фахверкові села й ярмарки"},
+    {"slug": "27-austria", "file": "27-austria.html", "group": "europe", "nav": "27. 🏔 Відень і Австрія з дітьми: палаци, Гальштат і Альпи"},
 ]
 
 

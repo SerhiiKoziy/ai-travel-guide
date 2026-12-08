@@ -1,0 +1,248 @@
+{
+ "_doc": "Curated on contact sheets 2026-12-08. Dropped people/portrait shots, museum artefacts, plaques, signs, a concert hall, black-and-white photos and winter shots where summer ones exist; zoo, Schönbrunn, Salzburg and St. Wolfgang re-sourced from quality-image categories.",
+ "stephansdom": {
+  "order": [
+   2,
+   3,
+   6,
+   4,
+   0,
+   5
+  ]
+ },
+ "hofburg": {
+  "order": [
+   3,
+   5,
+   2,
+   6,
+   4
+  ]
+ },
+ "schoenbrunn": {
+  "order": [
+   0,
+   5,
+   1,
+   6,
+   4,
+   2
+  ]
+ },
+ "zoo": {
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "prater": {
+  "order": [
+   2,
+   6,
+   5,
+   4,
+   1,
+   7
+  ]
+ },
+ "naschmarkt": {
+  "order": [
+   0,
+   5,
+   7,
+   1,
+   6
+  ]
+ },
+ "belvedere": {
+  "order": [
+   0,
+   4,
+   5,
+   3,
+   2
+  ]
+ },
+ "hausdesmeeres": {
+  "order": [
+   0,
+   1,
+   7
+  ]
+ },
+ "hundertwasser": {
+  "order": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   3
+  ]
+ },
+ "melk": {
+  "order": [
+   6,
+   7,
+   3,
+   4,
+   2
+  ]
+ },
+ "duernstein": {
+  "order": [
+   4,
+   3,
+   7,
+   5,
+   1,
+   2
+  ]
+ },
+ "hallstatt": {
+  "order": [
+   7,
+   2,
+   6,
+   5,
+   0,
+   3
+  ]
+ },
+ "saltmine": {
+  "order": [
+   4,
+   7,
+   0,
+   3
+  ]
+ },
+ "gosausee": {
+  "order": [
+   6,
+   1,
+   0,
+   7,
+   2,
+   3
+  ]
+ },
+ "fivefingers": {
+  "order": [
+   2,
+   1,
+   0,
+   7,
+   3
+  ]
+ },
+ "icecave": {
+  "order": [
+   3,
+   4,
+   5,
+   1,
+   2,
+   7
+  ]
+ },
+ "stwolfgang": {
+  "order": [
+   1,
+   6,
+   7,
+   0,
+   4
+  ]
+ },
+ "schafberg": {
+  "order": [
+   7,
+   6,
+   2,
+   1,
+   0
+  ]
+ },
+ "zellamsee": {
+  "order": [
+   7,
+   4,
+   1,
+   5,
+   6,
+   2
+  ]
+ },
+ "grossglockner": {
+  "order": [
+   3,
+   4,
+   6,
+   0,
+   7,
+   1
+  ]
+ },
+ "heiligenblut": {
+  "order": [
+   1,
+   3,
+   7,
+   0,
+   4,
+   6
+  ]
+ },
+ "krimml": {
+  "order": [
+   6,
+   4,
+   7,
+   3,
+   1,
+   0
+  ]
+ },
+ "lichtensteinklamm": {
+  "order": [
+   7,
+   6,
+   2,
+   0,
+   3
+  ]
+ },
+ "alpbach": {
+  "order": [
+   1,
+   6,
+   2,
+   7,
+   0,
+   3
+  ]
+ },
+ "salzburg": {
+  "order": [
+   0,
+   6,
+   1,
+   4,
+   2
+  ]
+ },
+ "hellbrunn": {
+  "order": [
+   7,
+   3,
+   2,
+   0,
+   6,
+   5
+  ]
+ }
+}

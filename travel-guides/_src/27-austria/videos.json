@@ -1,0 +1,52 @@
+{
+ "_doc": "Videos from our YouTube channel @ThreeDaysAway (found 2026-12-08 via channel search): places = shot at a guide location, region = elsewhere in the region (list under the map).",
+ "places": {
+  "stephansdom": [
+   {
+    "id": "JTwI13il-gQ",
+    "title": "Відень пішки (4K): світанок, собор Святого Стефана й Гофбург"
+   },
+   {
+    "id": "wYv0VyfHdH8",
+    "title": "Відень з висоти (4K): світанок над собором і Гофбургом"
+   }
+  ],
+  "hofburg": [
+   {
+    "id": "JTwI13il-gQ",
+    "title": "Відень пішки (4K): світанок, собор Святого Стефана й Гофбург"
+   }
+  ]
+ },
+ "region": {
+  "title": "Відень і Альпи на нашому YouTube-каналі",
+  "note": "Ранковий Відень у коротких кліпах і сусідні Альпи Швейцарії — схожі пейзажі для наступної поїздки.",
+  "videos": [
+   {
+    "id": "FBWoPMjEIdU",
+    "title": "Відень: ранковий вид",
+    "place": "Відень"
+   },
+   {
+    "id": "c8lIwOzrlAI",
+    "title": "Ранок у Відні",
+    "place": "Відень"
+   },
+   {
+    "id": "4Q5juhWIDOo",
+    "title": "Швейцарія — кінематографічне 4K-відео",
+    "place": "Швейцарські Альпи"
+   },
+   {
+    "id": "Em1ZnR0ofyc",
+    "title": "Лаутербруннен",
+    "place": "Швейцарія"
+   },
+   {
+    "id": "jinyLB8P9A0",
+    "title": "Швейцарія: дорога до хмар",
+    "place": "Швейцарія"
+   }
+  ]
+ }
+}

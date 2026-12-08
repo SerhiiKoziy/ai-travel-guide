@@ -1,0 +1,103 @@
+  /* ===== Austria theme (meta.json "theme": "austria") — Vienna + Alpine villages =====
+     Alpine-meadow green + lake turquoise + Austrian red on warm cream; a red-white-red ribbon under the header,
+     a little cable-car gondola gliding along its wire past a sun in the hero, an Alpine ridge edge with a
+     Hallstatt-style church spire and chalets, edelweiss section dividers; drifting edelweiss blossoms are
+     assets/austria.js (off with prefers-reduced-motion). */
+  body.theme-austria{
+    --bg:#f8f7f1; --bg-soft:#eef1e6; --card:#ffffff; --border:#dde3d2;
+    --fg:#1c231d; --fg-muted:#5c675d;
+    --accent:#1b6b5f; --accent-soft:#dff0ec;
+    --sun:#c8102e; --sun-soft:#f9e1e4; --sand:#e9e2c8; --gold:#b7892a;
+    --info:#1b6b5f; --info-bg:#e4f2ee; --info-border:#bcdcd4;
+    --interview:#b3122d; --interview-bg:#f9e3e6; --interview-border:#ecc0c7;
+    --shadow:0 1px 2px rgba(20,40,30,.06), 0 8px 24px -12px rgba(20,40,30,.26);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='36'%3E%3Cpath d='M0 36l12-14 8 8 10-16 14 22M36 36l12-14 8 8 10-16 14 22' fill='none' stroke='%231b6b5f' stroke-opacity='.05' stroke-width='1.2'/%3E%3C/svg%3E");
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) body.theme-austria{
+      --bg:#111613; --bg-soft:#171e19; --card:#1d251f; --border:#33402f;
+      --fg:#eef2ea; --fg-muted:#a9b5a6;
+      --accent:#6fd0bd; --accent-soft:#15302a;
+      --sun:#ff6b7f; --sun-soft:#3a1a20; --sand:#3f3a26; --gold:#e3c06b;
+      --info:#6fd0bd; --info-bg:#132c26; --info-border:#25544a;
+      --interview:#ff8193; --interview-bg:#3a1a20; --interview-border:#6c2c37;
+      --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+    }
+  }
+  :root[data-theme="dark"] body.theme-austria{
+    --bg:#111613; --bg-soft:#171e19; --card:#1d251f; --border:#33402f;
+    --fg:#eef2ea; --fg-muted:#a9b5a6;
+    --accent:#6fd0bd; --accent-soft:#15302a;
+    --sun:#ff6b7f; --sun-soft:#3a1a20; --sand:#3f3a26; --gold:#e3c06b;
+    --info:#6fd0bd; --info-bg:#132c26; --info-border:#25544a;
+    --interview:#ff8193; --interview-bg:#3a1a20; --interview-border:#6c2c37;
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+  }
+
+  /* red-white-red ribbon under the sticky header */
+  .theme-austria header.top{position:sticky;}
+  .theme-austria header.top::after{
+    content:""; position:absolute; left:0; right:0; bottom:-10px; height:10px; pointer-events:none;
+    background:linear-gradient(180deg, #c8102e 0 3px, #ffffff 3px 7px, #c8102e 7px 10px);
+    filter:drop-shadow(0 2px 2px rgba(0,0,0,.08));
+  }
+
+  /* hero: clear-morning overlay, sun, a gondola gliding along its cable, Alpine ridge edge */
+  .theme-austria .hero-wrap::before{
+    background:linear-gradient(180deg, rgba(20,60,80,.12) 0%, rgba(20,45,40,.40) 55%, rgba(10,20,16,.86) 100%);
+  }
+  .theme-austria .hero{position:relative; padding-bottom:86px; overflow:hidden;}
+  .theme-austria .hero .kicker{color:#ffd9de;}
+  .theme-austria .hero .pill{background:rgba(255,255,255,.12); border-color:rgba(255,217,222,.5);}
+  .theme-austria .hero::before{   /* sun with soft rays */
+    content:""; position:absolute; top:18px; right:6%; width:96px; height:96px; pointer-events:none; opacity:.9;
+    background:radial-gradient(circle, #fff3c4 0 26%, rgba(255,226,140,.55) 27% 40%, rgba(255,226,140,0) 66%);
+    animation:at-sun 6s ease-in-out infinite alternate;
+  }
+  @keyframes at-sun{ from{transform:scale(.94); opacity:.75;} to{transform:scale(1.06); opacity:1;} }
+  .theme-austria .hero::after{    /* cable with a red gondola sliding along it */
+    content:""; position:absolute; left:0; right:0; top:0; height:170px; pointer-events:none; z-index:1;
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 46'%3E%3Cpath d='M20 0v12' stroke='%23e9ecef' stroke-width='2'/%3E%3Ccircle cx='20' cy='3' r='3' fill='%23e9ecef'/%3E%3Crect x='6' y='12' width='28' height='28' rx='6' fill='%23c8102e'/%3E%3Crect x='10' y='17' width='9' height='10' rx='2' fill='%23dff4ff'/%3E%3Crect x='21' y='17' width='9' height='10' rx='2' fill='%23dff4ff'/%3E%3Crect x='6' y='34' width='28' height='3' fill='%23ffffff' fill-opacity='.85'/%3E%3C/svg%3E") no-repeat,
+      linear-gradient(-7deg, transparent calc(50% - .7px), rgba(235,240,245,.55) 50%, transparent calc(50% + .7px)) no-repeat;
+    background-size:38px 44px, 100% 170px;
+    background-position:-60px 92px, 0 0;
+    animation:at-gondola 26s linear infinite;
+    filter:drop-shadow(0 4px 6px rgba(0,0,0,.35));
+  }
+  @keyframes at-gondola{
+    from{background-position:-60px 112px, 0 0;}
+    to{background-position:calc(100% + 60px) 30px, 0 0;}
+  }
+  .theme-austria .hero-wrap::after{   /* Alpine ridge, chalets and a slim Hallstatt church spire melting into the page */
+    content:""; position:absolute; left:0; right:0; bottom:-1px; height:56px; z-index:0; pointer-events:none;
+    background:var(--bg);
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='56'%3E%3Cpath d='M0 56V30l22-18 14 10 20-20 18 16 12-8 26 26 16-12 22 18 18-22 20 14 16-10 24 20 20-16 18 12 26-22 18 18 14-8 16 16v38z' fill-opacity='.3'/%3E%3Cpath d='M0 56V46h20v-6l8-6 8 6v6h14v-4l7-5 7 5v4h40V36h3l3-24 3 24h3v10h30v-5l8-6 8 6v5h60v-5l7-5 7 5v5h40v-6l8-6 8 6v6h50v10z'/%3E%3C/svg%3E") 0 100%/360px 56px repeat-x;
+            mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='56'%3E%3Cpath d='M0 56V30l22-18 14 10 20-20 18 16 12-8 26 26 16-12 22 18 18-22 20 14 16-10 24 20 20-16 18 12 26-22 18 18 14-8 16 16v38z' fill-opacity='.3'/%3E%3Cpath d='M0 56V46h20v-6l8-6 8 6v6h14v-4l7-5 7 5v4h40V36h3l3-24 3 24h3v10h30v-5l8-6 8 6v5h60v-5l7-5 7 5v5h40v-6l8-6 8 6v6h50v10z'/%3E%3C/svg%3E") 0 100%/360px 56px repeat-x;
+  }
+  @media (max-width:700px){
+    .theme-austria .hero::before{width:64px; height:64px; top:10px; right:4%;}
+    .theme-austria .hero::after{height:120px; background-size:28px 32px, 100% 120px;}
+  }
+
+  /* headings, dividers, cards */
+  .theme-austria article h2 .num{background:var(--sun); box-shadow:0 4px 12px -4px var(--sun), inset 0 3px 0 rgba(255,255,255,.4);}
+  .theme-austria article section + section::before{   /* edelweiss between green lines */
+    content:""; display:block; height:24px; margin:-30px auto 34px; max-width:220px; border:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='24'%3E%3Cpath d='M8 12h84M128 12h84' stroke='%231b6b5f' stroke-opacity='.55' stroke-width='1.4'/%3E%3Cg transform='translate(110 12)' fill='%23ffffff' stroke='%23748f7c' stroke-width='1'%3E%3Cellipse rx='3' ry='9' /%3E%3Cellipse rx='3' ry='9' transform='rotate(45)'/%3E%3Cellipse rx='3' ry='9' transform='rotate(90)'/%3E%3Cellipse rx='3' ry='9' transform='rotate(135)'/%3E%3Ccircle r='3.4' fill='%23e3c06b' stroke='%23b7892a'/%3E%3C/g%3E%3C/svg%3E") center/220px 24px no-repeat;
+  }
+  .theme-austria .section-desc{color:var(--accent);}
+  .theme-austria .card, .theme-austria .day, .theme-austria .hotel, .theme-austria .stat, .theme-austria .decision, .theme-austria .blogger{
+    background-image:linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 70%, transparent), transparent 64px);
+  }
+  .theme-austria footer.page::before{content:"🏔 🚡 🎻 🏰 🐄"; display:block; letter-spacing:.5em; margin-bottom:8px;}
+
+  /* edelweiss canvas + toggle (assets/austria.js) */
+  .edel-canvas{position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:15;}
+  .edel-toggle{
+    position:fixed; right:14px; bottom:14px; z-index:30; width:42px; height:42px; border-radius:50%;
+    border:1px solid var(--border); background:var(--card); color:var(--accent); font-size:20px; cursor:pointer;
+    box-shadow:var(--shadow);
+  }
+  .edel-toggle[aria-pressed="false"]{opacity:.55;}
+  @media (prefers-reduced-motion: reduce){ .theme-austria .hero::before, .theme-austria .hero::after{animation:none;} }
