@@ -1,0 +1,116 @@
+{
+ "_winter": true,
+ "canillo": [
+  "Canillo (town)",
+  "Canillo (parish)",
+  "Snow in Andorra"
+ ],
+ "caselles": [
+  "Sant Joan de Caselles",
+  "Churches in Andorra in snow"
+ ],
+ "rocquer": [
+  "Mirador Roc del Quer"
+ ],
+ "magicgliss": [
+  "Telecabina de Canillo",
+  "Canillo (parish)",
+  "Skiing in Andorra"
+ ],
+ "soldeu": [
+  "Soldeu - el Tarter",
+  "Sant Bartomeu de Soldeu",
+  "Grandvalira"
+ ],
+ "grauroig": [
+  "Grau Roig",
+  "Envalira Tunnel",
+  "Snow in Andorra",
+  "Grandvalira"
+ ],
+ "tarter": [
+  "Soldeu - el Tarter",
+  "Sant Pere del Tarter",
+  "Grandvalira"
+ ],
+ "incles": [
+  "Vall d’Incles",
+  "Riu d'Incles"
+ ],
+ "encamp": [
+  "Encamp (town)",
+  "Collections of the Museu Nacional de l'Automòbil d'Andorra",
+  "Església de Santa Eulàlia (Encamp)"
+ ],
+ "engolasters": [
+  "Estany d'Engolasters",
+  "Sant Miquel d'Engolasters",
+  "Presa d'Engolasters"
+ ],
+ "meritxell": [
+  "Santuari nou de Meritxell",
+  "Santuari vell de Meritxell"
+ ],
+ "ordino": [
+  "Ordino (town)",
+  "Casa Blanca, Ordino",
+  "Cal Ventura (Ordino)"
+ ],
+ "pal": [
+  "Pal (Andorra)",
+  "Sant Climent de Pal",
+  "Pal (ski resort)",
+  "Pal-Arinsal"
+ ],
+ "naturland": [
+  "Naturlandia",
+  "Tobotronc",
+  "Animals in Naturlandia"
+ ],
+ "andorralavella": [
+  "Casa de la Vall",
+  "Plaça del Poble (Andorra la Vella)",
+  "Snow in Andorra la Vella"
+ ],
+ "escaldes": [
+  "Escaldes-Engordany",
+  "Sant Pere Màrtir, Escaldes-Engordany"
+ ],
+ "santacoloma": [
+  "Església de Santa Coloma d'Andorra"
+ ],
+ "seu": [
+  "Cathedral of la Seu d'Urgell",
+  "Sant Miquel de la Seu d'Urgell"
+ ],
+ "tremat": [
+  "Encamp (town)",
+  "Església de Santa Eulàlia (Encamp)"
+ ],
+ "rossell": [
+  "Santuari vell de Meritxell",
+  "Meritxell (village)"
+ ],
+ "pubilles": [
+  "Sant Julià de Lòria (town)",
+  "Sant Julià i Sant Germà"
+ ],
+ "erts": [
+  "La Massana (parish)"
+ ],
+ "blot": [
+  "Canillo (town)"
+ ],
+ "hike-recsola": [
+  "Rec del Solà"
+ ],
+ "hike-pardines": [
+  "Presa d'Engolasters",
+  "Encamp (parish)",
+  "Encamp (town)"
+ ],
+ "hike-engolasterswalk": [
+  "Estany d'Engolasters"
+ ],
+ "_doc": "_winter applies to the first pass; rocquer, encamp, meritxell, naturland, tremat, rossell, pubilles, ordino, hike-pardines were fetched with _winter false (too few winter photos)."
+}

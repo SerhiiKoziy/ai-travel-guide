@@ -62,6 +62,7 @@ GUIDES = [
     {"slug": "25-sicily", "file": "25-sicily.html", "group": "europe", "nav": "25. 🌋 Сицилія з дітьми: Етна, Таорміна, Сиракузи й бароко"},
     {"slug": "26-germany-christmas", "file": "26-germany-christmas.html", "group": "europe", "nav": "26. 🎄 Різдвяна Німеччина: замки, фахверкові села й ярмарки"},
     {"slug": "27-austria", "file": "27-austria.html", "group": "europe", "nav": "27. 🏔 Відень і Австрія з дітьми: палаци, Гальштат і Альпи"},
+    {"slug": "28-andorra", "file": "28-andorra.html", "group": "europe", "nav": "28. 🛷 Андорра взимку з дітьми: хаскі, санки й борди"},
 ]
 
 
