@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дорога до Бальнеаріо</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f9;--card:#ffffff;--ink:#16202c;--muted:#5d6b7c;--line:#dde3ea;
+  --terrain:#c9d6e3;--terrain-top:#7f97ad;--road:#2a3a4c;
+  --ice:#2f7fd8;--ice-soft:rgba(47,127,216,.16);
+  --aval:#d6402b;--aval-soft:rgba(214,64,43,.16);
+  --warn:#e08a00;--warn-soft:rgba(224,138,0,.16);
+  --ok:#2e9e5b;--snow:#8fa3b8;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e141b;--card:#161e28;--ink:#e6edf5;--muted:#93a3b5;--line:#273342;
+  --terrain:#22313f;--terrain-top:#5d7891;--road:#d5e0ec;
+  --ice:#5aa3f0;--ice-soft:rgba(90,163,240,.18);
+  --aval:#ff6b54;--aval-soft:rgba(255,107,84,.18);
+  --warn:#ffad33;--warn-soft:rgba(255,173,51,.18);--ok:#4cc47f;--snow:#a9bccf;
+}}
+:root[data-theme="dark"]{
+  --bg:#0e141b;--card:#161e28;--ink:#e6edf5;--muted:#93a3b5;--line:#273342;
+  --terrain:#22313f;--terrain-top:#5d7891;--road:#d5e0ec;
+  --ice:#5aa3f0;--ice-soft:rgba(90,163,240,.18);
+  --aval:#ff6b54;--aval-soft:rgba(255,107,84,.18);
+  --warn:#ffad33;--warn-soft:rgba(255,173,51,.18);--ok:#4cc47f;--snow:#a9bccf;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Nunito,system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:clamp(22px,4vw,32px);margin:0 0 4px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 18px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px}
+.stat b{display:block;font-size:20px}
+.stat span{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px}
+.card h2{font-size:17px;margin:0 0 10px}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+@media (max-width:720px){.days{grid-template-columns:repeat(3,1fr)}}
+.day{border:2px solid var(--line);border-radius:12px;padding:8px;cursor:pointer;background:var(--card);color:var(--ink);text-align:left;font:inherit}
+.day[aria-pressed="true"]{border-color:var(--ink)}
+.day .d{font-weight:800}
+.day .w{font-size:12px;color:var(--muted);min-height:18px}
+.bar{height:8px;border-radius:4px;background:var(--line);margin:3px 0 1px;overflow:hidden}
+.bar i{display:block;height:100%}
+.lbl{display:flex;justify-content:space-between;font-size:12px}
+.rel{font-size:11px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:5px;vertical-align:middle}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:Nunito,system-ui,sans-serif}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:720px){.detail{grid-template-columns:1fr}}
+.detail p{margin:4px 0}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:700;color:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+.tbl{overflow-x:auto}
+.note{font-size:13px;color:var(--muted)}
+.flag{background:var(--warn-soft);border-left:4px solid var(--warn);padding:8px 12px;border-radius:8px;font-size:14px}
+a{color:var(--ice)}
+ul{margin:6px 0;padding-left:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Пантікоса → Balneario de Panticosa</h1>
+  <p class="sub">Дорога A-2606, профіль висот і серпантин. Лавини й ожеледь з 15 по 20 грудня 2026 року. Прогноз оновлено 15.12.</p>
+
+  <div class="stats">
+    <div class="stat"><b>7,3 км</b><span>від села до Бальнеаріо</span></div>
+    <div class="stat"><b>1165 → 1648 м</b><span>набір ≈ 480 м</span></div>
+    <div class="stat"><b>до 13 %</b><span>найкрутіше: виїзд із села</span></div>
+    <div class="stat"><b>6 шпильок</b><span>серпантин 3,0–5,9 км</span></div>
+    <div class="stat"><b>≈ 12 хв</b><span>по сухій дорозі</span></div>
+  </div>
+
+  <div class="card">
+    <h2>Оберіть день</h2>
+    <div class="days" id="days"></div>
+    <div class="legend">
+      <span><i style="background:var(--aval)"></i>лавини (ризик для дороги)</span>
+      <span><i style="background:var(--ice)"></i>ожеледь / сніг на дорозі</span>
+      <span class="rel">Відсотки — моя оцінка за даними AEMET і лавинного бюлетеня, а не офіційний прогноз</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Профіль підйому</h2>
+    <svg id="profile" viewBox="0 0 1000 420" role="img" aria-label="Профіль висот дороги з небезпечними ділянками"></svg>
+    <div class="legend">
+      <span><i style="background:var(--aval-soft);border:1px solid var(--aval)"></i>лавинна ділянка</span>
+      <span><i style="background:var(--ice-soft);border:1px solid var(--ice)"></i>ожеледь, тінь, крутий схил</span>
+      <span><i style="background:none;border-top:2px dashed var(--snow);height:0;border-radius:0"></i>межа снігу (cota de nieve) у вибраний день</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Карта серпантину</h2>
+    <svg id="map" viewBox="0 0 1000 560" role="img" aria-label="План дороги з номерами шпильок і небезпечними ділянками"></svg>
+    <p class="note">Схема маршруту за OpenStreetMap / OSRM, висоти з EU-DEM 25 м. <a href="https://www.google.com/maps/dir/Panticosa,+Huesca/Balneario+de+Panticosa/" target="_blank" rel="noopener">Відкрити в Google Maps</a></p>
+  </div>
+
+  <div class="card">
+    <h2 id="dtitle">День</h2>
+    <div class="detail" id="detail"></div>
+  </div>
+
+  <div class="card">
+    <h2>Критичні місця</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Км</th><th>Місце</th><th>Що загрожує</th><th>Коли найгірше</th></tr></thead>
+      <tbody id="zones"></tbody>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h2>Що робити</h2>
+    <ul>
+      <li>Перед виїздом перевірте стан дороги: <a href="https://www.aragon.es/-/estado-de-las-carreteras" target="_blank" rel="noopener">Aragón — estado de las carreteras</a>, DGT (тел. 011), і чи відкрита A-2606.</li>
+      <li>17–20 грудня: зимові шини або ланцюги в машині обов'язково. Їдьте після 10:00, коли посипано сіллю й дорога трохи прогріта, і повертайтеся до 16:00, поки не почало підмерзати.</li>
+      <li>У серпантині не зупиняйтеся під схилами з карнизами снігу. Якщо дорогу закрито через лавини, в об'їзд не їдьте: іншої дороги до Бальнеаріо немає.</li>
+      <li>Лавинний бюлетень Арагону (оновлення о 17:00): <a href="https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes" target="_blank" rel="noopener">AEMET / A Lurte</a>. Огляд для Пірінеїв: <a href="https://meteopirineo.es/" target="_blank" rel="noopener">meteopirineo.es</a>.</li>
+    </ul>
+    <p class="flag">Потрібно перевірити. Точне місце лавинного каналу Peña Gabarda на дорозі я визначив за кілометровими стовпчиками PK 8–9, згаданими у звіті про лавину 2001 року. Прогноз на 19–20 грудня AEMET позначає як «низька надійність».</p>
+  </div>
+</div>
+
+<script>
+const DATA = {"profile":[[0,1165],[75,1174],[150,1184],[225,1198],[300,1213],[375,1225],[450,1232],[525,1235],[600,1236],[675,1237],[750,1237],[825,1237],[900,1239],[975,1244],[1050,1249],[1125,1248],[1200,1245],[1275,1245],[1350,1250],[1425,1254],[1500,1260],[1575,1267],[1650,1276],[1725,1283],[1800,1286],[1875,1289],[1950,1294],[2025,1298],[2100,1302],[2175,1301],[2250,1304],[2325,1309],[2400,1319],[2475,1328],[2550,1333],[2625,1339],[2700,1348],[2775,1353],[2850,1353],[2925,1352],[3000,1354],[3075,1361],[3150,1365],[3225,1373],[3300,1379],[3375,1387],[3450,1394],[3525,1408],[3600,1419],[3675,1430],[3750,1434],[3825,1443],[3900,1447],[3975,1450],[4050,1453],[4125,1455],[4200,1458],[4275,1462],[4350,1467],[4425,1471],[4500,1476],[4575,1483],[4650,1495],[4725,1507],[4800,1521],[4875,1528],[4950,1535],[5025,1543],[5100,1555],[5175,1558],[5250,1562],[5325,1567],[5400,1577],[5475,1585],[5550,1587],[5625,1589],[5700,1592],[5775,1596],[5850,1601],[5925,1606],[6000,1614],[6075,1620],[6150,1624],[6225,1625],[6300,1628],[6375,1632],[6450,1635],[6525,1638],[6600,1639],[6675,1642],[6750,1645],[6825,1648],[6900,1647],[6975,1644],[7050,1641],[7125,1640],[7200,1641],[7275,1641],[7301,1642]],"route":[[-0.28117,42.72286,0],[-0.28148,42.72294,26],[-0.28166,42.72331,72],[-0.28178,42.72346,91],[-0.28201,42.72363,119],[-0.282,42.72378,135],[-0.28186,42.72428,192],[-0.28181,42.72451,218],[-0.28198,42.72481,254],[-0.28185,42.72502,280],[-0.28182,42.72537,319],[-0.28172,42.7258,367],[-0.28161,42.72593,386],[-0.28106,42.72648,461],[-0.28038,42.72625,523],[-0.2801,42.7262,546],[-0.27978,42.7262,572],[-0.27958,42.72621,589],[-0.27916,42.72626,623],[-0.27884,42.7263,650],[-0.27749,42.72642,761],[-0.27693,42.72649,807],[-0.27671,42.72658,828],[-0.27621,42.72678,874],[-0.27594,42.72696,904],[-0.2758,42.72708,922],[-0.27567,42.72725,944],[-0.27546,42.72773,1000],[-0.27509,42.7282,1060],[-0.27492,42.72837,1083],[-0.27475,42.72848,1102],[-0.27438,42.72856,1134],[-0.27394,42.72854,1171],[-0.27369,42.72854,1191],[-0.27338,42.72858,1217],[-0.27317,42.72866,1236],[-0.27295,42.72877,1258],[-0.27265,42.72894,1289],[-0.27245,42.72906,1310],[-0.27225,42.72918,1331],[-0.27201,42.72932,1356],[-0.27176,42.72945,1381],[-0.27132,42.72957,1419],[-0.27091,42.72966,1454],[-0.27065,42.72968,1476],[-0.27034,42.72969,1501],[-0.27015,42.72973,1517],[-0.26992,42.72982,1538],[-0.26967,42.7299,1561],[-0.26941,42.73001,1585],[-0.26916,42.73015,1610],[-0.26868,42.73042,1660],[-0.26825,42.73072,1708],[-0.26787,42.73101,1753],[-0.26768,42.73111,1772],[-0.2675,42.73116,1788],[-0.26715,42.73124,1818],[-0.26684,42.73129,1844],[-0.26658,42.73134,1866],[-0.26611,42.73151,1909],[-0.26588,42.7316,1930],[-0.26566,42.73166,1949],[-0.26518,42.73184,1993],[-0.26474,42.73206,2037],[-0.26456,42.73211,2052],[-0.26431,42.73212,2073],[-0.26375,42.73231,2124],[-0.26337,42.7325,2161],[-0.26309,42.73258,2185],[-0.26275,42.73259,2213],[-0.26246,42.73257,2237],[-0.26222,42.73264,2258],[-0.26197,42.73289,2293],[-0.26168,42.73339,2354],[-0.26153,42.73354,2374],[-0.26139,42.73363,2389],[-0.26125,42.73372,2404],[-0.26107,42.73381,2422],[-0.2607,42.734,2459],[-0.2605,42.7341,2479],[-0.2598,42.73447,2549],[-0.25955,42.73465,2578],[-0.25912,42.73493,2625],[-0.2588,42.73512,2659],[-0.25861,42.73539,2692],[-0.25825,42.73593,2759],[-0.25803,42.73613,2788],[-0.25776,42.73629,2816],[-0.25759,42.73646,2839],[-0.25734,42.73656,2863],[-0.25698,42.73666,2894],[-0.25668,42.7368,2923],[-0.25636,42.73697,2955],[-0.25594,42.7371,2992],[-0.2553,42.73741,3055],[-0.25491,42.73774,3103],[-0.25489,42.73789,3121],[-0.25508,42.73789,3138],[-0.25536,42.73768,3171],[-0.2559,42.73741,3225],[-0.25607,42.73745,3241],[-0.256,42.7376,3260],[-0.2557,42.73771,3288],[-0.25537,42.73794,3325],[-0.25496,42.73822,3370],[-0.25476,42.73833,3391],[-0.25441,42.73852,3427],[-0.25388,42.73882,3481],[-0.25362,42.73903,3513],[-0.25333,42.73948,3568],[-0.25323,42.73959,3583],[-0.25297,42.73973,3609],[-0.25278,42.73976,3625],[-0.25229,42.73982,3666],[-0.252,42.73992,3692],[-0.25128,42.74023,3761],[-0.25079,42.74042,3806],[-0.25055,42.74046,3826],[-0.2501,42.74047,3862],[-0.24982,42.74053,3887],[-0.24955,42.74068,3914],[-0.24924,42.74098,3956],[-0.248,42.7416,4078],[-0.24789,42.74172,4095],[-0.24813,42.74176,4120],[-0.24835,42.7416,4146],[-0.24879,42.74143,4186],[-0.24904,42.74135,4208],[-0.24936,42.74132,4235],[-0.24999,42.74095,4301],[-0.25022,42.74094,4322],[-0.25016,42.74109,4342],[-0.24986,42.74126,4372],[-0.24951,42.74148,4411],[-0.24909,42.74157,4446],[-0.24884,42.74169,4471],[-0.24869,42.74177,4486],[-0.24858,42.74189,4502],[-0.24836,42.74222,4542],[-0.24795,42.74264,4601],[-0.24777,42.74287,4630],[-0.2476,42.74308,4656],[-0.24746,42.74323,4677],[-0.24696,42.74366,4739],[-0.24686,42.74379,4756],[-0.24646,42.74448,4839],[-0.24626,42.74473,4872],[-0.24596,42.74495,4907],[-0.24566,42.74511,4937],[-0.24554,42.74528,4958],[-0.24541,42.74546,4981],[-0.24525,42.746,5042],[-0.24516,42.74635,5082],[-0.24513,42.74666,5116],[-0.24484,42.7471,5170],[-0.24468,42.74725,5192],[-0.24439,42.74766,5243],[-0.24413,42.74805,5292],[-0.24391,42.74821,5317],[-0.24364,42.74847,5353],[-0.2434,42.74903,5419],[-0.24322,42.74925,5448],[-0.24301,42.74936,5469],[-0.24267,42.74947,5499],[-0.24252,42.74956,5514],[-0.24236,42.74967,5532],[-0.24238,42.74982,5550],[-0.24274,42.74974,5582],[-0.24325,42.74951,5631],[-0.2435,42.74939,5656],[-0.2437,42.74923,5680],[-0.24406,42.74869,5746],[-0.24427,42.74866,5767],[-0.24424,42.74884,5790],[-0.24402,42.74905,5820],[-0.24392,42.74929,5848],[-0.24383,42.74948,5870],[-0.24351,42.74976,5910],[-0.2432,42.75,5948],[-0.24257,42.75051,6024],[-0.24223,42.75083,6069],[-0.24189,42.75102,6104],[-0.24152,42.75118,6139],[-0.24065,42.75128,6210],[-0.24047,42.75134,6227],[-0.2403,42.75154,6253],[-0.24015,42.75177,6281],[-0.23996,42.75221,6333],[-0.23967,42.75281,6403],[-0.23942,42.75312,6443],[-0.23931,42.75331,6466],[-0.23928,42.75356,6495],[-0.23928,42.75371,6511],[-0.23935,42.75396,6540],[-0.23935,42.75412,6557],[-0.23927,42.75433,6581],[-0.23915,42.75476,6631],[-0.23901,42.75525,6686],[-0.23892,42.75557,6723],[-0.23886,42.7558,6748],[-0.23881,42.75595,6766],[-0.23872,42.75611,6785],[-0.23862,42.75623,6800],[-0.23849,42.75638,6820],[-0.23769,42.75705,6920],[-0.23752,42.75724,6945],[-0.2373,42.75742,6972],[-0.237,42.75758,7002],[-0.23612,42.75794,7084],[-0.23568,42.75821,7131],[-0.23495,42.75878,7218],[-0.2346,42.75903,7258],[-0.23431,42.75935,7301]]};
+
+// Critical zones along the route (km from Panticosa village)
+const ZONES = [
+  {id:'A', from:0.0, to:0.55, kind:'ice', title:'Виїзд із села', km:'0–0,5',
+   what:'Найкрутіший відрізок, до 13 %. Ожеледь вранці, машини буксують на підйомі.', when:'Ранок після морозної ночі'},
+  {id:'B', from:3.0, to:5.9, kind:'ice', title:'Серпантин Escalar (ущелина)', km:'3,0–5,9',
+   what:'6 шпильок, 9–10 %. Глибока ущелина, у грудні сонця майже немає, тож ожеледь тримається весь день. Можливе каміння зі схилів.', when:'Після снігу або дощу і нічного морозу'},
+  {id:'C', from:5.9, to:6.9, kind:'aval', title:'Лавинний канал Peña Gabarda', km:'≈ 5,9–6,9',
+   what:'Історичний лавинний шлях: 2001 рік, дорогу перекрито на PK 8–9, є захисні стіни. У 2015 році дорогу закривали через загрозу лавин.', when:'1–2 дні після сильного снігу з вітром або під час відлиги з дощем'},
+  {id:'D', from:6.9, to:7.31, kind:'aval', title:'Бальнеаріо (котловина)', km:'6,9–7,3',
+   what:'Котловина з крутими схилами з трьох боків. Нічні заморозки, сніг на паркінгу.', when:'Високий лавинний рівень (3+) — ризик закриття'},
+];
+
+// Day-by-day: forecast facts + my risk estimates (0–100 %)
+const DAYS = [
+  {d:'15', wd:'вт', icon:'☀️', snow:3400, snowTxt:'0 °C ≈ 3400 м', tmin:3, tmax:14, pr:0, grade:'1', aval:2, ice:10, rel:'висока',
+   wx:'Ясно, без опадів. Канфранк (1160 м): 6…11 °C. Вітер слабкий.',
+   av:'Рівень 1 (низький). Невеликі вітрові дошки на північних схилах вище 2200 м. Біля Бальнеаріо (1636 м) снігу немає.',
+   road:'Суха дорога. Ожеледь можлива лише вранці в тіні ущелини, де тала вода підмерзла.'},
+  {d:'16', wd:'ср', icon:'🌤️', snow:1500, snowTxt:'сніг з 1400–1600 м увечері', tmin:1, tmax:11, pr:35, grade:'1', aval:4, ice:35, rel:'висока',
+   wx:'Вдень ясно, хмари з заходу ввечері. Наприкінці дня можливі слабкі опади (35 %). Канфранк: 0…9 °C. Вітер SW на висоті посилюється.',
+   av:'Рівень 1, без змін. Свіжого снігу поки немає.',
+   road:'Вдень нормально. Увечері та вночі — мокра дорога і мінус: верхня частина серпантину може замерзнути.'},
+  {d:'17', wd:'чт', icon:'🌨️', snow:1100, snowTxt:'сніг з 1000–1200 м', tmin:-3, tmax:5, pr:100, grade:'2 ↑', aval:20, ice:85, rel:'середня',
+   wx:'Суцільна хмарність, опади 100 %, вранці можлива гроза. Межа снігу опускається до 1000–1200 м, тобто сніг на всій дорозі. Сильний вітер S/W, пориви.',
+   av:'AEMET: попередження «низьке — снігопади». Свіжий сніг із сильним вітром — дошки наростають вище 1900 м. Ймовірно, рівень підніметься до 2.',
+   road:'Сніг на всій дорозі, сніжна каша й ожеледь. Їхати лише із зимовими шинами або ланцюгами.'},
+  {d:'18', wd:'пт', icon:'❄️', snow:1300, snowTxt:'межа снігу ≈ 1300 м', tmin:-3, tmax:6, pr:100, grade:'2–3 ↑', aval:30, ice:80, rel:'середня',
+   wx:'Хмарно, опади слабкі–помірні, найбільше на заході (Тена). Межа снігу ≈ 1300 м: вся дорога вище 3-го км засніжена. Вітер NW сильний, дуже сильні пориви на висоті.',
+   av:'Другий день снігу з вітром. Пік небезпеки вітрових дощок. Лавинний канал Peña Gabarda заповнюється.',
+   road:'Серпантин і верх засніжені, знизу мокро й підмерзає. Можливе тимчасове закриття A-2606.'},
+  {d:'19', wd:'сб', icon:'🌧️', snow:1800, snowTxt:'межа снігу ≈ 1800 м (дощ на дорозі)', tmin:-2, tmax:8, pr:100, grade:'3 ?', aval:35, ice:65, rel:'низька',
+   wx:'Потепління: межа снігу піднімається до ≈ 1800 м. На дорозі дощ по свіжому снігу. Мінімум у долинах −4…+1 °C.',
+   av:'Дощ на свіжий сніг — найнебезпечніша комбінація: мокрі лавини, можуть сходити до дороги. Найвищий ризик тижня.',
+   road:'Вранці «скляна» ожеледь (дощ на мерзлу дорогу), вдень сніжна каша. Ризик закриття найвищий.'},
+  {d:'20', wd:'нд', icon:'🌨️', snow:1200, snowTxt:'межа снігу ≈ 1200 м', tmin:-2, tmax:5, pr:100, grade:'2–3', aval:25, ice:75, rel:'низька',
+   wx:'Знову похолодання, межа снігу ≈ 1200 м, опади. Вітер слабкий W/S. Мінімум −3…0 °C.',
+   av:'Мокрий сніг підмерзає й стабілізується, але зверху лягає новий. Небезпека трохи нижча, ніж 19-го.',
+   road:'Підмерзла каша, потім сніг. Ожеледь у серпантині весь день.'},
+];
+
+const NS='http://www.w3.org/2000/svg';
+const el=(t,a={},p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const col=k=>k==='aval'?'var(--aval)':'var(--ice)';
+const soft=k=>k==='aval'?'var(--aval-soft)':'var(--ice-soft)';
+const lvl=p=>p>=60?'var(--aval)':p>=30?'var(--warn)':p>=15?'var(--warn)':'var(--ok)';
+let cur=3;
+
+// ---------- day chips ----------
+const daysEl=document.getElementById('days');
+DAYS.forEach((d,i)=>{
+  const b=document.createElement('button');b.className='day';b.type='button';
+  b.innerHTML=`<div class="d">${d.icon} ${d.d}.12 <span class="rel">${d.wd}</span></div>
+    <div class="w">${d.tmin}…${d.tmax} °C · опади ${d.pr}%</div>
+    <div class="lbl"><span>Лавини</span><b>${d.aval}%</b></div><div class="bar"><i style="width:${d.aval}%;background:var(--aval)"></i></div>
+    <div class="lbl"><span>Ожеледь</span><b>${d.ice}%</b></div><div class="bar"><i style="width:${d.ice}%;background:var(--ice)"></i></div>
+    <div class="rel">надійність: ${d.rel}</div>`;
+  b.onclick=()=>{cur=i;render()};daysEl.appendChild(b);
+});
+
+// ---------- profile ----------
+function drawProfile(){
+  const s=document.getElementById('profile');s.innerHTML='';
+  const W=1000,H=420,L=58,R=18,T=46,B=44;
+  const P=DATA.profile, maxD=P[P.length-1][0]/1000;
+  const y0=1100,y1=1750;
+  const X=km=>L+(km/maxD)*(W-L-R), Y=m=>T+(1-(m-y0)/(y1-y0))*(H-T-B);
+  const d=DAYS[cur];
+  // grid
+  for(let m=1100;m<=1700;m+=100){el('line',{x1:L,x2:W-R,y1:Y(m),y2:Y(m),stroke:'var(--line)'},s);
+    const t=el('text',{x:L-8,y:Y(m)+4,'text-anchor':'end','font-size':12,fill:'var(--muted)'},s);t.textContent=m+' м';}
+  for(let k=0;k<=7;k++){const t=el('text',{x:X(k),y:H-B+18,'text-anchor':'middle','font-size':12,fill:'var(--muted)'},s);t.textContent=k+' км';}
+  // zones (opacity scales with day's risk)
+  ZONES.forEach(z=>{
+    const r=(z.kind==='aval'?d.aval:d.ice)/100, op=0.25+0.75*Math.min(1,r*1.4);
+    el('rect',{x:X(z.from),y:T-26,width:X(z.to)-X(z.from),height:H-B-T+26,fill:soft(z.kind),opacity:op},s);
+    el('rect',{x:X(z.from),y:T-26,width:X(z.to)-X(z.from),height:4,fill:col(z.kind),opacity:op},s);
+    const t=el('text',{x:(X(z.from)+X(z.to))/2,y:T-8,'text-anchor':'middle','font-size':12,'font-weight':800,fill:col(z.kind)},s);
+    t.textContent=z.id+' · '+Math.round((z.kind==='aval'?d.aval:d.ice))+'%';
+  });
+  // terrain area
+  let path=`M${X(0)},${Y(y0)}`;P.forEach(p=>path+=`L${X(p[0]/1000).toFixed(1)},${Y(p[1]).toFixed(1)}`);path+=`L${X(maxD)},${Y(y0)}Z`;
+  const g=el('linearGradient',{id:'tg',x1:0,x2:0,y1:0,y2:1},el('defs',{},s));
+  el('stop',{offset:0,'stop-color':'var(--terrain-top)'},g);el('stop',{offset:1,'stop-color':'var(--terrain)'},g);
+  el('path',{d:path,fill:'url(#tg)',opacity:.85},s);
+  // snow cover above snow line
+  if(d.snow<y1){
+    const clip=el('clipPath',{id:'sc'},s);el('rect',{x:0,y:0,width:W,height:Y(d.snow)},clip);
+    let line='';P.forEach((p,i)=>line+=(i?'L':'M')+X(p[0]/1000).toFixed(1)+','+Y(p[1]).toFixed(1));
+    el('path',{d:line,fill:'none',stroke:'#fff',
+      'stroke-width':9,'stroke-linecap':'round','clip-path':'url(#sc)',opacity:.95},s);
+  }
+  // road line
+  let line='';P.forEach((p,i)=>line+=(i?'L':'M')+X(p[0]/1000).toFixed(1)+','+Y(p[1]).toFixed(1));
+  el('path',{d:line,fill:'none',stroke:'var(--road)','stroke-width':3},s);
+  // snow line
+  const sy=d.snow<y1?Y(d.snow):T-30;
+  if(d.snow<y1){el('line',{x1:L,x2:W-R,y1:sy,y2:sy,stroke:'var(--snow)','stroke-width':2,'stroke-dasharray':'7 5'},s);
+    const t=el('text',{x:W-R-4,y:sy-6,'text-anchor':'end','font-size':12,'font-weight':700,fill:'var(--snow)'},s);t.textContent='❄ '+d.snowTxt;}
+  else{const t=el('text',{x:W-R-4,y:H-B-10,'text-anchor':'end','font-size':12,fill:'var(--muted)'},s);t.textContent='☀ сніг лише високо в горах ('+d.snowTxt+')';}
+  // hairpins
+  HP.forEach((h,i)=>{const e=elevAt(h.d);el('circle',{cx:X(h.d/1000),cy:Y(e),r:9,fill:'var(--card)',stroke:'var(--ice)','stroke-width':2},s);
+    const t=el('text',{x:X(h.d/1000),y:Y(e)+4,'text-anchor':'middle','font-size':11,'font-weight':800,fill:'var(--ice)'},s);t.textContent=i+1;});
+  // endpoints
+  [[0,'Пантікоса 1165 м','start'],[maxD,'Бальнеаріо 1642 м','end']].forEach(([k,txt,anc])=>{
+    const e=elevAt(k*1000);el('circle',{cx:X(k),cy:Y(e),r:6,fill:'var(--road)'},s);
+    const t=el('text',{x:X(k)+(anc==='start'?10:-10),y:Y(e)-12,'text-anchor':anc,'font-size':13,'font-weight':800,fill:'var(--ink)'},s);t.textContent=txt;});
+  // gradient labels
+  [[0.25,'13 %'],[3.4,'≈10 %'],[4.5,'≈9 %'],[5.5,'≈9 %']].forEach(([k,g])=>{const e=elevAt(k*1000);
+    const t=el('text',{x:X(k),y:Y(e)+26,'text-anchor':'middle','font-size':11,fill:'var(--muted)'},s);t.textContent=g;});
+}
+function elevAt(m){const P=DATA.profile;for(let i=1;i<P.length;i++)if(P[i][0]>=m){const a=P[i-1],b=P[i],f=(m-a[0])/((b[0]-a[0])||1);return a[1]+f*(b[1]-a[1]);}return P[P.length-1][1];}
+
+// hairpins detected from route geometry (metres from start)
+const HP=[{d:3115},{d:3240},{d:4100},{d:4315},{d:5545},{d:5760}].sort((a,b)=>a.d-b.d);
+
+// ---------- plan map ----------
+function drawMap(){
+  const s=document.getElementById('map');s.innerHTML='';
+  const W=1000,H=560,pad=50,R=DATA.route,d=DAYS[cur];
+  const lat0=R.reduce((a,p)=>a+p[1],0)/R.length, kx=Math.cos(lat0*Math.PI/180);
+  const xs=R.map(p=>p[0]*kx), ys=R.map(p=>p[1]);
+  const minx=Math.min(...xs),maxx=Math.max(...xs),miny=Math.min(...ys),maxy=Math.max(...ys);
+  const sc=Math.min((W-2*pad)/(maxx-minx),(H-2*pad)/(maxy-miny));
+  const ox=(W-(maxx-minx)*sc)/2, oy=(H-(maxy-miny)*sc)/2;
+  const PX=p=>[ox+(p[0]*kx-minx)*sc, H-oy-(p[1]-miny)*sc];
+  // contour-ish background: elevation tint along route
+  const seg=(a,b)=>R.filter(p=>p[2]>=a*1000&&p[2]<=b*1000);
+  const toPath=pts=>pts.map((p,i)=>(i?'L':'M')+PX(p).map(v=>v.toFixed(1)).join(',')).join('');
+  // zone halos
+  ZONES.forEach(z=>{const r=(z.kind==='aval'?d.aval:d.ice)/100, op=0.3+0.7*Math.min(1,r*1.4);
+    el('path',{d:toPath(seg(z.from,z.to)),fill:'none',stroke:soft(z.kind),'stroke-width':30,'stroke-linecap':'round','stroke-linejoin':'round',opacity:op},s);
+    el('path',{d:toPath(seg(z.from,z.to)),fill:'none',stroke:col(z.kind),'stroke-width':10,'stroke-linecap':'round','stroke-linejoin':'round',opacity:op},s);
+  });
+  // avalanche gully arrows for zone C (schematic, from NE slopes)
+  const c1=PX(R.find(p=>p[2]>=6300)), c2=PX(R.find(p=>p[2]>=6700));
+  [[c1,0],[c2,1]].forEach(([c])=>{const g=el('g',{opacity:.35+0.65*Math.min(1,d.aval/100*2.5)},s);
+    el('path',{d:`M${c[0]+70},${c[1]-60} L${c[0]+12},${c[1]-10}`,stroke:'var(--aval)','stroke-width':3,'stroke-dasharray':'6 4',fill:'none','marker-end':'url(#ar)'},g);});
+  const defs=el('defs',{},s);const mk=el('marker',{id:'ar',viewBox:'0 0 10 10',refX:5,refY:5,markerWidth:6,markerHeight:6,orient:'auto-start-reverse'},defs);
+  el('path',{d:'M0,0 L10,5 L0,10 z',fill:'var(--aval)'},mk);
+  // road
+  el('path',{d:toPath(R),fill:'none',stroke:'var(--road)','stroke-width':3.5,'stroke-linejoin':'round'},s);
+  // km ticks
+  for(let k=1;k<=7;k++){const p=R.find(q=>q[2]>=k*1000);if(!p)continue;const [x,y]=PX(p);
+    el('circle',{cx:x,cy:y,r:3.5,fill:'var(--card)',stroke:'var(--road)','stroke-width':1.5},s);
+    const t=el('text',{x:x-8,y:y+4,'text-anchor':'end','font-size':11,fill:'var(--muted)'},s);t.textContent=k+' км';}
+  // hairpins
+  HP.forEach((h,i)=>{const p=R.reduce((a,q)=>Math.abs(q[2]-h.d)<Math.abs(a[2]-h.d)?q:a);const [x,y]=PX(p);
+    el('circle',{cx:x,cy:y,r:11,fill:'var(--card)',stroke:'var(--ice)','stroke-width':2.5},s);
+    const t=el('text',{x,y:y+4,'text-anchor':'middle','font-size':12,'font-weight':800,fill:'var(--ice)'},s);t.textContent=i+1;});
+  // zone letters
+  ZONES.forEach(z=>{const p=R.find(q=>q[2]>=((z.from+z.to)/2)*1000);const [x,y]=PX(p);
+    el('circle',{cx:x+28,cy:y+22,r:12,fill:col(z.kind)},s);
+    const t=el('text',{x:x+28,y:y+26.5,'text-anchor':'middle','font-size':13,'font-weight':800,fill:'#fff'},s);t.textContent=z.id;});
+  // endpoints
+  const a=PX(R[0]),b=PX(R[R.length-1]);
+  el('circle',{cx:a[0],cy:a[1],r:8,fill:'var(--ok)'},s);el('circle',{cx:b[0],cy:b[1],r:8,fill:'var(--road)'},s);
+  let t=el('text',{x:a[0]+12,y:a[1]+18,'font-size':14,'font-weight':800,fill:'var(--ink)'},s);t.textContent='🏘 Пантікоса (1165 м)';
+  t=el('text',{x:b[0]-12,y:b[1]-14,'text-anchor':'end','font-size':14,'font-weight':800,fill:'var(--ink)'},s);t.textContent='♨ Balneario (1642 м)';
+  // north arrow + scale
+  const nx=W-40,ny=60;el('path',{d:`M${nx},${ny-28} L${nx+9},${ny} L${nx},${ny-7} L${nx-9},${ny}Z`,fill:'var(--ink)'},s);
+  t=el('text',{x:nx,y:ny+18,'text-anchor':'middle','font-size':13,'font-weight':800,fill:'var(--ink)'},s);t.textContent='N';
+  const kmPx=sc*(1/111.32);el('rect',{x:30,y:H-30,width:kmPx/2,height:6,fill:'var(--ink)'},s);
+  t=el('text',{x:30,y:H-36,'font-size':12,fill:'var(--muted)'},s);t.textContent='500 м';
+}
+
+function render(){
+  [...daysEl.children].forEach((b,i)=>b.setAttribute('aria-pressed',i===cur));
+  drawProfile();drawMap();
+  const d=DAYS[cur];
+  document.getElementById('dtitle').textContent=`${d.icon} ${d.d} грудня (${d.wd}) — лавини ${d.aval}% · ожеледь ${d.ice}%`;
+  document.getElementById('detail').innerHTML=`
+    <div><p><b>Погода.</b> ${d.wx}</p><p><b>Межа снігу:</b> ${d.snowTxt}</p></div>
+    <div><p><b>Лавини</b> <span class="pill" style="background:${lvl(d.aval)}">рівень ${d.grade}</span> ${d.av}</p>
+    <p><b>Дорога.</b> ${d.road}</p><p class="rel">Надійність прогнозу: ${d.rel}${d.rel==='низька'?' (потрібно перевірити ближче до дати)':''}</p></div>`;
+  document.getElementById('zones').innerHTML=ZONES.map(z=>`<tr><td><span class="pill" style="background:${col(z.kind)}">${z.id}</span> ${z.km}</td><td><b>${z.title}</b></td><td>${z.what}</td><td>${z.when}</td></tr>`).join('');
+}
+render();
+</script>
+</body>
+</html>
