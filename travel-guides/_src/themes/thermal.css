@@ -87,3 +87,6 @@
   }
   .tsnow-toggle[aria-pressed="false"]{opacity:.55;}
   @media (prefers-reduced-motion: reduce){ .theme-thermal .hero::before, .theme-thermal .hero::after{animation:none;} }
+
+  /* seven destinations don't fit one pill row: let the plan switch wrap */
+  .theme-thermal .seg{flex-wrap:wrap; border-radius:18px; max-width:100%;}

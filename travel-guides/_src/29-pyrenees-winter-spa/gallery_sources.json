@@ -1,32 +1,159 @@
 {
  "_winter": true,
- "cauterets": ["Cauterets", "Gare de Cauterets"],
- "gardencity": ["Cauterets", "Massif de Cauterets"],
- "bainsrocher": ["Thermes de César (Cauterets)", "Cauterets"],
- "pontespagne": ["Pont d'Espagne", "Cascade du Pont d'Espagne", "Pont d'Espagne (bridge)"],
- "jardinbains": ["Argelès-Gazost"],
- "couraduque": ["Col de Couraduque", "Val d'Azun", "Val d'Azun (station)"],
- "luzea": ["Luz-Saint-Sauveur", "Pont Napoléon (Luz-Saint-Sauveur)"],
- "luz": ["Église des templiers, Luz-Saint-Sauveur"],
- "gavarnie": ["Cirque de Gavarnie", "Grande Cascade de Gavarnie", "Gavarnie"],
- "jaca": ["Ciudadela de Jaca", "Jaca", "Cathedral of Jaca"],
- "jacetania": ["Jaca"],
- "jacarink": ["Pabellón de Hielo de Jaca", "Club Hielo Jaca"],
- "guixas": ["Caves of Villanúa", "Villanúa"],
- "canfranc": ["Canfranc train station"],
- "somport": ["Somport", "Hospital de Santa Cristina de Somport"],
- "lacuniacha": ["Parque Faunístico Lacuniacha"],
- "biescas": ["Biescas"],
- "tierrabiescas": ["Biescas"],
- "balneario": ["Baños de Panticosa"],
- "lanuza": ["Lanuza Reservoir", "Lanuza"],
- "isaba": ["Isaba-Izaba", "Nature of Isaba-Izaba"],
- "snoisaba": ["Isaba-Izaba"],
- "belagua": ["Belagua Valley", "Larra-Belagua massif"],
- "roncal": ["Roncal-Erronkari", "Monumento a Julian Gayarre, Roncal", "Roncal-Erronkari Valley"],
- "irati": ["Irati in Spain", "Roncesvalles and Selva de Irati"],
- "ochagavia": ["Ochagavía-Otsagabia"],
- "elgorriaga": ["Elgorriaga"],
- "bertiz": ["Señorío de Bértiz Natural Park"],
- "zugarramurdi": ["Caves of Zugarramurdi", "Zugarramurdi"]
+ "cauterets": [
+  "Cauterets",
+  "Gare de Cauterets"
+ ],
+ "gardencity": [
+  "Cauterets",
+  "Massif de Cauterets"
+ ],
+ "bainsrocher": [
+  "Thermes de César (Cauterets)",
+  "Cauterets"
+ ],
+ "pontespagne": [
+  "Pont d'Espagne",
+  "Cascade du Pont d'Espagne",
+  "Pont d'Espagne (bridge)"
+ ],
+ "jardinbains": [
+  "Argelès-Gazost"
+ ],
+ "couraduque": [
+  "Col de Couraduque",
+  "Val d'Azun",
+  "Val d'Azun (station)"
+ ],
+ "luzea": [
+  "Luz-Saint-Sauveur",
+  "Pont Napoléon (Luz-Saint-Sauveur)"
+ ],
+ "luz": [
+  "Église des templiers, Luz-Saint-Sauveur"
+ ],
+ "gavarnie": [
+  "Cirque de Gavarnie",
+  "Grande Cascade de Gavarnie",
+  "Gavarnie"
+ ],
+ "jaca": [
+  "Ciudadela de Jaca",
+  "Jaca",
+  "Cathedral of Jaca"
+ ],
+ "jacetania": [
+  "Jaca"
+ ],
+ "jacarink": [
+  "Pabellón de Hielo de Jaca",
+  "Club Hielo Jaca"
+ ],
+ "guixas": [
+  "Caves of Villanúa",
+  "Villanúa"
+ ],
+ "canfranc": [
+  "Canfranc train station"
+ ],
+ "somport": [
+  "Somport",
+  "Hospital de Santa Cristina de Somport"
+ ],
+ "lacuniacha": [
+  "Parque Faunístico Lacuniacha"
+ ],
+ "biescas": [
+  "Biescas"
+ ],
+ "tierrabiescas": [
+  "Biescas"
+ ],
+ "balneario": [
+  "Baños de Panticosa"
+ ],
+ "lanuza": [
+  "Lanuza Reservoir",
+  "Lanuza"
+ ],
+ "isaba": [
+  "Isaba-Izaba",
+  "Nature of Isaba-Izaba"
+ ],
+ "snoisaba": [
+  "Isaba-Izaba"
+ ],
+ "belagua": [
+  "Belagua Valley",
+  "Larra-Belagua massif"
+ ],
+ "roncal": [
+  "Roncal-Erronkari",
+  "Monumento a Julian Gayarre, Roncal",
+  "Roncal-Erronkari Valley"
+ ],
+ "irati": [
+  "Irati in Spain",
+  "Roncesvalles and Selva de Irati"
+ ],
+ "ochagavia": [
+  "Ochagavía-Otsagabia"
+ ],
+ "elgorriaga": [
+  "Elgorriaga"
+ ],
+ "bertiz": [
+  "Señorío de Bértiz Natural Park"
+ ],
+ "zugarramurdi": [
+  "Caves of Zugarramurdi",
+  "Zugarramurdi"
+ ],
+ "mirador": [
+  "Ultzama",
+  "Ultzama River"
+ ],
+ "mendukilo": [
+  "Mendukilo cave"
+ ],
+ "plazaola": [
+  "Vía verde del Plazaola",
+  "Plazaola bridge"
+ ],
+ "roncesvalles": [
+  "Orreaga-Roncesvalles",
+  "Santa María de Roncesvalles"
+ ],
+ "ibaneta": [
+  "Puerto de Ibañeta",
+  "Chapel San Salvador de Ibañeta",
+  "Monument to Roland (Puerto de Ibañeta)"
+ ],
+ "orbaizeta": [
+  "Real Fábrica de Armas de Orbaiceta"
+ ],
+ "oppoca": [
+  "Ainhoa"
+ ],
+ "ainhoa": [
+  "Ainhoa"
+ ],
+ "sarecaves": [
+  "Caves of Sare"
+ ],
+ "espelette": [
+  "Espelette",
+  "Espelette pepper",
+  "Espelette Castle"
+ ],
+ "ustaritz": [
+  "Ustaritz"
+ ],
+ "ikaburu": [
+  "Urdazubi/Urdax",
+  "Monastery of Urdazubi"
+ ],
+ "ursua": [
+  "Arizkun"
+ ]
 }

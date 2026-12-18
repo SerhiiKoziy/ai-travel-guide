@@ -63,7 +63,7 @@ GUIDES = [
     {"slug": "26-germany-christmas", "file": "26-germany-christmas.html", "group": "europe", "nav": "26. 🎄 Різдвяна Німеччина: замки, фахверкові села й ярмарки"},
     {"slug": "27-austria", "file": "27-austria.html", "group": "europe", "nav": "27. 🏔 Відень і Австрія з дітьми: палаци, Гальштат і Альпи"},
     {"slug": "28-andorra", "file": "28-andorra.html", "group": "europe", "nav": "28. 🛷 Андорра взимку з дітьми: хаскі, санки й борди"},
-    {"slug": "29-pyrenees-winter-spa", "file": "29-pyrenees-winter-spa.html", "group": "europe", "nav": "29. ♨️ Зимові Піренеї на вихідні: спа, сніг і прогулянки до 4 год від Більбао"},
+    {"slug": "29-pyrenees-winter-spa", "file": "29-pyrenees-winter-spa.html", "group": "europe", "nav": "29. ♨️ Зимові Піренеї на вихідні: спа, сніг і прогулянки — 2–4 год від Більбао"},
 ]
 
 
