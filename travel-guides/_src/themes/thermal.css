@@ -1,0 +1,89 @@
+  /* ===== Thermal theme (meta.json "theme": "thermal") — winter Pyrenees weekends with a hot bath at the end of the day =====
+     Glacier blue + warm copper on snow-white (dark mode: a starlit valley), a copper/teal water-ripple ribbon under
+     the header, steam wisps rising from a pool in the hero, a snowy ridge edge with a chalet roof, ♨ dividers;
+     falling snow with soft rising steam puffs is assets/thermal.js (off with prefers-reduced-motion). */
+  body.theme-thermal{
+    --bg:#f5f8fb; --bg-soft:#eaf0f5; --card:#ffffff; --border:#d6e0e8;
+    --fg:#17222e; --fg-muted:#56636f;
+    --accent:#0f6f86; --accent-soft:#dff0f4;
+    --info:#0f6f86; --info-bg:#e3f2f6; --info-border:#b5dbe4;
+    --interview:#b4571f; --interview-bg:#fbeadf; --interview-border:#efc4a6;
+    --shadow:0 1px 2px rgba(20,50,70,.06), 0 8px 24px -12px rgba(20,50,70,.28);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cpath d='M22 12v14M15 19h14M17 14l10 10M27 14l-10 10' stroke='%230f6f86' stroke-opacity='.08' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpath d='M58 70c-3-4 3-6 0-10M64 70c-3-4 3-6 0-10M70 70c-3-4 3-6 0-10' stroke='%23b4571f' stroke-opacity='.10' stroke-width='1.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) body.theme-thermal{
+      --bg:#0d151c; --bg-soft:#121d26; --card:#16232e; --border:#263845;
+      --fg:#edf3f7; --fg-muted:#a7b5bf;
+      --accent:#5cc6dc; --accent-soft:#16303a;
+      --info:#5cc6dc; --info-bg:#122a33; --info-border:#245566;
+      --interview:#f0a070; --interview-bg:#36210f; --interview-border:#6e4322;
+      --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+    }
+  }
+  :root[data-theme="dark"] body.theme-thermal{
+    --bg:#0d151c; --bg-soft:#121d26; --card:#16232e; --border:#263845;
+    --fg:#edf3f7; --fg-muted:#a7b5bf;
+    --accent:#5cc6dc; --accent-soft:#16303a;
+    --info:#5cc6dc; --info-bg:#122a33; --info-border:#245566;
+    --interview:#f0a070; --interview-bg:#36210f; --interview-border:#6e4322;
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 28px -14px rgba(0,0,0,.7);
+  }
+
+  /* water-ripple ribbon under the sticky header */
+  .theme-thermal header.top{position:sticky;}
+  .theme-thermal header.top::after{
+    content:""; position:absolute; left:0; right:0; bottom:-6px; height:6px; pointer-events:none;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='8'%3E%3Crect width='40' height='8' fill='%230f6f86'/%3E%3Cpath d='M0 5q5-4 10 0t10 0 10 0 10 0' stroke='%23f0a070' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") 0 0/40px 6px repeat-x;
+  }
+
+  /* hero: cold overlay, steam rising from the bottom, warm glow, snowy ridge with a chalet */
+  .theme-thermal .hero-wrap::before{
+    background:linear-gradient(180deg, rgba(10,30,45,.15) 0%, rgba(15,35,50,.4) 55%, rgba(8,16,24,.88) 100%);
+  }
+  .theme-thermal .hero{position:relative; padding-bottom:96px; overflow:hidden;}
+  .theme-thermal .hero .kicker{color:#ffc79e;}
+  .theme-thermal .hero .pill{background:rgba(235,248,255,.12); border-color:rgba(200,230,240,.45);}
+  .theme-thermal .hero::before{   /* three steam wisps */
+    content:""; position:absolute; bottom:30px; right:8%; width:180px; height:150px; pointer-events:none; z-index:2;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 150'%3E%3Cg fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-width='7' stroke-opacity='.55'%3E%3Cpath d='M50 140c-18-22 18-36 0-60s16-38 0-62'/%3E%3Cpath d='M90 140c-18-22 18-36 0-60s16-38 0-62' stroke-opacity='.4'/%3E%3Cpath d='M130 140c-18-22 18-36 0-60s16-38 0-62'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;
+    filter:blur(2px);
+    animation:th-steam 5s ease-in-out infinite;
+  }
+  @keyframes th-steam{ 0%{transform:translateY(14px) scaleY(.9); opacity:.25;} 50%{opacity:.9;} 100%{transform:translateY(-18px) scaleY(1.08); opacity:.2;} }
+  .theme-thermal .hero::after{   /* warm glow of the bath */
+    content:""; position:absolute; bottom:-120px; right:-40px; width:380px; height:300px; pointer-events:none; z-index:0;
+    background:radial-gradient(ellipse, rgba(255,170,110,.45) 0%, rgba(255,150,90,.15) 45%, transparent 70%);
+    animation:th-glow 6s ease-in-out infinite alternate;
+  }
+  @keyframes th-glow{ from{opacity:.55;} to{opacity:1;} }
+  .theme-thermal .hero > *{position:relative; z-index:1;}
+  .theme-thermal .hero-wrap::after{
+    content:""; position:absolute; left:0; right:0; bottom:-1px; height:64px; z-index:0; pointer-events:none;
+    background:var(--bg);
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='64'%3E%3Cpath d='M0 64V36l46-28 28 20 40-26 40 32 26-14 34 22 44-32 34 26 26-14 46 30 36-22 36 22 44-20V64z' fill-opacity='.4'/%3E%3Cpath d='M280 64V40l18-14 18 14v24z'/%3E%3Cpath d='M0 64V54q60-9 120 0t120 0 120 0 120 0v10z'/%3E%3C/svg%3E") 0 100%/480px 64px repeat-x;
+            mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='64'%3E%3Cpath d='M0 64V36l46-28 28 20 40-26 40 32 26-14 34 22 44-32 34 26 26-14 46 30 36-22 36 22 44-20V64z' fill-opacity='.4'/%3E%3Cpath d='M280 64V40l18-14 18 14v24z'/%3E%3Cpath d='M0 64V54q60-9 120 0t120 0 120 0 120 0v10z'/%3E%3C/svg%3E") 0 100%/480px 64px repeat-x;
+  }
+  @media (max-width:700px){ .theme-thermal .hero::before{width:110px; height:92px; right:4%;} }
+
+  /* headings, dividers, cards */
+  .theme-thermal article h2 .num{background:var(--accent); box-shadow:0 4px 12px -4px var(--accent), inset 0 -3px 0 #f0a070;}
+  .theme-thermal article section + section::before{
+    content:""; display:block; height:26px; margin:-30px auto 34px; max-width:240px; border:0;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='26'%3E%3Cpath d='M20 18h86M134 18h86' stroke='%230f6f86' stroke-opacity='.35' stroke-width='1.4'/%3E%3Cpath d='M110 20q10 6 20 0' stroke='%230f6f86' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M114 14c-3-4 3-6 0-11M120 14c-3-4 3-6 0-11M126 14c-3-4 3-6 0-11' stroke='%23e07a3e' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/240px 26px no-repeat;
+  }
+  .theme-thermal .section-desc{color:var(--accent);}
+  .theme-thermal .card, .theme-thermal .day, .theme-thermal .hotel, .theme-thermal .stat, .theme-thermal .decision, .theme-thermal .blogger{
+    background-image:linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 70%, transparent), transparent 64px);
+  }
+  .theme-thermal footer.page::before{content:"🏔 ♨️ 🌲 ❄️ 🥾"; display:block; letter-spacing:.5em; margin-bottom:8px;}
+
+  /* snow + steam canvas and toggle (assets/thermal.js) */
+  .tsnow-canvas{position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:15;}
+  .tsnow-toggle{
+    position:fixed; right:14px; bottom:14px; z-index:30; width:42px; height:42px; border-radius:50%;
+    border:1px solid var(--border); background:var(--card); color:var(--accent); font-size:20px; cursor:pointer;
+    box-shadow:var(--shadow);
+  }
+  .tsnow-toggle[aria-pressed="false"]{opacity:.55;}
+  @media (prefers-reduced-motion: reduce){ .theme-thermal .hero::before, .theme-thermal .hero::after{animation:none;} }
